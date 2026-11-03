@@ -1,0 +1,36 @@
+{
+  "name": "Dark Knight",
+  "description": "",
+  "level": "5",
+  "health": 15,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 5,
+  "combatStats": {
+    "damageMin": 4,
+    "damageMax": 8,
+    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attackTime": 1,
+    "attackDistanceStart": 1,
+    "attackDistanceStop": 1.5,
+    "prjDistance": 2.5,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 1,
+    "soundAttack": "Sounds/Enemy/Ghost/Ghost Attack",
+    "soundAttackVolume": 0.3
+  },
+  "moveStats": {
+    "moveSpeed": 1,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": 25,
+        "dropChance": 20
+      }
+    ]
+  }
+}

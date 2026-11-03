@@ -1,0 +1,10 @@
+{
+  "name": "Golden Key",
+  "description": "Usable for opening rich chests.",
+  "icon": "Sprites/Item/Key/Golden Key",
+  "tier": "",
+  "soundPlace": "Sounds/Item/Coin 0",
+  "soundPlaceVolume": 0.3,
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

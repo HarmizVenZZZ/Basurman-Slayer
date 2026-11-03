@@ -1,0 +1,42 @@
+{
+  "name": "Dark Monk",
+  "description": "Test melee unit with base behaivor",
+  "level": "3",
+  "health": 10,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 3,
+  "combatStats": {
+    "damageMin": 2,
+    "damageMax": 5,
+    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attackTime": 1,
+    "attackDistanceStart": 4,
+    "attackDistanceStop": 5,
+    "prjDistance": 4,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 4,
+    "soundAttack": "Sounds/Attack/Fireball 0",
+    "soundAttackVolume": 0.3,
+    "prjId": 1
+  },
+  "moveStats": {
+    "moveSpeed": 1.5,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": 24,
+        "dropChance": 10
+      },
+
+      {
+        "itemId": 24,
+        "dropChance": 10
+      }
+    ]
+  }
+}

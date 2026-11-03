@@ -1,0 +1,41 @@
+{
+  "name": "Skelet Swordsman",
+  "description": "Test melee unit with base behaivor",
+  "level": "3",
+  "health": 10,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 3,
+  "combatStats": {
+    "damageMin": 2,
+    "damageMax": 5,
+    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attackTime": 1,
+    "attackDistanceStart": 0.7,
+    "attackDistanceStop": 1.5,
+    "prjDistance": 2.5,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 1,
+    "soundAttack": "Sounds/Attack/Roar",
+    "soundAttackVolume": 0.3
+  },
+  "moveStats": {
+    "moveSpeed": 1.5,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": 24,
+        "dropChance": 10
+      },
+
+      {
+        "itemId": 24,
+        "dropChance": 10
+      }
+    ]
+  }
+}

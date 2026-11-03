@@ -1,0 +1,21 @@
+using UnityEngine;
+
+namespace EnemyStates
+{
+    public class Death : EnemyState
+    {
+        public override void OnApply()
+        {
+            host.animator.SetAnimation(EnemyAnimator.State.Death);
+            host.healthbar.Hide();
+            host.sounds.soundsDeath.Play();
+            PlayerStats.Instance.xp.AddXp(host.stats.rewardXp);
+            LootBag bag = LootBag.TryToCreateDrop(host);
+            if (bag)
+            {
+                bag.dropSound.Play();
+            }
+        }
+        public Death(EnemyController host) : base(host) { }
+    }
+}

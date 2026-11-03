@@ -1,0 +1,20 @@
+{
+  "name": "Minor Health Potion",
+  "description": "restore health on use",
+  "icon": "Sprites/Item/Potion/Health Potion T1",
+  "tier": "T1",
+  "amountMax": 8,
+  "onUsage": [ "Restores 50 health points" ],
+  "soundPlace": "Sounds/Item/Bottle 0",
+  "soundPlaceVolume": 0.2,
+  "soundInteract": "Sounds/Item/Potion 0",
+  "soundInteractVolume": 0.3,
+  "actionsJson": [
+    {
+      "name": "Restore Health",
+      "arguments": [ 50 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

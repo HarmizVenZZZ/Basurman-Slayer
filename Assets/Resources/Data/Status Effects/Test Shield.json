@@ -1,0 +1,8 @@
+{
+  "name": "Test Status Effect",
+  "description": "1st status effect for test of UI, timer and control(adding-removing)",
+  "icon": "Sprites/Status Effect/Positive/Wis Plus",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsJson": []
+}

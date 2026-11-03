@@ -1,0 +1,68 @@
+using UnityEngine;
+using UnityEngine.Events;
+public class StatusEffect
+{
+    // Data
+    public StatusEffectData data;
+    public static StatusEffect Create(StatusEffectID id)
+        => Create((int)id);
+    //
+    public void Process(StatusEffectContainer container)
+    {
+        if (durationCount)
+        {
+            duration -= Time.deltaTime;
+            if (duration <= 0)
+            {
+                container.Remove(this);
+                return;
+            }
+        }
+    }
+    // Duration
+    public float duration;
+    public bool durationCount = false;
+    //
+    public UnityEvent onStacksChange = new UnityEvent();
+    int _stacks = 1;
+    public int stacks
+    {
+        get => _stacks;
+        set
+        {
+            if (stacks != value)
+            {
+                _stacks = value;
+                onStacksChange.Invoke();
+            }
+        }
+    }
+    public void AddStack(int add)
+    {
+        stacks += add;
+        if (data.timerMax > 0) duration = data.timerMax;
+    }
+    //
+    public void OnAdd(StatusEffectContainer container)
+    { 
+        //
+    }
+    public void OnRemove(StatusEffectContainer container)
+    { 
+        //
+    }
+    // Create
+    public static StatusEffect Create(int id)
+    {
+        StatusEffect effect = new StatusEffect(id);
+        if (effect.data.timerMax > 0)
+        {
+            effect.durationCount = true;
+        }
+        return effect;
+    }
+    StatusEffect(int id)
+    {
+        data = StatusEffectData.datas[id];
+    }
+}

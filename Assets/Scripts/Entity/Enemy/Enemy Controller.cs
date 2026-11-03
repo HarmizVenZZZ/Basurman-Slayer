@@ -1,0 +1,78 @@
+using UnityEngine;
+using UnityEngine.AI;
+
+public class EnemyController : MonoBehaviour, IPhysUnit
+{
+    public static Vector3 scaleFlipLeft = new Vector3(-1, 1, 1);
+    public static Vector3 scaleFlipRight = new Vector3(1, 1, 1);
+    public string debugStateName;
+    public Vector3 startPosition;
+    public PhysMaskUnit physMask;
+    public SoundCollector sounds;
+    public Transform flipTargetTransform;
+    public EnemyHealthbar healthbar;
+    public EnemyAnimator animator;
+    public EnemyAggression aggression;
+    public NavMeshAgent agent;
+    // Data
+    [System.NonSerialized] public EnemyAI.EnemyCombatAI combatAI;
+    [System.NonSerialized] public EnemyAI.EnemyMoveAI moveAI;
+    [System.NonSerialized] public EnemyData data;
+    //
+    public EnemyDataId enemyDataId;
+    public EnemyStats stats;
+    public void Start()
+    {
+        ChangeState(new EnemyStates.Idle(this));
+        startPosition = transform.position;
+        physMask.host = this;
+        stats.onHealthZero.AddListener(Kill);
+        EnemyData.ApplyToEnemy(this, enemyDataId);
+        //
+        agent.updateRotation = false;
+        agent.updateUpAxis = false;
+    }
+    void Update()
+    {
+        state.Process();
+    }
+    // AI State
+    public EnemyState state;
+    public void ChangeState(EnemyState state)
+    {
+        if (state != this.state)
+        {
+            debugStateName = state.ToString();
+            if (this.state != null)
+            {
+                this.state.OnRemove();
+            }
+            this.state = state;
+            state.OnApply();
+        }
+    }
+    public void Kill()
+    {
+        ChangeState(new EnemyStates.Death(this));
+    }
+    // Utils
+    public bool IsCloseEnoughTo(Transform transform, float dist)
+        => IsCloseEnoughTo(transform.position, dist);
+    public bool IsCloseEnoughTo(Vector3 position, float dist)
+        => Vector3.Distance(position, GetPosition()) <= dist;
+    public Vector3 GetPosition()
+        => transform.position;
+    public float GetDistanceToPlayer()
+        => Vector3.Distance(PlayerController.GetPosition(), GetPosition());
+    public static EnemyController Spawn(Vector3 position, EnemyDataId enemyId)
+    {
+        EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[(int)enemyId - 1]);
+        enemy.transform.position = position;
+        return enemy;
+    }
+    public static EnemyController Spawn(Vector2 position, EnemyDataId enemyId)
+        => Spawn(
+            Utils.Vector3FromVector2(position),
+            enemyId
+            );
+}

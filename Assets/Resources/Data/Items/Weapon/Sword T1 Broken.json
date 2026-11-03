@@ -1,0 +1,17 @@
+{
+  "name": "Broken Sword",
+  "description": "It's all cracked. As if it's about to fall apart.",
+  "icon": "Sprites/Item/Weapon/Broken Sword",
+  "tier": "T1",
+  "damageMin": 1,
+  "damageMax": 3,
+  "rateOfFire": 0.3,
+  "range": 3,
+  "equipType": 1,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.25,
+  "actionsJson": [
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

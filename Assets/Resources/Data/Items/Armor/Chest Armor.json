@@ -1,0 +1,18 @@
+{
+  "name": "Chest Armor",
+  "description": "give some defense",
+  "icon": "Sprites/Item/Armor/Chest Armor",
+  "tier": "T4",
+  "slotDescription": "Heavy Armor",
+  "equipType": 3,
+  "soundPlace": "Sounds/Item/Metal 0",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Add Stat Defense",
+      "arguments": [ 7 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Iron Key",
+  "description": "Usable for opening iron chests.",
+  "icon": "Sprites/Item/Key/Iron Key",
+  "tier": "",
+  "soundPlace": "Sounds/Item/Coin 0",
+  "soundPlaceVolume": 0.3,
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

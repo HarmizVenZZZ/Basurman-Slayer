@@ -1,0 +1,17 @@
+{
+  "name": "Great Sword",
+  "description": "Forged from dense, high-grade alloy and meant only for the strongest warriors.",
+  "icon": "Sprites/Item/Weapon/Great Sword",
+  "tier": "T5",
+  "damageMin": 10,
+  "damageMax": 12,
+  "rateOfFire": 0.3,
+  "range": 3,
+  "equipType": 1,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.25,
+  "actionsJson": [
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

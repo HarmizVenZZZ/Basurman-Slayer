@@ -1,0 +1,19 @@
+{
+  "name": "Ring of Mana",
+  "description": "",
+  "icon": "Sprites/Item/Ring/Ring Mana",
+  "tier": "T1",
+  "slotDescription": "Ring",
+  "onEquip": [],
+  "equipType": 4,
+  "soundPlace": "Sounds/Item/Ring",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Add Stat Mana Max",
+      "arguments": [ 10 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

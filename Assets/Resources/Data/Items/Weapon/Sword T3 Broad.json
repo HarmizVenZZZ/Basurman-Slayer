@@ -1,0 +1,17 @@
+{
+  "name": "Broad Sword",
+  "description": "The wide, notched blade carries the undeniable weight of countless battles.",
+  "icon": "Sprites/Item/Weapon/Broad Sword",
+  "tier": "T3",
+  "damageMin": 4,
+  "damageMax": 8,
+  "rateOfFire": 0.3,
+  "range": 3,
+  "equipType": 1,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.25,
+  "actionsJson": [
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

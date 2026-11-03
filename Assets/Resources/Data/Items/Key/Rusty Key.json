@@ -1,0 +1,10 @@
+{
+  "name": "Rusty Key",
+  "description": "Usable for opening poor chests.",
+  "icon": "Sprites/Item/Key/Rusty Key",
+  "tier": "",
+  "soundPlace": "Sounds/Item/Coin 0",
+  "soundPlaceVolume": 0.3,
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

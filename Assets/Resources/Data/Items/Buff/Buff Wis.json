@@ -1,0 +1,20 @@
+{
+  "name": "Blue Herb",
+  "description": "",
+  "icon": "Sprites/Item/Buff/Blue Herb",
+  "tier": "",
+  "amountMax": 8,
+  "onUsage": [ "Gives buff to wisdom" ],
+  "soundPlace": "Sounds/Item/Bottle 0",
+  "soundPlaceVolume": 0.2,
+  "soundInteract": "Sounds/Item/Potion 0",
+  "soundInteractVolume": 0.3,
+  "actionsJson": [
+    {
+      "name": "Restore Health",
+      "arguments": [ 50 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

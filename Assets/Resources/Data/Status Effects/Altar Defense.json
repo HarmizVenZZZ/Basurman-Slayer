@@ -1,0 +1,8 @@
+{
+  "name": "Defense Buff",
+  "description": "You used the altar, which gave you bonus defense. Its temporarily.",
+  "icon": "Sprites/Status Effect/Positive/Def Plus",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsJson": []
+}

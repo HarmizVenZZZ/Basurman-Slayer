@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5935683347893105754
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1569641510171511164, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7617265371269869497, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -5014770173880565246, guid: f7f2cfbe6559ee14b9c35b2dab521b97, type: 3}
+    - target: {fileID: 8104553675758397369, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}
+      propertyPath: m_Name
+      value: Tombstone Wooden Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e7b814966e21ae346be5e7cdf5fc1960, type: 3}

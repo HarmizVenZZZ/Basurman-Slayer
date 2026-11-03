@@ -1,0 +1,35 @@
+using TMPro;
+using UnityEngine;
+
+public class FloatText : MonoBehaviour
+{
+    static FloatText prefab;
+    public TextMeshProUGUI text;
+    public Vector3 speed;
+    public float sizeAdd;
+    public float time;
+    public float timeMax;
+    public float angle;
+    private void Update()
+    {
+        float p = time / timeMax;
+        float alpha = Mathf.Cos((1 - time / timeMax) * Mathf.PI * 0.5f);
+        text.color = Utils.ChangeAlpha(text.color, alpha);
+        transform.localScale = new Vector3(p, p, p) * sizeAdd;
+        time -= Time.deltaTime;
+        transform.position += speed * Time.deltaTime;
+        if (time <= 0) Destroy(gameObject);
+    }
+    public static FloatText Create(Vector3 position, float speed, float time, float sizeAdd, string text)
+    {
+        if (!prefab) prefab = Resources.Load<FloatText>("Prefabs/Float Text");
+        FloatText inst = Instantiate(prefab);
+        inst.transform.position = position;
+        inst.speed = Utils.GetVector3FromAngle(Random.Range(0, 360)) * speed;
+        inst.time = time;
+        inst.timeMax = time;
+        inst.sizeAdd = sizeAdd;
+        inst.text.text = text;
+        return inst;
+    }
+}

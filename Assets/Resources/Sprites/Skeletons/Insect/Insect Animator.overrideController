@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Insect Animator
+  m_Controller: {fileID: 9100000, guid: b114a7360ca02a748a5bfbc515f80165, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 2cb6ef70280d62b49a23a27bc0ece4ae, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dc436c07ff28fa44287b688c547ec9dd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 791c2627c495f3a43bcff0a3416c59a2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 38e6a282a5a115743a1dc4b449505bf8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e5395abcda893e641bf07185c93f660d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 646d4ad12dadd284383dfbc6cd730cbc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 94812c8c3bbab854c9fd3a7525de5b0d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3a296a03be3bbcb42807f4108698d81a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c543528ca9c081b4282c38e832be04d9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 448d33755112fe64ab2e513e65853cae, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c35e03b938877694a95de0af39355b74, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5e6f8e10463bd6c4fb76859abad54e8a, type: 2}

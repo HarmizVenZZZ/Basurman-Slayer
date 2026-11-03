@@ -1,0 +1,17 @@
+{
+  "name": "Long Sword",
+  "description": "Lightweight and meticulously balanced, this blade acts as an extension of the wielder's arm.",
+  "icon": "Sprites/Item/Weapon/Long Sword",
+  "tier": "T4",
+  "damageMin": 6,
+  "damageMax": 10,
+  "rateOfFire": 0.3,
+  "range": 3,
+  "equipType": 1,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.25,
+  "actionsJson": [
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

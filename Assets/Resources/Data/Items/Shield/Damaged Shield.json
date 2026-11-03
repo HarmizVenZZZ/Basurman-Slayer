@@ -1,0 +1,28 @@
+{
+  "name": "Damaged Shield",
+  "description": "Test Ability",
+  "icon": "Sprites/Item/Shield/Damaged Shield",
+  "tier": "T0",
+  "slotDescription": "Skill",
+  "onEquip": [ "10 defense", "5 vitality" ],
+  "equipType": 2,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.3,
+  "soundInteract": "Sounds/Impact/sword",
+  "soundInteractVolume": 0.4,
+  "actionsJson": [
+    {
+      "name": "Add Stat Defense",
+      "arguments": [ 6 ]
+    },
+    {
+      "name": "Add Stat Vitality",
+      "arguments": [ 5 ]
+    }
+  ],
+  "damage": 5,
+  "cooldown": 5.0,
+  "manaCost": 5,
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

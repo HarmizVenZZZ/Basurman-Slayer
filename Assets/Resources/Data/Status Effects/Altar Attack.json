@@ -1,0 +1,8 @@
+{
+  "name": "Attack Buff",
+  "description": "You used the altar, which gave you bonus attack. Its temporarily.",
+  "icon": "Sprites/Status Effect/Positive/Att Plus",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsJson": []
+}

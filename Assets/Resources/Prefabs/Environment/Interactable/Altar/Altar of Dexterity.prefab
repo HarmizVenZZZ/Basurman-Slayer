@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4741406589574926953
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2214557277350538360, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_Name
+      value: Altar of Dexterity Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5637101245204293968, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -184004646, guid: c7c6645c670047949ad3b74e1ce899b8, type: 3}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232837908232542665, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8371891554373575204, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: statusEffect
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}

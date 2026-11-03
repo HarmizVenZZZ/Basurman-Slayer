@@ -1,0 +1,19 @@
+{
+  "name": "Ring of Health",
+  "description": "",
+  "icon": "Sprites/Item/Ring/Ring Health",
+  "tier": "T1",
+  "slotDescription": "Ring",
+  "onEquip": [],
+  "equipType": 4,
+  "soundPlace": "Sounds/Item/Ring",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Add Stat Health Max",
+      "arguments": [ 10 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

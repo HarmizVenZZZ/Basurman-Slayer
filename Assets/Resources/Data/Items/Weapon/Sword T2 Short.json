@@ -1,0 +1,17 @@
+{
+  "name": "Short Sword",
+  "description": "It is a modest sword, likely forged by a novice bladesmith.",
+  "icon": "Sprites/Item/Weapon/Short Sword",
+  "tier": "T2",
+  "damageMin": 2,
+  "damageMax": 4,
+  "rateOfFire": 0.3,
+  "range": 3,
+  "equipType": 1,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.25,
+  "actionsJson": [
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

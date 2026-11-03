@@ -1,0 +1,16 @@
+{
+  "name": "Test Armor",
+  "description": "give some defense",
+  "icon": "Sprites/Item/armor",
+  "tier": "T1",
+  "slotDescription": "Heavy Armor",
+  "onEquip": [ "10 Defense" ],
+  "equipType": 3,
+  "soundPlace": "Sounds/Item/Metal 0",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Add Stat Defense",
+      "arguments": [ 7 ]
+    }]
+}

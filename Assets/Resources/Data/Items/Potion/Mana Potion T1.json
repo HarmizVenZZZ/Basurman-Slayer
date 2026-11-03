@@ -1,0 +1,20 @@
+{
+  "name": "Mana Potion",
+  "description": "restore mana on use",
+  "icon": "Sprites/Item/Potion/Mana Potion T1",
+  "tier": "T1",
+  "amountMax": 9,
+  "onUsage": [ "Restores 50 mana points" ],
+  "soundPlace": "Sounds/Item/Bottle 0",
+  "soundPlaceVolume": 0.2,
+  "soundInteract": "Sounds/Item/Potion 0",
+  "soundInteractVolume": 0.3,
+  "actionsJson": [
+    {
+      "name": "Restore Mana",
+      "arguments": [ 50 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

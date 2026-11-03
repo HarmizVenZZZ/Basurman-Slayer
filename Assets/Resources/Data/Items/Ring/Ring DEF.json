@@ -1,0 +1,19 @@
+{
+  "name": "Ring of Defense",
+  "description": "",
+  "icon": "Sprites/Item/Ring/Ring Defense",
+  "tier": "T1",
+  "slotDescription": "Ring",
+  "onEquip": [],
+  "equipType": 4,
+  "soundPlace": "Sounds/Item/Ring",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Add Stat Defense",
+      "arguments": [ 5 ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}
