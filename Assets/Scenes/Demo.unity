@@ -51792,7 +51792,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7710086954383210093, guid: acdb90624a404aa438447006f1026065, type: 3}
       propertyPath: m_Intensity
-      value: 12.933441
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -54528,6 +54528,7 @@ GameObject:
   - component: {fileID: 1428131106}
   - component: {fileID: 1428131108}
   - component: {fileID: 1428131107}
+  - component: {fileID: 1428131109}
   m_Layer: 5
   m_Name: Background
   m_TagString: Untagged
@@ -54601,6 +54602,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1428131105}
   m_CullTransparentMesh: 1
+--- !u!114 &1428131109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1428131105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!212 &1430548195 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 6925225563005985336, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
