@@ -102,13 +102,6 @@ public class Projectile : MonoBehaviour
     {
         var ep = EnemyParameteres.inst;
         Vector3 textPos = targetPosition + new Vector3(0f, FLOAT_TEXT_HEIGHT_OFFSET, 0f);
-
-        FloatText.Create(
-            textPos,
-            ep.fTextSpeed,
-            ep.fTextTime,
-            ep.fTextSizeAdd,
-            $"- {damage}" // Интерполяция строк чище, чем конкатенация
-        );
+        FloatText.CreateDamageText(textPos, damage);
     }
 }

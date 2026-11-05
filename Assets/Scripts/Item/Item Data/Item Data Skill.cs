@@ -27,7 +27,7 @@ public class ItemDataSkill : ItemDataEquip
     public static new ItemDataSkill LoadFromJson(string text)
     {
         ItemDataSkill data = JsonUtility.FromJson<ItemDataSkill>(text);
-        data.actionsEquip = ItemActionEquip.GetActionsFromContainer(data.actionsJson);
+        data.actionsEquip = StatusActionApply.GetActionsFromContainer(data.actionsJson);
         return data;
     }
 }

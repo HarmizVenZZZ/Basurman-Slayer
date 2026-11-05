@@ -9,7 +9,7 @@ public class ItemDataWeapon : ItemDataEquip
     public static new ItemDataWeapon LoadFromJson(string text)
     {
         ItemDataWeapon data = JsonUtility.FromJson<ItemDataWeapon>(text);
-        data.actionsEquip = ItemActionEquip.GetActionsFromContainer(data.actionsJson);
+        data.actionsEquip = StatusActionApply.GetActionsFromContainer(data.actionsJson);
         return data;
     }
 }

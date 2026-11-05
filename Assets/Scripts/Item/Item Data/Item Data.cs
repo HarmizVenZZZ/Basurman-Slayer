@@ -18,7 +18,7 @@ public class ItemData
     public string icon;
     public string soundPlace;
     public float soundPlaceVolume = 0;
-    public ItemActionContainer[] actionsJson;
+    public StatusActionContainer[] actionsJson;
     public Sprite GetIcon()
         => RM.sprites[icon];
     public int amountMax = 1;

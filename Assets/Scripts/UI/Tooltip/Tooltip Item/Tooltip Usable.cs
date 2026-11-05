@@ -20,7 +20,7 @@ namespace UI
                     textOnUsage.rectTransform.sizeDelta,
                     textEquipHeight
                     );
-                foreach (ItemActionInteract action in itemDataUsable.actionsInteract)
+                foreach (StatusActionInteract action in itemDataUsable.actionsInteract)
                 {
                     textEffects.text += action.GetDescription() + "\n";
                 }

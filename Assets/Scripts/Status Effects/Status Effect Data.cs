@@ -16,7 +16,7 @@ public class StatusEffectData
     public string soundAdd;
     public string soundRemove;
     // Actions
-    public ItemActionContainer[] actionsAddJson;
+    public StatusActionContainer[] actionsAddJson;
     // TODO: actions during buff(dots-hots)
     // Data Base
     public static List<StatusEffectData> datas;

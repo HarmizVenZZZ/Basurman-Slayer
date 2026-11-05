@@ -32,4 +32,14 @@ public class FloatText : MonoBehaviour
         inst.text.text = text;
         return inst;
     }
+    public static FloatText CreateDamageText(Vector3 position, float damage)
+    { 
+        FloatText inst = Create(
+            PlayerController.GetPosition() + new Vector3(0, 1, 0),
+            EnemyParameteres.inst.fTextSpeed,
+            EnemyParameteres.inst.fTextTime,
+            EnemyParameteres.inst.fTextSizeAdd,
+            "- " + damage);
+        return inst;
+    }
 }

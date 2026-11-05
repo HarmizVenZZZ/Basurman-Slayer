@@ -64,7 +64,7 @@ namespace UI
 
             if (isSlotValid)
             {
-                if (activeShopSlot.GetCost() < PlayerInventory.inst.gold)
+                if (activeShopSlot.GetCost() <= PlayerInventory.inst.gold)
                 {
                     TransferItemToInventory(targetSlot, activeShopSlot.slot.item);
                     activeShopSlot.TakeCost();

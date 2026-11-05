@@ -5,6 +5,10 @@ public class PlayerStatDefense : PlayerStat
 {
     public override void OnChange()
     {
+        if (PlayerStats.Instance)
+        {
+            PlayerStats.Instance.defense = current;
+        }
     }
     public override Color GetColor()
     => Color.darkGray;

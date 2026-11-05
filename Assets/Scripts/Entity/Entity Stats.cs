@@ -112,7 +112,18 @@ public class EntityStats : MonoBehaviour
     //
     public StatusEffectContainer effects = new StatusEffectContainer();
     // Attack, Def, Speed, Dex, Vit, Wisdom
-    public float defense = 0;
+    public UnityEvent onDefenseChanged = new UnityEvent();
+    float _defense = 0;
+    public float defense
+    {
+        get => _defense;
+        set
+        {
+            if (value == _defense) return;
+            _defense = value;
+            onDefenseChanged.Invoke();
+        }
+    }
     public float moveSpeed = 1;
     public float attacksPerSecond = 1;
 

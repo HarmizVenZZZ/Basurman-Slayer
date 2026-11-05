@@ -35,7 +35,7 @@ namespace UI
                     textEquip.rectTransform.sizeDelta,
                     textEquipHeight
                     );
-                foreach (ItemActionEquip action in itemDataWeapon.actionsEquip)
+                foreach (StatusActionApply action in itemDataWeapon.actionsEquip)
                 {
                     textOnEquip.text += action.GetDescription() + "\n";
                 }

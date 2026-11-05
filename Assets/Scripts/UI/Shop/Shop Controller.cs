@@ -17,6 +17,13 @@ namespace UI
             inst = this;
             HideWithoutSound();
         }
+        private void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                Hide();
+            }
+        }
         //
         public Inventory inventoryBuy;
         public Inventory inventorySell;
@@ -68,6 +75,10 @@ namespace UI
         public static void Hide()
         {
             PlayerController.isControllable = true;
+            if (DraggingSlotController.Instance.activeShopSlot != null)
+            {
+                DraggingSlotController.Instance.activeShopSlot.DisableDragging();
+            }
             inst.soundClose.Play();
             HideWithoutSound();
         }

@@ -22,7 +22,7 @@ namespace UI
                     textEquip.rectTransform.sizeDelta,
                     textEquipHeight
                     );
-                foreach (ItemActionEquip action in itemDataEquip.actionsEquip)
+                foreach (StatusActionApply action in itemDataEquip.actionsEquip)
                 {
                     textOnEquip.text += action.GetDescription() + "\n";
                 }
