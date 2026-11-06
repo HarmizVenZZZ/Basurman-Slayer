@@ -28,7 +28,7 @@ namespace UI
                     Color.white);
             // Equip Text
             textOnEquip.text = "";
-            if (itemDataWeapon.onEquip.Length > 0)
+            if (itemDataWeapon.actionsEquip.Length > 0)
             {
                 textEquip.enabled = true;
                 textEquip.rectTransform.sizeDelta = Utils.ChangeY(

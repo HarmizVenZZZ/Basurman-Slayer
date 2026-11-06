@@ -1,8 +1,0 @@
-{
-  "name": "Speed Buff",
-  "description": "You used the altar, which gave you bonus speed. Its temporarily.",
-  "icon": "Sprites/Status Effect/Positive/Spd Plus",
-  "soundAdd": "Sounds/Item/Metal 0",
-  "soundRemove": 0.2,
-  "actionsJson": []
-}

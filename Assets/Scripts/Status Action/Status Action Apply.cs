@@ -26,7 +26,6 @@ public class StatusActionApply : StatusAction
         // Test for Error
         if (containers == null || containers.Length == 0)
         {
-            Debug.Log("No actions on apply !!!");
             return new StatusActionApply[0];
         }
         //

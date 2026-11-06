@@ -1,0 +1,24 @@
+{
+  "name": "Speed Buff",
+  "description": "You used the altar, which gave you bonus speed. Its temporarily.",
+  "icon": "Sprites/Status Effect/Positive/Spd Plus",
+  "effectType": 1,
+  "prefix": "altar",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+    {
+      "name": "Add Stat Speed",
+      "arguments": [ 5 ]
+    }
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+    {
+      "name": "Remove Prefix Buff",
+      "arguments": [],
+      "texts": [ "altar" ]
+    }
+  ]
+}

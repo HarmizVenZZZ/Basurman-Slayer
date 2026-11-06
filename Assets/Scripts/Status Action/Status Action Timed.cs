@@ -18,7 +18,6 @@ public class StatusActionTimed : StatusAction
         // Test for error
         if (containers == null || containers.Length == 0)
         {
-            Debug.Log("No actions on interact !!!");
             return new StatusActionTimed[0];
         }
         //

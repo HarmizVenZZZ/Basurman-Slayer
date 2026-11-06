@@ -1,0 +1,24 @@
+{
+  "name": "Dexterity Buff",
+  "description": "You used the altar, which gave you bonus dexterity. Its temporarily.",
+  "icon": "Sprites/Status Effect/Positive/Dex Plus",
+  "effectType": 1,
+  "prefix": "altar",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+    {
+      "name": "Add Stat Dexterity",
+      "arguments": [ 5 ]
+    }
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+    {
+      "name": "Remove Prefix Buff",
+      "arguments": [],
+      "texts": [ "altar" ]
+    }
+  ]
+}

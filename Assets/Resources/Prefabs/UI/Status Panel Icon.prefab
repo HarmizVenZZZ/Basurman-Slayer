@@ -398,4 +398,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.StatusEffectIcon
   imgIcon: {fileID: 7646557326038651293}
   imgDuration: {fileID: 4720959046041626106}
+  border: {fileID: 6672445006276997740}
   clicker: {fileID: 4670850680363228662}

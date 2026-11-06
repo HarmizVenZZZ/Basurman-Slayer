@@ -7,6 +7,7 @@ public class StatusActionInteract : StatusAction
         {
             new StatusActions.RestoreHealth(),
             new StatusActions.RestoreMana(),
+            new StatusActions.RemovePrefixBuff()
         };
     //
     public virtual void Interact() { }
@@ -16,7 +17,6 @@ public class StatusActionInteract : StatusAction
         // Test for error
         if (containers == null || containers.Length == 0)
         {
-            Debug.Log("No actions on interact !!!");
             return new StatusActionInteract[0];
         }
         //

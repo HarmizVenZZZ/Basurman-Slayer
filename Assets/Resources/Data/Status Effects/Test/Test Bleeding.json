@@ -1,0 +1,15 @@
+{
+  "name": "Test Bleeding",
+  "description": "Тестовое кровотечение",
+  "icon": "Sprites/Status Effect/Positive/Att Plus",
+  "effectType": 2,
+  "prefix": "poison",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+  ]
+}

@@ -20,6 +20,7 @@ public class PlayerController : MonoBehaviour, IPhysUnit
     public ParticleSystem particlesLevel;
     public Transform transformFlip;
     public NavMeshAgent agent;
+    public PlayerStats stats;
 
     [Header("Combat")]
     [SerializeField] private float atkSpeed = 1f;

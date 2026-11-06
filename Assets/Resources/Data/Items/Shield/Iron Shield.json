@@ -4,7 +4,6 @@
   "icon": "Sprites/Item/Shield/Iron Shield",
   "tier": "T2",
   "slotDescription": "Skill",
-  "onEquip": [ "10 defense", "5 vitality" ],
   "equipType": 2,
   "soundPlace": "Sounds/Item/Sword 0",
   "soundPlaceVolume": 0.3,

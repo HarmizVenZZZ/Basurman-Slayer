@@ -1,0 +1,24 @@
+{
+  "name": "Vitality Buff",
+  "description": "You used the altar, which gave you bonus vitality. Its temporarily.",
+  "icon": "Sprites/Status Effect/Positive/Vit Plus",
+  "effectType": 1,
+  "prefix": "altar",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+    {
+      "name": "Add Stat Vitality",
+      "arguments": [ 5 ]
+    }
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+    {
+      "name": "Remove Prefix Buff",
+      "arguments": [],
+      "texts": [ "altar" ]
+    }
+  ]
+}

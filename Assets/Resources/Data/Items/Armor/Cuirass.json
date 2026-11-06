@@ -10,7 +10,7 @@
   "actionsJson": [
     {
       "name": "Add Stat Defense",
-      "arguments": [ 7 ]
+      "arguments": [ 6 ]
     }
   ],
   "costGoldBuy": 10,

@@ -44,12 +44,27 @@ public class StatusEffect
     }
     //
     public void OnAdd(StatusEffectContainer container)
-    { 
-        //
+    {
+        Debug.Log("Status Effect Add: "+data.name);
+        // 1. <Status Action>-s: Apply
+        foreach (StatusActionApply action in data.actionsApply)
+        {
+            action.Apply();
+        }
+        // 2. <Status Actions>-s: Interact
+        foreach (StatusActionInteract action in data.actionsInteract)
+        {
+            action.Interact();
+        }
     }
     public void OnRemove(StatusEffectContainer container)
-    { 
-        //
+    {
+        Debug.Log("Status Effect Remove: "+data.name);
+        // 1. <Status Action>-s Apply
+        foreach (StatusActionApply action in data.actionsApply)
+        {
+            action.Cancel();
+        }
     }
     // Create
     public static StatusEffect Create(int id)

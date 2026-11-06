@@ -9,6 +9,8 @@ public class StatusEffectData
     public string name;
     public string description;
     public string icon;
+    public StatusEffectType effectType;
+    public string prefix;   // used for remove
     public Sprite GetIcon()
         => RM.sprites[icon];
     public float timerMax;
@@ -16,7 +18,12 @@ public class StatusEffectData
     public string soundAdd;
     public string soundRemove;
     // Actions
-    public StatusActionContainer[] actionsAddJson;
+    public StatusActionContainer[] actionsApplyJson;
+    public StatusActionContainer[] actionsTimedJson;
+    public StatusActionContainer[] actionsInteractJson;
+    public StatusActionApply[] actionsApply;
+    public StatusActionTimed[] actionsTimed;
+    public StatusActionInteract[] actionsInteract;
     // TODO: actions during buff(dots-hots)
     // Data Base
     public static List<StatusEffectData> datas;
@@ -36,6 +43,9 @@ public class StatusEffectData
     public static StatusEffectData LoadFromJson(string text)
     {
         StatusEffectData data = JsonUtility.FromJson<StatusEffectData>(text);
+        data.actionsApply = StatusActionApply.GetActionsFromContainer(data.actionsApplyJson);
+        data.actionsTimed = StatusActionTimed.GetActionsFromContainer(data.actionsTimedJson);
+        data.actionsInteract = StatusActionInteract.GetActionsFromContainer(data.actionsInteractJson);
         return data;
     }
 }

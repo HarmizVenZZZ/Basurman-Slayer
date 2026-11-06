@@ -7,6 +7,7 @@ namespace UI
     {
         public Image imgIcon;
         public Image imgDuration;
+        public Image border;
         public GUIClickController clicker;
         private void Start()
         {
@@ -35,6 +36,9 @@ namespace UI
                     imgIcon.sprite = target.data.GetIcon();
                 }
         }
-
+        public void SetColor(Color color)
+        {
+            border.color = color;
+        }
     }
 }

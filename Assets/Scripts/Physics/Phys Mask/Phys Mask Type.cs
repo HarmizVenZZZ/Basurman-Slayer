@@ -4,5 +4,6 @@ public enum PhysMaskType
 {
     Noone,
     Player,
-    Enemy
+    Enemy,
+    Any
 }

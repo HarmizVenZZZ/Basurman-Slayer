@@ -7,19 +7,12 @@ namespace UI
     {
         public static StatusEffectPanel inst;
         public List<StatusEffectIcon> icons;
+        public Color colorBuff;
+        public Color colorDebuff;
         private void Start()
         {
             inst = this;
             AttachToContainer(PlayerStats.Instance.effects);
-        }
-        void TestShow()
-        {
-            for (int i = 0; i < icons.Count; i++)
-            {
-                int n = i + 2;
-                if (n >= 10) n = 9;
-                icons[i].SetTarget(StatusEffect.Create((StatusEffectID)n));
-            }
         }
         StatusEffectContainer effects;
         public static void AttachToContainer(StatusEffectContainer container)
@@ -42,17 +35,29 @@ namespace UI
         }
         void OnEffectsUpdate()
         {
+            // Clear old
             if (TooltipController.inst.tooltipStatusEffect.isVisible) TooltipController.HideTooltips();
-            for (int i = 0; i < icons.Count; i++)
+            foreach (StatusEffectIcon icon in icons)
             {
-                if (effects.Count > i)
-                {
-                    icons[i].SetTarget(effects.Get(i));
-                }
-                else
-                {
-                    icons[i].SetTarget(null);
-                }
+                icon.SetTarget(null);
+            }
+            // Collect all
+            List<StatusEffect> buffs = effects.CollectAllByType(StatusEffectType.Buff);
+            List<StatusEffect> debuffs = effects.CollectAllByType(StatusEffectType.Debuff);
+            // Buffs
+            for (int i = 0; i < buffs.Count && i < icons.Count; i++)
+            {
+                icons[i].SetTarget(buffs[i]);
+                icons[i].SetColor(colorBuff);
+            }
+            // Debuffs
+            int n = 0;
+            for (int i = icons.Count-1; i >= 0; i--)
+            {
+                if (n == debuffs.Count) break;
+                icons[i].SetTarget(debuffs[n]);
+                icons[i].SetColor(colorDebuff);
+                n++;
             }
         }
     }

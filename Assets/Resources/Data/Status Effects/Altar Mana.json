@@ -1,8 +1,0 @@
-{
-  "name": "Mana Buff",
-  "description": "You used the altar, which gave you bonus mana. Its temporarily.",
-  "icon": "Sprites/Status Effect/Positive/Mana Plus",
-  "soundAdd": "Sounds/Item/Metal 0",
-  "soundRemove": 0.2,
-  "actionsJson": []
-}

@@ -7,7 +7,6 @@
   "damageMax": 1,
   "rateOfFire": 0.3,
   "range": 3,
-  "onEquip": [],
   "equipType": 1,
   "soundPlace": "Sounds/Item/Wood 1",
   "soundPlaceVolume": 0.3,

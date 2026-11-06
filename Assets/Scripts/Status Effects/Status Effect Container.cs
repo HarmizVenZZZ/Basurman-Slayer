@@ -1,6 +1,7 @@
-    using System.Collections.Generic;
-using UnityEngine.Events;
+using NUnit.Framework.Internal;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 // collects all buffs for target
 public class StatusEffectContainer
 {
@@ -10,11 +11,16 @@ public class StatusEffectContainer
     public int Count => effects.Count;
     public StatusEffect Get(int n) => effects[n];
     List<StatusEffect> effects = new List<StatusEffect>();
-    public void Add(StatusEffect effect)
+    public StatusEffect Add(StatusEffect effect)
     {
-        effects.Add(effect);
         effect.OnAdd(this);
+        effects.Add(effect);
         onUpdate.Invoke();
+        return effect;
+    }
+    public StatusEffect Add(StatusEffectID effect)
+    {
+        return Add(StatusEffect.Create(effect));
     }
     public void Remove(StatusEffect effect)
     {
@@ -29,6 +35,26 @@ public class StatusEffectContainer
         effects[n].OnRemove(this);
         effects.RemoveAt(n);
         onUpdate.Invoke();
+    }
+    public void Remove(StatusEffectID effect)
+    {
+        for (int i = Count - 1; i >= 0; i--)
+        {
+            if (effects[i].data.effectID == effect)
+            {
+                Remove(i);
+            }
+        }
+    }
+    public void RemoveByPrefix(string prefix)
+    { 
+        for (int i = Count - 1; i >= 0; i--)
+        {
+            if (effects[i].data.prefix == prefix)
+            {
+                Remove(i);
+            }
+        }
     }
     #endregion
     public void ProcessEffects()
@@ -49,5 +75,17 @@ public class StatusEffectContainer
         {
             effect.Process(this);
         }
+    }
+    public List<StatusEffect> CollectAllByType(StatusEffectType type)
+    {
+        List<StatusEffect> list = new List<StatusEffect>();
+        foreach (StatusEffect effect in effects)
+        {
+            if (effect.data.effectType == type)
+            {
+                list.Add(effect);
+            }
+        }
+        return list;
     }
 }
