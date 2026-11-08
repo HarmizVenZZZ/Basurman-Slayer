@@ -1,9 +1,9 @@
 {
   "name": "Test Bleeding",
   "description": "Тестовое кровотечение",
-  "icon": "Sprites/Status Effect/Positive/Att Plus",
+  "icon": "Sprites/Status Effect/Debuff/Bleeding",
   "effectType": 2,
-  "prefix": "poison",
+  "prefix": "bleeding",
   "soundAdd": "Sounds/Item/Metal 0",
   "soundRemove": 0.2,
   "actionsApplyJson": [

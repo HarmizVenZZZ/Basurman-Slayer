@@ -1,0 +1,15 @@
+{
+  "name": "Test Slow",
+  "description": "Тестовое замедление для дебаффа от врага",
+  "icon": "Sprites/Status Effect/Debuff/Slow",
+  "effectType": 2,
+  "prefix": "",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+  ]
+}

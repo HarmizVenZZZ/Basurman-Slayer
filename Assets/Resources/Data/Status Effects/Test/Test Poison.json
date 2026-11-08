@@ -1,7 +1,7 @@
 {
   "name": "Test Poison",
   "description": "Тестовый яд для проверки АОЕ",
-  "icon": "Sprites/Status Effect/Positive/Att Plus",
+  "icon": "Sprites/Status Effect/Debuff/Poison",
   "effectType": 2,
   "prefix": "poison",
   "soundAdd": "Sounds/Item/Metal 0",

@@ -11,5 +11,6 @@ public enum EnemyDataId : int
     InsectLittle,
     InsectMedium,
     Goat,
+    Eye,
     MAX
 }
