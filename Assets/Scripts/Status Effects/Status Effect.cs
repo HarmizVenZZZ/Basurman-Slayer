@@ -1,3 +1,4 @@
+using NUnit.Framework.Internal;
 using UnityEngine;
 using UnityEngine.Events;
 public class StatusEffect
@@ -5,8 +6,6 @@ public class StatusEffect
     public StatusEffectContainer host;
     // Data
     public StatusEffectData data;
-    public static StatusEffect Create(StatusEffectID id)
-        => Create((int)id);
     public StatusActionTimed[] actionsTimed;
     public StatusActionApply[] actionsApply;
     //
@@ -58,7 +57,6 @@ public class StatusEffect
     public void OnAdd(StatusEffectContainer container)
     {
         host = container;
-        Debug.Log("Status Effect Add: "+data.name);
         // 1. <Status Action>-s: Apply
         foreach (StatusActionApply action in actionsApply)
         {
@@ -72,7 +70,6 @@ public class StatusEffect
     }
     public void OnRemove(StatusEffectContainer container)
     {
-        Debug.Log("Status Effect Remove: "+data.name);
         // 1. <Status Action>-s Apply
         foreach (StatusActionApply action in actionsApply)
         {
@@ -80,22 +77,24 @@ public class StatusEffect
         }
     }
     // Create
+    public static StatusEffect Create(StatusEffectID id)
+        => Create((int)id);
     public static StatusEffect Create(int id)
     {
         StatusEffect effect = new StatusEffect(id);
-        if (effect.data.actionsTimedJson.Length > 0)
+        // Timed Actions
+        effect.actionsTimed = StatusActionTimed.GetActionsFromContainer(effect.data.actionsTimedJson);
+        foreach (StatusActionTimed action in effect.actionsTimed)
         {
-            effect.actionsTimed = StatusActionTimed.GetActionsFromContainer(effect.data.actionsTimedJson);
-            foreach (StatusActionTimed action in effect.actionsTimed)
-            {
-                action.host = effect;
-            }
-            effect.actionsApply = StatusActionApply.GetActionsFromContainer(effect.data.actionsApplyJson);
-            foreach (StatusActionApply action in effect.actionsApply)
-            {
-                action.host = effect;
-            }
+            action.host = effect;
         }
+        // Action Apply
+        effect.actionsApply = StatusActionApply.GetActionsFromContainer(effect.data.actionsApplyJson);
+        foreach (StatusActionApply action in effect.actionsApply)
+        {
+            action.host = effect;
+        }
+        //
         if (effect.data.timerMax > 0)
         {
             effect.durationCount = true;

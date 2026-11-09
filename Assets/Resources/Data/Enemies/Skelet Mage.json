@@ -23,7 +23,7 @@
     "prjId": 1
   },
   "moveStats": {
-    "moveSpeed": 1,
+    "moveSpeed": 1.5,
     "moveType": 1
   },
   "itemDropTable": {

@@ -22,7 +22,7 @@
     "soundAttackVolume": 0.3
   },
   "moveStats": {
-    "moveSpeed": 2,
+    "moveSpeed": 2.2,
     "moveType": 1
   },
   "itemDropTable": {

@@ -7,9 +7,17 @@
   "soundAdd": "Sounds/Item/Metal 0",
   "soundRemove": 0.2,
   "actionsApplyJson": [
+    {
+      "name": "Do Color",
+      "arguments": [ 0.5, 0.5, 1 ],
+      "texts": []
+    },
+    {
+      "name": "Do Slow Move Speed",
+      "arguments": [ 20 ],
+      "texts": []
+    }
   ],
-  "actionsTimedJson": [
-  ],
-  "actionsInteractJson": [
-  ]
+  "actionsTimedJson": [],
+  "actionsInteractJson": []
 }

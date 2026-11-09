@@ -21,7 +21,8 @@ public class StatusActionApply : StatusAction
             new StatusActions.AddStatHealthMax(),
             new StatusActions.AddStatManaMax(),
             //
-            new StatusActions.DoColor()
+            new StatusActions.DoColor(),
+            new StatusActions.DoSlowMoveSpeed()
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)

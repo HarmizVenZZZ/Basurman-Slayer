@@ -25,10 +25,10 @@ namespace EnemyAI.Move
                 lastPathUpdateTime = Time.time;
             }
 
+            host.agent.speed = host.stats.moveSpeed;
             // 🔥 УБРАЛИ ПРОВЕРКУ isStuck — теперь проверяем ТОЛЬКО remainingDistance
             if (host.agent.remainingDistance > host.agent.stoppingDistance + 0.05f)
             {
-                host.agent.speed = moveSpeed;
                 host.agent.acceleration = 9999f;
                 host.sounds.TrackTimeOfFootstep(moveSpeed);
                 FlipToPosition(position);

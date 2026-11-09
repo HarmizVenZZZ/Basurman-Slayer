@@ -48,13 +48,16 @@ public class EnemyData
     public static void ApplyToEnemy(EnemyController enemy, EnemyData data)
     {
         enemy.data = data;
-        enemy.stats.healthMax = data.health;
-        enemy.stats.health = enemy.stats.healthMax;
-        enemy.stats.rewardXp = data.rewardXp;
+        // Components
         enemy.combatAI = EnemyAI.EnemyCombatAI.CreateByContainer(data.combatStats);
         enemy.combatAI.ApplyOnEnemy(enemy);
         enemy.combatAI.UpdateAttackClipLength();
         enemy.moveAI = EnemyAI.EnemyMoveAI.CreateByContainer(data.moveStats);
         enemy.moveAI.host = enemy;
+        // Stats
+        enemy.stats.healthMax = data.health;
+        enemy.stats.health = enemy.stats.healthMax;
+        enemy.stats.rewardXp = data.rewardXp;
+        enemy.stats.moveSpeed = enemy.moveAI.moveSpeed;
     }
 }

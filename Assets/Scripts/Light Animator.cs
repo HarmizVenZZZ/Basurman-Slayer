@@ -1,7 +1,6 @@
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
-
+using UnityEditor;
 public class LightAnimator : MonoBehaviour
 {
     public AnimatedLight[] lights;

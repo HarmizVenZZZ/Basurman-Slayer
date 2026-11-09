@@ -16,7 +16,7 @@ public class StatusAction
     {
         if (container.name == GetNameForContainer())
         {
-            StatusAction action = Construct();
+            StatusAction action = Construct(); 
             action.ConfigureByContainer(container);
             return action;
         }

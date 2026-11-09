@@ -20,5 +20,6 @@ public enum StatusEffectID
     // === Negative ===
     // DoT
     Poison,
-    Bleeding
+    Bleeding,
+    Slow
 }
