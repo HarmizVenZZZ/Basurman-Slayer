@@ -11,6 +11,7 @@ public class StatusActionApply : StatusAction
     // Constructors
     static StatusActionApply[] constructors = new StatusActionApply[]
         {
+            // Stats
             new StatusActions.AddStatAttack(),
             new StatusActions.AddStatDefense(),
             new StatusActions.AddStatDexterity(),
@@ -18,7 +19,9 @@ public class StatusActionApply : StatusAction
             new StatusActions.AddStatVitality(),
             new StatusActions.AddStatWisdom(),
             new StatusActions.AddStatHealthMax(),
-            new StatusActions.AddStatManaMax()
+            new StatusActions.AddStatManaMax(),
+            //
+            new StatusActions.DoColor()
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)

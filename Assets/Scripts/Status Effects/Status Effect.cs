@@ -8,6 +8,7 @@ public class StatusEffect
     public static StatusEffect Create(StatusEffectID id)
         => Create((int)id);
     public StatusActionTimed[] actionsTimed;
+    public StatusActionApply[] actionsApply;
     //
     public void Process(StatusEffectContainer container)
     {
@@ -56,9 +57,10 @@ public class StatusEffect
     //
     public void OnAdd(StatusEffectContainer container)
     {
+        host = container;
         Debug.Log("Status Effect Add: "+data.name);
         // 1. <Status Action>-s: Apply
-        foreach (StatusActionApply action in data.actionsApply)
+        foreach (StatusActionApply action in actionsApply)
         {
             action.Apply();
         }
@@ -72,7 +74,7 @@ public class StatusEffect
     {
         Debug.Log("Status Effect Remove: "+data.name);
         // 1. <Status Action>-s Apply
-        foreach (StatusActionApply action in data.actionsApply)
+        foreach (StatusActionApply action in actionsApply)
         {
             action.Cancel();
         }
@@ -85,6 +87,11 @@ public class StatusEffect
         {
             effect.actionsTimed = StatusActionTimed.GetActionsFromContainer(effect.data.actionsTimedJson);
             foreach (StatusActionTimed action in effect.actionsTimed)
+            {
+                action.host = effect;
+            }
+            effect.actionsApply = StatusActionApply.GetActionsFromContainer(effect.data.actionsApplyJson);
+            foreach (StatusActionApply action in effect.actionsApply)
             {
                 action.host = effect;
             }

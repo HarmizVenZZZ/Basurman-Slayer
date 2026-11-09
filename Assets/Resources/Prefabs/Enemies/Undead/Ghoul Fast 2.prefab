@@ -32,6 +32,10 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0.2506775
       objectReference: {fileID: 0}
+    - target: {fileID: 2044465652716548378, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3161735802878762387, guid: cd8aa0629a971474ea706015343e0102, type: 3}
       propertyPath: m_Name
       value: Ghoul Fast 2 (Skelet)
@@ -141,9 +145,44 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+--- !u!212 &870644804269897286 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1081649988028952984, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &903932477922199367 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1124921291576656025, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1440129647912777211 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1219264318669320741, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &2254203986563741380 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2044465652716548378, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &2354583308287559198 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2574586963911098816, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &3276889305512818223 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3345670186208375281, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
 --- !u!210 &3644278311812728084 stripped
 SortingGroup:
   m_CorrespondingSourceObject: {fileID: 3568258177647280842, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &3743738905241441662 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3522802863782187680, guid: cd8aa0629a971474ea706015343e0102, type: 3}
   m_PrefabInstance: {fileID: 222906435192653790}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &3918615041829384047 stripped
@@ -157,6 +196,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e827a5a53a43e8840b28a4a9c2d069f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnimationEventCollector
+--- !u!212 &3998250164525658196 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3777200052997224330, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4053037466691355182 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4262837516877579760, guid: cd8aa0629a971474ea706015343e0102, type: 3}
@@ -165,6 +209,41 @@ Transform:
 --- !u!95 &4896468866658331551 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 4675910988470643777, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &5643756819233760123 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 5567938789224178853, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &5676087577259765592 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 5607667273966676102, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &6472953782675236373 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6540177819315364299, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &7051319560861829608 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 7119274014704422454, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &7300271100795316342 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 7374690414575153064, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &8187639154191852922 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8266280521762464420, guid: cd8aa0629a971474ea706015343e0102, type: 3}
+  m_PrefabInstance: {fileID: 222906435192653790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &8479308080398200864 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8555539664410605566, guid: cd8aa0629a971474ea706015343e0102, type: 3}
   m_PrefabInstance: {fileID: 222906435192653790}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5255125839472998888
@@ -231,9 +310,69 @@ PrefabInstance:
       propertyPath: sortingGroup
       value: 
       objectReference: {fileID: 3644278311812728084}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[0]'
+      value: 
+      objectReference: {fileID: 6472953782675236373}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2254203986563741380}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[2]'
+      value: 
+      objectReference: {fileID: 5643756819233760123}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2354583308287559198}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8479308080398200864}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[5]'
+      value: 
+      objectReference: {fileID: 7300271100795316342}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[6]'
+      value: 
+      objectReference: {fileID: 3998250164525658196}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[7]'
+      value: 
+      objectReference: {fileID: 903932477922199367}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[8]'
+      value: 
+      objectReference: {fileID: 3743738905241441662}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[9]'
+      value: 
+      objectReference: {fileID: 3276889305512818223}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[10]'
+      value: 
+      objectReference: {fileID: 7051319560861829608}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[11]'
+      value: 
+      objectReference: {fileID: 5676087577259765592}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[12]'
+      value: 
+      objectReference: {fileID: 8187639154191852922}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[13]'
+      value: 
+      objectReference: {fileID: 870644804269897286}
+    - target: {fileID: 2941798100389930491, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
+      propertyPath: 'spritesColor.Array.data[14]'
+      value: 
+      objectReference: {fileID: 1440129647912777211}
     - target: {fileID: 7186650239111573543, guid: 5d65b19b065fc7249836b696592f5861, type: 3}
       propertyPath: m_Name
-      value: Ghoul Fast 2 Variant
+      value: Ghoul Fast 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

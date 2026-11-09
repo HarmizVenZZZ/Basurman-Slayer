@@ -137,9 +137,64 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+--- !u!212 &964419027460314009 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 126207929564011584, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1075231876779108479 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 164892927229568934, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
 --- !u!210 &1539014170823764430 stripped
 SortingGroup:
   m_CorrespondingSourceObject: {fileID: 1871669732119701015, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1735208895613087838 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1492555988970766215, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1739853385838183323 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1479186050147617858, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1852331318706588073 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1519649360071100016, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &3265139837713140130 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2446079041266517627, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &3675385091716764671 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 4585715326270643238, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &3677840749679089657 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 4587052708412938272, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &4007420532070041659 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 4269160874612230114, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &4318453939322710610 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3984584465770947979, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &5164722407958080497 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 5408518747104289832, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
   m_PrefabInstance: {fileID: 910339069855551449}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &6863106206968377281 stripped
@@ -163,6 +218,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e827a5a53a43e8840b28a4a9c2d069f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnimationEventCollector
+--- !u!212 &8308184478850102189 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 9218504826866924660, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &8644349859767015602 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8886951072195286891, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &9032314745421906206 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8213183532462444231, guid: 2aadfb93f9899a542a11fd84f397d164, type: 3}
+  m_PrefabInstance: {fileID: 910339069855551449}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4971805957220081986
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -179,6 +249,62 @@ PrefabInstance:
       propertyPath: sortingGroup
       value: 
       objectReference: {fileID: 1539014170823764430}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1075231876779108479}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[1]'
+      value: 
+      objectReference: {fileID: 9032314745421906206}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[2]'
+      value: 
+      objectReference: {fileID: 5164722407958080497}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1739853385838183323}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[4]'
+      value: 
+      objectReference: {fileID: 3265139837713140130}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[5]'
+      value: 
+      objectReference: {fileID: 3677840749679089657}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1735208895613087838}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[7]'
+      value: 
+      objectReference: {fileID: 4318453939322710610}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[8]'
+      value: 
+      objectReference: {fileID: 8308184478850102189}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[9]'
+      value: 
+      objectReference: {fileID: 4007420532070041659}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[10]'
+      value: 
+      objectReference: {fileID: 3675385091716764671}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[11]'
+      value: 
+      objectReference: {fileID: 964419027460314009}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[12]'
+      value: 
+      objectReference: {fileID: 8644349859767015602}
+    - target: {fileID: 4766195284822350648, guid: af995270f3bca9f40b305359965c532e, type: 3}
+      propertyPath: 'spritesColor.Array.data[13]'
+      value: 
+      objectReference: {fileID: 1852331318706588073}
     - target: {fileID: 8592892427368453559, guid: af995270f3bca9f40b305359965c532e, type: 3}
       propertyPath: events
       value: 

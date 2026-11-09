@@ -25,7 +25,6 @@ namespace StatusActions
         {
             timeTick = container.arguments[0];
             damage = container.arguments[1];
-            Debug.Log("time: "+timeTick+"; damage: "+damage);
         }
     }
 }

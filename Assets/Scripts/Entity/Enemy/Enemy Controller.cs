@@ -7,6 +7,8 @@ public class EnemyController : MonoBehaviour, IPhysUnit
     public static Vector3 scaleFlipRight = new Vector3(1, 1, 1);
     public string debugStateName;
     public Vector3 startPosition;
+    public SpriteSortContainer spriteSortContainer;
+    public SpriteSortContainer GetSpriteSortContainer() => spriteSortContainer;
     public PhysMaskUnit physMask;
     public SoundCollector sounds;
     public Transform flipTargetTransform;

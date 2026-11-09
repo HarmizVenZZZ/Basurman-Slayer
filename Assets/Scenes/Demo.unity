@@ -1755,6 +1755,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
+  colors: []
+  spritesColor:
+  - {fileID: 452186805}
+  - {fileID: 479610214}
+  - {fileID: 922649155}
+  - {fileID: 1086048220}
+  - {fileID: 1885259687}
+  - {fileID: 1696197490}
+  - {fileID: 1430548195}
+  - {fileID: 1908941760}
+  - {fileID: 79835661}
+  - {fileID: 1254050376}
+  - {fileID: 3445650}
+  - {fileID: 508388932}
+  - {fileID: 1117885021}
+  - {fileID: 1459857479}
+  - {fileID: 1676648729}
+  - {fileID: 1578128390}
+  - {fileID: 1472749548}
+  - {fileID: 171433445}
+  - {fileID: 308671742}
   sortingGroup: {fileID: 706898538}
   sortingMode: 1
   sprites:
@@ -60332,6 +60353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f2878e4d3705d04eb7c378ed8f8beb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  spriteSortContainer: {fileID: 73943868}
   animator: {fileID: 706898533}
   animEvents: {fileID: 706898534}
   physMask: {fileID: 1941551932}

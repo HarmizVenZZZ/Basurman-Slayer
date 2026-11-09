@@ -86,6 +86,7 @@ namespace UI
                 currentState++;
                 if (currentState == 2)
                 {
+                    PlayerController.Instance.particlesLevel.Stop();
                     animate = false;
                 }
                 else

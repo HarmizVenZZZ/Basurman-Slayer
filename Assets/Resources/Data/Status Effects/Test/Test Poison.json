@@ -7,6 +7,10 @@
   "soundAdd": "Sounds/Item/Metal 0",
   "soundRemove": 0.2,
   "actionsApplyJson": [
+    {
+      "name": "Do Color",
+      "arguments": [ 0.5, 1, 0.5 ]
+    }
   ],
   "actionsTimedJson": [
     {

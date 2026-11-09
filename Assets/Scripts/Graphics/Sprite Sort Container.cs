@@ -1,11 +1,38 @@
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering;
 
 public class SpriteSortContainer : MonoBehaviour
 {
     public static List<SpriteSortContainer> containers = new List<SpriteSortContainer>();
+    // Color
+    public List<Color> colors = new List<Color>();
+    public SpriteRenderer[] spritesColor = new SpriteRenderer[0];
+    public void AddColor(Color color)
+    {
+        colors.Add(color);
+        UpdateColor();
+    }
+    public void RemoveColor(Color color)
+    {
+        if (colors.Remove(color))
+        {
+            UpdateColor();
+        }
+    }
+    public void UpdateColor()
+    {
+        Color color = Color.white;
+        if (colors.Count > 0)
+        {
+            color = colors[0];
+        }
+        foreach (SpriteRenderer sprite in spritesColor)
+        {
+            sprite.color = color;
+        }
+    }
+    //
     public SortingGroup sortingGroup;
     public enum Mode
     {

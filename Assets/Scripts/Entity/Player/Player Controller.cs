@@ -13,6 +13,8 @@ public class PlayerController : MonoBehaviour, IPhysUnit
 
     #region References
     [Header("Components")]
+    public SpriteSortContainer spriteSortContainer;
+    public SpriteSortContainer GetSpriteSortContainer() => spriteSortContainer;
     public Animator animator;
     public AnimationEventCollector animEvents;
     public PhysMaskUnit physMask;

@@ -27,7 +27,6 @@ public class PhysMaskArea : MonoBehaviour
             }
             if (maskIsValid)
             {
-                Debug.Log("Enter");
                 units.Add(phys);
                 onUnitEnter.Invoke(phys.host);
             }
@@ -40,7 +39,6 @@ public class PhysMaskArea : MonoBehaviour
         {
             if (units.Remove(phys))
             {
-                Debug.Log("Leave");
                 onUnitLeave.Invoke(phys.host);
             }
         }
