@@ -11,6 +11,7 @@ using UnityEngine;
  */
 public class StatusAction
 {
+    public StatusEffect host;
     public StatusAction TryToConstruct(StatusActionContainer container)
     {
         if (container.name == GetNameForContainer())

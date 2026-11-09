@@ -27,6 +27,7 @@ public class EnemyController : MonoBehaviour, IPhysUnit
         startPosition = transform.position;
         physMask.host = this;
         stats.onHealthZero.AddListener(Kill);
+        stats.host = this;
         EnemyData.ApplyToEnemy(this, enemyDataId);
         //
         agent.updateRotation = false;
@@ -35,6 +36,10 @@ public class EnemyController : MonoBehaviour, IPhysUnit
     void Update()
     {
         state.Process();
+        if (state is not EnemyStates.Death)
+        {
+            stats.Process();
+        }
     }
     // AI State
     public EnemyState state;

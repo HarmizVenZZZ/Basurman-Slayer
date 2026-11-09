@@ -1,4 +1,3 @@
-using NUnit.Framework.Internal;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
@@ -13,6 +12,7 @@ public class StatusEffectContainer
     List<StatusEffect> effects = new List<StatusEffect>();
     public StatusEffect Add(StatusEffect effect)
     {
+        effect.host = this;
         effect.OnAdd(this);
         effects.Add(effect);
         onUpdate.Invoke();

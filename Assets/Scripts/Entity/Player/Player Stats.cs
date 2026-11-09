@@ -96,6 +96,7 @@ public class PlayerStats : EntityStats
         manaRegen = statWisdom.GetManaRegen();
         //
         effects.host = this;
+        host = PlayerController.Instance;
         if (PlayerInventory.inst)
         {
             weapon.AttachItemSlot(PlayerInventory.inst.slotWeapon);

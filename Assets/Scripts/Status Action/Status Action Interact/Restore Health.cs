@@ -4,7 +4,7 @@ namespace StatusActions
 {
     public class RestoreHealth : StatusActionInteract
     {
-        public int amount;
+        public float amount;
         public override StatusAction Construct()
             => new RestoreHealth();
         public override string GetNameForContainer()

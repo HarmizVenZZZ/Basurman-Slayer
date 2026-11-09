@@ -4,7 +4,7 @@ namespace StatusActions
 {
     public class AddStat : StatusActionApply
     {
-        public int amount;
+        public float amount;
         public override void ConfigureByContainer(StatusActionContainer container)
         {
             amount = container.arguments[0];

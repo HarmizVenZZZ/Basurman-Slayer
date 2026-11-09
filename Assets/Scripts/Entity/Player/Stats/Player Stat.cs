@@ -8,8 +8,8 @@ using UnityEngine.Events;
 public class PlayerStat
 {
     public UnityEvent onChanged = new UnityEvent();
-    int _current;
-    public int current
+    float _current;
+    public float current
     {
         get => _current;
         set

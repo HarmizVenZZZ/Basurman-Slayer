@@ -2,13 +2,24 @@ using UnityEngine;
 using UnityEngine.Events;
 public class StatusEffect
 {
+    public StatusEffectContainer host;
     // Data
     public StatusEffectData data;
     public static StatusEffect Create(StatusEffectID id)
         => Create((int)id);
+    public StatusActionTimed[] actionsTimed;
     //
     public void Process(StatusEffectContainer container)
     {
+        //
+        foreach (StatusActionTimed action in actionsTimed)
+        {
+            if (action.IsTimed())
+            {
+                action.DoTickAction();
+            }
+        }
+        //
         if (durationCount)
         {
             duration -= Time.deltaTime;
@@ -70,6 +81,14 @@ public class StatusEffect
     public static StatusEffect Create(int id)
     {
         StatusEffect effect = new StatusEffect(id);
+        if (effect.data.actionsTimedJson.Length > 0)
+        {
+            effect.actionsTimed = StatusActionTimed.GetActionsFromContainer(effect.data.actionsTimedJson);
+            foreach (StatusActionTimed action in effect.actionsTimed)
+            {
+                action.host = effect;
+            }
+        }
         if (effect.data.timerMax > 0)
         {
             effect.durationCount = true;

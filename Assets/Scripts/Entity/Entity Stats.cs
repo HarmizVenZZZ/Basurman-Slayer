@@ -3,6 +3,8 @@ using UnityEngine.Events;
 
 public class EntityStats : MonoBehaviour
 {
+    public IPhysUnit host;
+    //
     #region Resources
     #region Health
     public readonly UnityEvent onHealthChanged = new UnityEvent();

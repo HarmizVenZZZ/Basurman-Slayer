@@ -4,13 +4,29 @@ using UnityEngine;
 //
 public class StatusActionTimed : StatusAction
 {
-
+    public float timeTick;
+    public float time;
     // static
     static StatusActionTimed[] constructors = new StatusActionTimed[]
         {
-
+            new StatusActions.DoT()
         };
     //
+    public virtual void DoTickAction()
+    { 
+    
+    }
+    public bool IsTimed()
+    {
+        time += Time.deltaTime;
+        if (time >= timeTick)
+        {
+            time -= timeTick;
+            DoTickAction();
+            return true;
+        }
+        return false;
+    }
     public virtual void Interact() { }
     //
     public static StatusActionTimed[] GetActionsFromContainer(StatusActionContainer[] containers)

@@ -11,6 +11,10 @@ public class EnemyStats : EntityStats
     }
     private void Update()
     {
+        
+    }
+    public void Process()
+    {
         effects.ProcessEffects();
     }
 }

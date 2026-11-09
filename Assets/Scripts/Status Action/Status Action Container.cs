@@ -4,6 +4,6 @@ using UnityEngine;
 public class StatusActionContainer
 {
     public string name;
-    public int[] arguments;
+    public float[] arguments;
     public string[] texts;
 }

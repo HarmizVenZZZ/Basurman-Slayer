@@ -9,6 +9,10 @@
   "actionsApplyJson": [
   ],
   "actionsTimedJson": [
+    {
+      "name": "DoT",
+      "arguments": [ 1, 0.5 ]
+    }
   ],
   "actionsInteractJson": [
   ]

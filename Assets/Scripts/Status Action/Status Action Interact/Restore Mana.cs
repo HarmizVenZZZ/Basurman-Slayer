@@ -4,7 +4,7 @@ namespace StatusActions
 {
     public class RestoreMana : StatusActionInteract
     {
-        public int amount;
+        public float amount;
         public override StatusAction Construct()
         => new RestoreMana();
         public override string GetNameForContainer()
