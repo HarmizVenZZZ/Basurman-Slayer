@@ -13,7 +13,7 @@ public class StatusEffectData
     public string prefix;   // used for remove
     public Sprite GetIcon()
         => RM.sprites[icon];
-    public float timerMax;
+    public float duration;
     // Sounds
     public string soundAdd;
     public string soundRemove;

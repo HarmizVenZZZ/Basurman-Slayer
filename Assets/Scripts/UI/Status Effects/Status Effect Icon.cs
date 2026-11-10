@@ -14,6 +14,14 @@ namespace UI
             clicker.onEnter.AddListener(MouseEnter);
             clicker.onLeave.AddListener(MouseLeave);
         }
+        private void Update()
+        {
+            if (target != null
+                && imgDuration.gameObject.activeInHierarchy)
+            {
+                UpdateDuration();
+            }
+        }
         void MouseEnter() 
         {
             TooltipController.ShowTooltipStatusEffect(target);
@@ -29,16 +37,28 @@ namespace UI
             if (target == null)
             {
                 gameObject.SetActive(false);
+                return;
             }
+            // if target != null
+            gameObject.SetActive(true);
+            imgIcon.sprite = target.data.GetIcon();
+            if (target.isDurationCounting)
+            {
+                imgDuration.gameObject.SetActive(true);
+                UpdateDuration();
+            }   
             else
                 {
-                    gameObject.SetActive(true);
-                    imgIcon.sprite = target.data.GetIcon();
+                    imgDuration.gameObject.SetActive(false);
                 }
         }
         public void SetColor(Color color)
         {
             border.color = color;
+        }
+        void UpdateDuration()
+        {
+            imgDuration.fillAmount = 1f - target.duration / target.data.duration;
         }
     }
 }

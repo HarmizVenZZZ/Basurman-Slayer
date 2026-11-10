@@ -44440,6 +44440,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 10b234303439b3d44bfcd9bfad140b1b, type: 3}
   - {fileID: 4900000, guid: 13055486d72a1094d8c8102d2af77ad1, type: 3}
   - {fileID: 4900000, guid: a2e2cc07f48ee7d409dc2ac6be7d8952, type: 3}
+  - {fileID: 4900000, guid: 2915c1d0663c81345bc24cfca3c9a190, type: 3}
   projectiles:
   - {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
   - {fileID: 2621298198953412730, guid: 1d186bf9b7ce70b4ea268acee29358b2, type: 3}
@@ -49187,7 +49188,9 @@ MonoBehaviour:
   moveSpeed: 1
   attacksPerSecond: 1
   statIdDebug: 0
-  debugControl: 0
+  debugControlStat: 0
+  debugControlDebuff: 1
+  statusEffectId: 15
   stats: []
   statAttack:
     onChanged:

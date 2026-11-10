@@ -17,7 +17,6 @@ namespace StatusActions
         }
         public override void Interact()
         {
-            Debug.Log("Remove Altar Buffs");
             StatusEffectContainer effects = PlayerStats.Instance.effects;
             effects.RemoveByPrefix(prefix);
         }

@@ -2,7 +2,11 @@
   "name": "Test Status Effect",
   "description": "1st status effect for test of UI, timer and control(adding-removing)",
   "icon": "Sprites/Item/armor",
+  "effectType": 1,
+  "prefix": "",
   "soundAdd": "Sounds/Item/Metal 0",
   "soundRemove": 0.2,
-  "actionsJson": []
+  "actionsApplyJson": [],
+  "actionsTimedJson": [],
+  "actionsInteractJson": []
 }

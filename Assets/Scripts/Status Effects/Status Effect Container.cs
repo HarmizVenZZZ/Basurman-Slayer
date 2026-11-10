@@ -59,17 +59,6 @@ public class StatusEffectContainer
     #endregion
     public void ProcessEffects()
     {
-        if (Input.GetKeyDown(KeyCode.Z))
-        {
-            Add(StatusEffect.Create(StatusEffectID.AltarAttack));
-        }
-        if (Input.GetKeyDown(KeyCode.X))
-        {
-            if (effects.Count > 0)
-            {
-                Remove(0);
-            }
-        }
         StatusEffect[] effs = effects.ToArray();
         foreach (StatusEffect effect in effs)
         {

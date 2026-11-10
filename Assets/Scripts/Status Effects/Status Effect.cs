@@ -20,7 +20,7 @@ public class StatusEffect
             }
         }
         //
-        if (durationCount)
+        if (isDurationCounting)
         {
             duration -= Time.deltaTime;
             if (duration <= 0)
@@ -32,7 +32,7 @@ public class StatusEffect
     }
     // Duration
     public float duration;
-    public bool durationCount = false;
+    public bool isDurationCounting = false;
     //
     public UnityEvent onStacksChange = new UnityEvent();
     int _stacks = 1;
@@ -51,7 +51,7 @@ public class StatusEffect
     public void AddStack(int add)
     {
         stacks += add;
-        if (data.timerMax > 0) duration = data.timerMax;
+        if (data.duration > 0) duration = data.duration;
     }
     //
     public void OnAdd(StatusEffectContainer container)
@@ -95,9 +95,10 @@ public class StatusEffect
             action.host = effect;
         }
         //
-        if (effect.data.timerMax > 0)
+        if (effect.data.duration > 0)
         {
-            effect.durationCount = true;
+            effect.isDurationCounting = true;
+            effect.duration = effect.data.duration;
         }
         return effect;
     }

@@ -1,0 +1,12 @@
+{
+  "name": "Test Timed",
+  "description": "",
+  "icon": "Sprites/Status Effect/Positive/Wis Plus",
+  "effectType": 2,
+  "duration": "2",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [],
+  "actionsTimedJson": [],
+  "actionInteractJson": []
+}

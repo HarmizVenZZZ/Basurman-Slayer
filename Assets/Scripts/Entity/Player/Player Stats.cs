@@ -10,16 +10,18 @@ public class PlayerStats : EntityStats
     #region Debug
     [Header("Debug")]
     public int statIdDebug = 0;
-    public bool debugControl = false;
+    public bool debugControlStat = false;
+    public bool debugControlDebuff = false;
+    public StatusEffectID statusEffectId;
     public PlayerStat GetCurrentStat() => stats[statIdDebug];
     private void DebugCurrentStat()
     {
         Debug.Log($"Current Stat: {GetCurrentStat()} [{statIdDebug}]");
     }
 
-    void DebugControl()
+    void DebugControlStats()
     {
-        if (!debugControl) return;
+        if (!debugControlStat) return;
 
         if (Input.GetKeyDown(KeyCode.C))
         {
@@ -32,8 +34,16 @@ public class PlayerStats : EntityStats
             DebugCurrentStat();
         }
 
-        if (Input.GetKeyDown(KeyCode.Z)) GetCurrentStat().current++;
+        if (Input.GetKeyDown(KeyCode.Z))
+        {
+            GetCurrentStat().current++;
+        }
         if (Input.GetKeyDown(KeyCode.X)) GetCurrentStat().current--;
+    }
+    void DebugControlDebuff()
+    {
+        if (!debugControlDebuff) return;
+        if (Input.GetKeyDown(KeyCode.Z)) effects.Add(statusEffectId);
     }
     #endregion
 
@@ -110,7 +120,8 @@ public class PlayerStats : EntityStats
         effects.ProcessEffects();
         HandleRegeneration();
         skill.CountCooldown();
-        DebugControl();
+        DebugControlStats();
+        DebugControlDebuff();
     }
 
     #region Combat & Skills

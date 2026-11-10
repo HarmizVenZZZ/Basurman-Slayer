@@ -21,5 +21,6 @@ public enum StatusEffectID
     // DoT
     Poison,
     Bleeding,
-    Slow
+    Slow,
+    TestTimed
 }
