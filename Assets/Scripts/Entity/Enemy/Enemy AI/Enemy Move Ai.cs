@@ -7,7 +7,6 @@ namespace EnemyAI
         public static Vector3 transformScaledRight = new Vector3(1, 1, 1);
         public static Vector3 transformScaledLeft = new Vector3(-1, 1, 1);
         public EnemyController host;
-        public float moveSpeed;
         // Control
         public virtual bool MoveTo(Vector3 position) => false;
         public virtual bool CanMoveTo(Vector3 position) 
@@ -47,7 +46,6 @@ namespace EnemyAI
         {
             EnemyMoveAI move = CreateByType(container.moveType);
             //
-            move.moveSpeed = container.moveSpeed;
             //
             return move;
         }

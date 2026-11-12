@@ -7,7 +7,7 @@ namespace UI
     {
         public TextMeshProUGUI textName;
         public TextMeshProUGUI textDescription;
-        public StatusEffect target;
+        [System.NonSerialized] public StatusEffect target;
         public void UpdateText()
         {
             textName.text = target.data.name;

@@ -25,7 +25,6 @@ public class PlayerController : MonoBehaviour, IPhysUnit
     public PlayerStats stats;
 
     [Header("Combat")]
-    [SerializeField] private float atkSpeed = 1f;
     [SerializeField] private float prjSpeed = 10f;
     [SerializeField] private float prjDist = 5f;
     [SerializeField] private Projectile prjPrefab;
@@ -47,8 +46,6 @@ public class PlayerController : MonoBehaviour, IPhysUnit
         //
         particlesLevel.Play();
         particlesLevel.Stop();
-        //
-        PlayerStats.Instance.statDexterity.UpdateAnimatorValue();
     }
     void Update()
     {
@@ -83,11 +80,11 @@ public class PlayerController : MonoBehaviour, IPhysUnit
         if (isMoving)
         {
             // Animation
-            animator.SetFloat("MoveSpeed", PlayerStats.Instance.moveSpeed / PlayerStatSpeed.ANIMATION_PROP);
+            animator.SetFloat("MoveSpeed", PlayerStats.Instance.moveSpeed.Result / PlayerStatSpeed.ANIMATION_PROP);
             if (move.x > 0) transformFlip.localScale = scaleFlipRight;
             else if (move.x < 0) transformFlip.localScale = scaleFlipLeft;
             // Move
-            Vector3 movement = move.normalized * PlayerStats.Instance.moveSpeed * Time.deltaTime;
+            Vector3 movement = move.normalized * PlayerStats.Instance.moveSpeed.Result * Time.deltaTime;
             agent.Move(movement);
         }
         else
@@ -107,32 +104,31 @@ public class PlayerController : MonoBehaviour, IPhysUnit
     #region Combat
     void InputAttack()
     {
-        if (isControllable)
+        if (!isControllable) return;
+        //
+        if (isAttacking)
         {
-            if (!isAttacking)
+            // Stop Attack if no weapon
+            if (PlayerStats.Instance.weapon.IsEmpty)
             {
-                if (UI.FreeSpaceController.inst.mouseLeftClicked)
-                {
-                    if (PlayerStats.Instance.weapon.IsEmpty)
-                    {
-                        ShowNoWeaponError();
-                    }
-                    else
-                    {
-                        isAttacking = true;
-                        animator.Play("Attack", 1);
-                    }
-                }
+                animator.Play("Attack", 1, 0);
+                animator.Play("NOONE", 1);
+                UI.FreeSpaceController.inst.LeftClickZeroing();
+                isAttacking = false;
             }
-            else
+        }
+        else
+        {
+            if (UI.FreeSpaceController.inst.mouseLeftClicked)
             {
-                // Stop Attack if no weapon
                 if (PlayerStats.Instance.weapon.IsEmpty)
                 {
-                    animator.Play("Attack", 1, 0);
-                    animator.Play("NOONE", 1);
-                    UI.FreeSpaceController.inst.LeftClickZeroing();
-                    isAttacking = false;
+                    ShowNoWeaponError();
+                }
+                else
+                {
+                    isAttacking = true;
+                    animator.Play("Attack", 1);
                 }
             }
         }
@@ -152,7 +148,6 @@ public class PlayerController : MonoBehaviour, IPhysUnit
             ProjectileID.SwordSwing
             );
         prj.damage = PlayerStats.Instance.GetDamageValueMultiplied();
-        //Debug.Log("Damage: "+ prj.damage);    // debug attack value
     }
     void OnAttackRelax()
     {

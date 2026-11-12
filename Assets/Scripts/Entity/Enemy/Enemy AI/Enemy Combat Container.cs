@@ -9,7 +9,7 @@ namespace EnemyAI
         public int damageMax;
         public float timeAfterAttackMin;
         public float timeAfterAttackMax;
-        public float attackTime;
+        public float attacksPerSecond;
         public float attackDistanceStart;
         public float attackDistanceStop;
         public float prjDistance;

@@ -112,21 +112,9 @@ public class EntityStats : MonoBehaviour
     }
     #endregion
     //
-    public StatusEffectContainer effects = new StatusEffectContainer();
+    [System.NonSerialized] public StatusEffectContainer effects = new StatusEffectContainer();
     // Attack, Def, Speed, Dex, Vit, Wisdom
-    public UnityEvent onDefenseChanged = new UnityEvent();
-    float _defense = 0;
-    public float defense
-    {
-        get => _defense;
-        set
-        {
-            if (value == _defense) return;
-            _defense = value;
-            onDefenseChanged.Invoke();
-        }
-    }
-    public float moveSpeed = 1;
-    public float attacksPerSecond = 1;
-
+    [System.NonSerialized] public EntityModifiedStat attacksPerSecond = new EntityModifiedStat(1);
+    [System.NonSerialized] public EntityModifiedStat defense = new EntityModifiedStat(0);
+    [System.NonSerialized] public EntityModifiedStat moveSpeed = new EntityModifiedStat(1);
 }

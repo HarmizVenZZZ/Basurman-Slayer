@@ -25,15 +25,15 @@ namespace EnemyAI.Move
                 lastPathUpdateTime = Time.time;
             }
 
-            host.agent.speed = host.stats.moveSpeed;
+            host.agent.speed = host.stats.moveSpeed.Result;
             // 🔥 УБРАЛИ ПРОВЕРКУ isStuck — теперь проверяем ТОЛЬКО remainingDistance
             if (host.agent.remainingDistance > host.agent.stoppingDistance + 0.05f)
             {
                 host.agent.acceleration = 9999f;
-                host.sounds.TrackTimeOfFootstep(moveSpeed);
+                host.sounds.TrackTimeOfFootstep(host.stats.moveSpeed.Result);
                 FlipToPosition(position);
                 host.animator.SetAnimation(EnemyAnimator.State.Walk);
-                host.animator.animator.SetFloat("Move Speed", moveSpeed);
+                host.animator.animator.SetFloat("Move Speed", host.stats.moveSpeed.Result);
                 return false; // Ещё идёт
             }
             else

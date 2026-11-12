@@ -93,9 +93,11 @@ public class PlayerStats : EntityStats
         // Attack
         // Defense
         // Speed
-        moveSpeed = statSpeed.GetMoveSpeed();
+        moveSpeed.amount = statSpeed.GetMoveSpeed();
         // Dexterity
-        attacksPerSecond = statDexterity.GetAttacksPerSecond();
+        attacksPerSecond.amount = statDexterity.GetAttacksPerSecond();
+        attacksPerSecond.onChange.AddListener(OnAttackSpeedUpdate);
+        OnAttackSpeedUpdate();
         // Vitality
         healthMax = 10;
         health = 10;
@@ -127,6 +129,16 @@ public class PlayerStats : EntityStats
     #region Combat & Skills
     public int GetDamageValueMultiplied()
         => Mathf.Max(1, (int)(statAttack.attackMultiplier * weapon.GetDamageValue()));
+    public const float ANIMATION_SECOND = 60f;
+    public const float ANIMATION_TIME = 40f;
+    public static float GetAnimationProp() => (ANIMATION_TIME / ANIMATION_SECOND);
+    void OnAttackSpeedUpdate()
+    {
+        PlayerController.Instance.animator.SetFloat(
+            "AttackSpeed",
+            attacksPerSecond.Result * GetAnimationProp()
+            );
+    }
     // Use Skill
     void TryToUseSkill()
     {

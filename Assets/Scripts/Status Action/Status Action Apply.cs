@@ -22,7 +22,7 @@ public class StatusActionApply : StatusAction
             new StatusActions.AddStatManaMax(),
             //
             new StatusActions.DoColor(),
-            new StatusActions.DoSlowMoveSpeed()
+            new StatusActions.ChangeModifiedStat(),
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)

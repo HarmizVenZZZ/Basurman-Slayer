@@ -9,13 +9,19 @@
   "actionsApplyJson": [
     {
       "name": "Do Color",
-      "arguments": [ 0.5, 0.5, 1 ],
+      "arguments": [ 0.7, 0.7, 1 ],
       "texts": []
     },
     {
-      "name": "Do Slow Move Speed",
-      "arguments": [ 20 ],
-      "texts": []
+      "name": "Change Modified Stat",
+      "arguments": [ -20 ],
+      "texts": ["Move Speed"]
+    },
+
+    {
+      "name": "Change Modified Stat",
+      "arguments": [ -20 ],
+      "texts": ["Attacks Per Second"]
     }
   ],
   "actionsTimedJson": [],

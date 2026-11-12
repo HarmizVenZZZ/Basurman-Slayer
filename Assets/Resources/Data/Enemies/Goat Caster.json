@@ -1,0 +1,37 @@
+{
+  "name": "Skelet Mage",
+  "description": "",
+  "level": "5",
+  "health": 15,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 5,
+  "combatStats": {
+    "damageMin": 5,
+    "damageMax": 8,
+    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attacksPerSecond": 1,
+    "attackDistanceStart": 4,
+    "attackDistanceStop": 5,
+    "prjDistance": 4,
+    "prjSpeed": 4,
+    "canMoveDuringAttack": false,
+    "combatType": 4,
+    "soundAttack": "Sounds/Attack/Fireball 0",
+    "soundAttackVolume": 0.3,
+    "prjId": 1
+  },
+  "moveStats": {
+    "moveSpeed": 1.5,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": 27,
+        "dropChance": 10
+      }
+    ]
+  }
+}

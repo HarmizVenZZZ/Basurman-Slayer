@@ -133,6 +133,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6916184139198366261, guid: 4e754ebd80af7ec45a50a126c92d3adc, type: 3}
+      propertyPath: enemyDataId
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6916184139198366261, guid: 4e754ebd80af7ec45a50a126c92d3adc, type: 3}
       propertyPath: flipTargetTransform
       value: 
       objectReference: {fileID: 8623640935883975503}
@@ -260,19 +264,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3267575223381418094, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.16176423
+      value: 0.16176403
       objectReference: {fileID: 0}
     - target: {fileID: 3267575223381418094, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.98682946
+      value: 0.9868295
       objectReference: {fileID: 0}
     - target: {fileID: 3844303345655596568, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.25133505
+      value: 0.2513349
       objectReference: {fileID: 0}
     - target: {fileID: 3844303345655596568, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.96790016
+      value: -0.9679002
       objectReference: {fileID: 0}
     - target: {fileID: 4238028854739755256, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalPosition.x
@@ -332,11 +336,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7833784381622572974, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9868364
+      value: 0.9868365
       objectReference: {fileID: 0}
     - target: {fileID: 7833784381622572974, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.1617219
+      value: 0.16172148
       objectReference: {fileID: 0}
     - target: {fileID: 7920147298805418991, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.w

@@ -16,7 +16,7 @@ public class PlayerStatSpeed : PlayerStat
     public override void OnChange()
     {
         if (PlayerStats.Instance)
-        PlayerStats.Instance.moveSpeed = GetMoveSpeed();
+        PlayerStats.Instance.moveSpeed.amount = GetMoveSpeed();
     }
     public float GetMoveSpeed()
         => 2f + (current / fDivide) * fMultiplier;
@@ -29,5 +29,5 @@ public class PlayerStatSpeed : PlayerStat
     public override string GetDescription()
     => "Formula: 2 + "+ Utils.GetColoredString( "SPD", GetColor())+" * "+(fMultiplier / fDivide);
     public override string GetResult()
-    => PlayerStats.Instance.moveSpeed + " meters / second";
+    => PlayerStats.Instance.moveSpeed.Result + " meters / second";
 }

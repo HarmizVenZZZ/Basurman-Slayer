@@ -58,6 +58,7 @@ public class EnemyData
         enemy.stats.healthMax = data.health;
         enemy.stats.health = enemy.stats.healthMax;
         enemy.stats.rewardXp = data.rewardXp;
-        enemy.stats.moveSpeed = enemy.moveAI.moveSpeed;
+        enemy.stats.moveSpeed.amount = enemy.data.moveStats.moveSpeed;
+        enemy.stats.attacksPerSecond.amount = enemy.combatAI.stats.attacksPerSecond;
     }
 }

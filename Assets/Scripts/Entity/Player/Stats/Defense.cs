@@ -7,7 +7,7 @@ public class PlayerStatDefense : PlayerStat
     {
         if (PlayerStats.Instance)
         {
-            PlayerStats.Instance.defense = current;
+            PlayerStats.Instance.defense.amount = current;
         }
     }
     public override Color GetColor()
