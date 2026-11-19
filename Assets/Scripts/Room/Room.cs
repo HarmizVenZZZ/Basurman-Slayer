@@ -5,12 +5,11 @@ public class Room : MonoBehaviour
     public Transform playerStartPosition;
     public void MovePlayerToStart()
     {
-        PlayerController.Instance.transform.position = playerStartPosition.position;
+        PlayerController.Instance.agent.Warp(playerStartPosition.position);
     }
     public void Activate()
     {
         gameObject.SetActive(true);
-        MovePlayerToStart();
     }
     public void Deactivate()
     {

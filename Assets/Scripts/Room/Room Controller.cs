@@ -6,10 +6,22 @@ public class RoomController : MonoBehaviour
     public Room[] roomPrefabs = new Room[0];
     public List<Room> roomCreated = new List<Room>();
     public Room roomActive = null;
-    public void CreateRoom(int index)
+    public int initRoomIndex = 0;
+    // Init
+    public GameObject[] prefabsToInit = new GameObject[0];
+    void Init()
+    {
+        foreach (GameObject obj in prefabsToInit)
+        {
+            Instantiate(obj);
+        }
+    }
+    //
+    public Room CreateRoom(int index)
     {
         Room room = Instantiate(roomPrefabs[0]);
-
+        room.Deactivate();
+        return room;
     }
     public void DeactivateCurrentRoom()
     {
@@ -27,7 +39,12 @@ public class RoomController : MonoBehaviour
     }
     void Start()
     {
-        
+        Room room = CreateRoom(initRoomIndex);
+        ActivateRoom(room);
+        Init();
+        PlayerController.Instance.agent.enabled = true;
+        room.MovePlayerToStart();
+        CameraController.MoveToPlayer();
     }
 
     // Update is called once per frame

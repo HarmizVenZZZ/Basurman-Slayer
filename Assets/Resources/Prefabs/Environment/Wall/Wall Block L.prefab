@@ -53,12 +53,16 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3010671514762027169, guid: 3ea992ef043d33741ae604b7857bbf31, type: 3}
+      propertyPath: isWall
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3010671514762027169, guid: 3ea992ef043d33741ae604b7857bbf31, type: 3}
       propertyPath: offsetZ
       value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 3029808885866592956, guid: 3ea992ef043d33741ae604b7857bbf31, type: 3}
       propertyPath: m_Name
-      value: Wall Block Variant
+      value: Wall Block L
       objectReference: {fileID: 0}
     - target: {fileID: 4405033774634024777, guid: 3ea992ef043d33741ae604b7857bbf31, type: 3}
       propertyPath: m_Size.x

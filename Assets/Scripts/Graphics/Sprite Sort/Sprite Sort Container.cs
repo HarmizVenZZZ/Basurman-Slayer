@@ -1,11 +1,11 @@
-using System.Collections.Generic;
+ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering;
 
 public class SpriteSortContainer : MonoBehaviour
 {
     public static List<SpriteSortContainer> containers = new List<SpriteSortContainer>();
-    // Color
+    // --- Color ---
     public List<Color> colors = new List<Color>();
     public SpriteRenderer[] spritesColor = new SpriteRenderer[0];
     public void AddColor(Color color)
@@ -32,7 +32,7 @@ public class SpriteSortContainer : MonoBehaviour
             sprite.color = color;
         }
     }
-    //
+    // ---
     public SortingGroup sortingGroup;
     public enum Mode
     {
@@ -43,7 +43,11 @@ public class SpriteSortContainer : MonoBehaviour
     public Mode sortingMode;
     public SpriteRenderer[] sprites;
     public int[] orders;
+
+    [Header("Sorting Settings")]
     public float offsetZ = 0; 
+    public bool isWall = false;
+    //
     public float SortPosition => transform.position.z + offsetZ;
     public void Start()
     {
@@ -86,7 +90,27 @@ public class SpriteSortContainer : MonoBehaviour
     }
     public static void SortOrders()
     {
-        containers.Sort((a, b) => b.SortPosition.CompareTo(a.SortPosition));
+        containers.Sort((a, b) =>
+        {
+            // 1. Основная сортировка по Z (глубине)
+            int zCompare = b.SortPosition.CompareTo(a.SortPosition);
+            if (zCompare != 0)
+            {
+                return zCompare;
+            }
+            // 2. Если Z одинаковый и оба объекта - стены, сортируем по X (слева направо)
+            // Правая стена (больше X) должна быть в списке позже, чтобы получить больший sortingOrder
+            if (a.isWall && b.isWall)
+            {
+                int xCompare = a.transform.position.x.CompareTo(b.transform.position.x);
+                if (xCompare != 0)
+                {
+                    return xCompare;
+                }
+            }
+            return zCompare;
+        });
+
         int max = 0;
         foreach (SpriteSortContainer container in containers)
         {
