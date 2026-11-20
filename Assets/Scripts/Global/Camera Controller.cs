@@ -4,22 +4,26 @@ public class CameraController : MonoBehaviour
 {
     //
     public static CameraController Instance { get; private set; }
+    public static Vector3 startPosition = Vector3.zero;
     private void Start()
     {
         Instance = this;
+        SetPosition(startPosition);
     }
     public static Vector3 GetPosition()
         => Instance.transform.position;
-    public static void SetPosition(Vector3 position)
+    public static bool SetPosition(Vector3 position)
     {
         if (Instance)
         {
             Instance.transform.position = position;
+            return true;
         }
+        return false;
     }
-    public static void MoveToPlayer()
+    public static bool MoveToPlayer()
     {
-        SetPosition(PlayerController.GetPosition());
+        return SetPosition(PlayerController.GetPosition());
     }
     // Follow Target 
     public enum TargetType

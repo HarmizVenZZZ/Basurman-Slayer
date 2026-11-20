@@ -44,7 +44,10 @@ public class RoomController : MonoBehaviour
         Init();
         PlayerController.Instance.agent.enabled = true;
         room.MovePlayerToStart();
-        CameraController.MoveToPlayer();
+        if (!CameraController.MoveToPlayer())
+        {
+            CameraController.startPosition = PlayerController.GetPosition();
+        }
     }
 
     // Update is called once per frame
