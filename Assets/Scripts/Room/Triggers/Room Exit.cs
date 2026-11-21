@@ -3,7 +3,9 @@ using UnityEngine.Events;
 
 public class RoomExit : MonoBehaviour,IAreaTriggered
 {
-    public UnityEvent onExit = new UnityEvent();
+    public static RoomExit lastExit;
+    public static UnityEvent onExit = new UnityEvent();
+    public string exitInfo = "";
     public AreaTrigger areaTrigger;
     public float timeMax = 0.5f;
     public float time = 0;
@@ -29,6 +31,8 @@ public class RoomExit : MonoBehaviour,IAreaTriggered
         if (time >= timeMax)
         {
             exit = true;
+            lastExit = this;
+
             onExit.Invoke();
         }
     }

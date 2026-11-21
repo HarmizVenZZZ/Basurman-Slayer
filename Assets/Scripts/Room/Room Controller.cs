@@ -3,14 +3,17 @@ using UnityEngine;
 
 public class RoomController : MonoBehaviour
 {
+    public RoomController Instance { get; private set; }
     public Room[] roomPrefabs = new Room[0];
-    public List<Room> roomCreated = new List<Room>();
+    public List<Room> roomsCreated = new List<Room>();
     public Room roomActive = null;
-    public int initRoomIndex = 0;
+    public int[] roomSeq = new int[0];
+    public int roomCurrent = -1;
     // Init
     public GameObject[] prefabsToInit = new GameObject[0];
     void Init()
     {
+        RoomExit.onExit.AddListener(OnRoomExit);
         foreach (GameObject obj in prefabsToInit)
         {
             Instantiate(obj);
@@ -19,7 +22,7 @@ public class RoomController : MonoBehaviour
     //
     public Room CreateRoom(int index)
     {
-        Room room = Instantiate(roomPrefabs[0]);
+        Room room = Instantiate(roomPrefabs[index]);
         room.Deactivate();
         return room;
     }
@@ -35,24 +38,38 @@ public class RoomController : MonoBehaviour
     {
         DeactivateCurrentRoom();
         room.Activate();
+        foreach (Room r in roomPrefabs)
         roomActive = room;
     }
-    void Start()
+    public void CreateNextRoom()
     {
-        Room room = CreateRoom(initRoomIndex);
+        roomCurrent++;
+        if (roomCurrent >= roomSeq.Length) roomCurrent = 0;
+        Room room = CreateRoom(roomSeq[roomCurrent]);
         ActivateRoom(room);
-        Init();
-        PlayerController.Instance.agent.enabled = true;
         room.MovePlayerToStart();
         if (!CameraController.MoveToPlayer())
         {
             CameraController.startPosition = PlayerController.GetPosition();
         }
+        roomsCreated.Add(room);
     }
-
-    // Update is called once per frame
-    void Update()
+    void Start()
     {
-        
+        Instance = this;
+        Init();
+        CreateNextRoom();
+        PlayerController.Instance.agent.enabled = true;
+        roomsCreated[roomsCreated.Count - 1].MovePlayerToStart();
+        if (!CameraController.MoveToPlayer())
+        {
+            CameraController.startPosition = PlayerController.GetPosition();
+        }
+    }
+    //
+    void OnRoomExit()
+    {
+        DeactivateCurrentRoom();
+        CreateNextRoom();
     }
 }

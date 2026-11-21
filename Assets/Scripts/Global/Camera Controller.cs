@@ -23,6 +23,7 @@ public class CameraController : MonoBehaviour
     }
     public static bool MoveToPlayer()
     {
+        if (!PlayerController.Instance) return false;
         return SetPosition(PlayerController.GetPosition());
     }
     // Follow Target 

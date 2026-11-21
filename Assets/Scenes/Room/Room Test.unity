@@ -165,9 +165,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoomController
   roomPrefabs:
   - {fileID: 4296847447021874881, guid: f8b4c2a30c0893845be8acebb64220f7, type: 3}
-  roomCreated: []
+  - {fileID: 5826812026310086504, guid: eabf9e35ac1bebe4cb97d988950930f1, type: 3}
+  roomsCreated: []
   roomActive: {fileID: 0}
-  initRoomIndex: 0
+  roomSeq: 0000000001000000i
+  roomCurrent: -1
   prefabsToInit:
   - {fileID: 9100730252882728350, guid: baa6b231f5ea910499f50858587dc564, type: 3}
   - {fileID: 2583242440320148511, guid: cf6f136c2dc34c845ad3341d16e201a3, type: 3}
