@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using UI;
 using UnityEngine;
 
 public class RoomController : MonoBehaviour
@@ -53,6 +54,11 @@ public class RoomController : MonoBehaviour
             CameraController.startPosition = PlayerController.GetPosition();
         }
         roomsCreated.Add(room);
+        if (TransitionController.Instance)
+            TransitionController.SetMode(
+                TransitionController.Mode.TransitionEnd, 
+                0, 
+                TransitionController.Instance.timeMax);
     }
     void Start()
     {

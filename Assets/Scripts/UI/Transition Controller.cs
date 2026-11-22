@@ -49,5 +49,13 @@ namespace UI
         public static void SetAlpha(float a) {
             Instance.imgTransition.color = Utils.ChangeAlpha(Instance.imgTransition.color, a);
         }
+        public static void SetMode(Mode mode, float time, float timeMax)
+        {
+            if (!Instance) return;
+            if (mode == Instance.mode) return;
+            Instance.mode = mode;
+            Instance.time = time;
+            Instance.timeMax = timeMax;
+        }
     }
 }
