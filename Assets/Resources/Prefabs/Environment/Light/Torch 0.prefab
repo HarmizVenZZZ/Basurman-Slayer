@@ -53,7 +53,7 @@ MonoBehaviour:
     rid: 4794709866140926211
   m_FalloffIntensity: 0.322
   m_Color: {r: 1, g: 0.69212663, b: 0.495283, a: 1}
-  m_Intensity: 1.86
+  m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 000000006188322887227f253535d1fe83ac2f7347ed85dac7c37576bd82afb8i
@@ -117,7 +117,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5692088014882792501}
-  - component: {fileID: 8781523368926727007}
   m_Layer: 0
   m_Name: Torch 0
   m_TagString: Untagged
@@ -142,91 +141,6 @@ Transform:
   - {fileID: 5703861615010351768}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8781523368926727007
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3381453425461556037}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe0fba9010079c34ca704e7e48091cbe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightAnimator
-  lights:
-  - light: {fileID: 2856582748424426850}
-    loop: 1
-    animateIntensity: 1
-    intensityStart: 1.43
-    intensityEnd: 0.76
-    intensityDuration: 0
-    intensityCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 0
-      m_PostInfinity: 0
-      m_RotationOrder: 0
-    perlinIntensity: 1
-    perlinIntensitySpeed: 12
-    fadeIn: 0
-    fadeInDuration: 0.4
-    fadeOut: 0
-    fadeOutDuration: 1
-    animateRange: 1
-    rangeStartInner: 2
-    rangeEndInner: 1.66
-    rangeStartOuter: 2
-    rangeEndOuter: 4
-    rangeDuration: 0
-    rangeCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 0
-      m_PostInfinity: 0
-      m_RotationOrder: 0
-    perlinRange: 1
-    perlinRangeSpeed: 6
-    animateColor: 0
-    colorGradient:
-      serializedVersion: 2
-      key0: {r: 0, g: 0, b: 0, a: 0}
-      key1: {r: 0, g: 0, b: 0, a: 0}
-      key2: {r: 0, g: 0, b: 0, a: 0}
-      key3: {r: 0, g: 0, b: 0, a: 0}
-      key4: {r: 0, g: 0, b: 0, a: 0}
-      key5: {r: 0, g: 0, b: 0, a: 0}
-      key6: {r: 0, g: 0, b: 0, a: 0}
-      key7: {r: 0, g: 0, b: 0, a: 0}
-      ctime0: 0
-      ctime1: 65535
-      ctime2: 0
-      ctime3: 0
-      ctime4: 0
-      ctime5: 0
-      ctime6: 0
-      ctime7: 0
-      atime0: 0
-      atime1: 65535
-      atime2: 0
-      atime3: 0
-      atime4: 0
-      atime5: 0
-      atime6: 0
-      atime7: 0
-      m_Mode: 0
-      m_ColorSpace: 0
-      m_NumColorKeys: 2
-      m_NumAlphaKeys: 2
-    colorDuration: 0
-    colorCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 0
-      m_PostInfinity: 0
-      m_RotationOrder: 0
-    perlinColor: 0
-    perlinColorSpeed: 0
 --- !u!1 &4164531970288505569
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UI;
 using UnityEngine;
+using UnityEngine.AI;
 
 public class RoomController : MonoBehaviour
 {
@@ -10,6 +11,15 @@ public class RoomController : MonoBehaviour
     public Room roomActive = null;
     public int[] roomSeq = new int[0];
     public int roomCurrent = -1;
+    public bool bake = false;
+    private void Update()
+    {
+        if (bake)
+        {
+            bake = false;
+            roomsCreated[roomsCreated.Count - 1].navMesh.BuildNavMesh();
+        }
+    }
     // Init
     public GameObject[] prefabsToInit = new GameObject[0];
     void Init()
@@ -24,6 +34,8 @@ public class RoomController : MonoBehaviour
     public Room CreateRoom(int index)
     {
         Room room = Instantiate(roomPrefabs[index]);
+        room.navMesh.BuildNavMesh();
+        room.DeployMarkers();
         room.Deactivate();
         return room;
     }
@@ -39,7 +51,6 @@ public class RoomController : MonoBehaviour
     {
         DeactivateCurrentRoom();
         room.Activate();
-        foreach (Room r in roomPrefabs)
         roomActive = room;
     }
     public void CreateNextRoom()

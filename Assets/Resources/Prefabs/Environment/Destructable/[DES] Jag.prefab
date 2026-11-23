@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 209334197690526061}
   - component: {fileID: 8680302247415422597}
+  - component: {fileID: 6148304343298783150}
   m_Layer: 0
   m_Name: '[DES] Jag'
   m_TagString: Untagged
@@ -53,6 +54,19 @@ MonoBehaviour:
   physMask: {fileID: 5953381679019146418}
   spriteRenderer: {fileID: 8692130154785963846}
   spriteDestroyed: {fileID: -1071403639, guid: 60439395490950e43ae95745c0e831a1, type: 3}
+--- !u!210 &6148304343298783150
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 937078113897955083}
+  m_Enabled: 1
+  m_SortingLayerID: 1932504195
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &3737453224066859157
 GameObject:
   m_ObjectHideFlags: 0
@@ -241,7 +255,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: f6a45af8e4a97e24a8e8c3527c8c2589, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -287,10 +301,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
-  sprites:
-  - {fileID: 8692130154785963846}
+  colors: []
+  spritesColor: []
+  sortingGroup: {fileID: 6148304343298783150}
+  sortingMode: 1
+  sprites: []
   orders: 
   offsetZ: 0.2
+  isWall: 0
 --- !u!1 &8476480630436252107
 GameObject:
   m_ObjectHideFlags: 0

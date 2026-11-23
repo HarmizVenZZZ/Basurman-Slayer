@@ -295,6 +295,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7052986730879209421}
   - component: {fileID: 5039480171193316447}
+  - component: {fileID: 8373386244484689344}
   m_Layer: 0
   m_Name: '[DES] Box'
   m_TagString: Untagged
@@ -338,6 +339,19 @@ MonoBehaviour:
   physMask: {fileID: 7958360907061097176}
   spriteRenderer: {fileID: 8598767667715950634}
   spriteDestroyed: {fileID: 791760747, guid: 770e3cc4b4fa2c542ae2a951de6f8ddd, type: 3}
+--- !u!210 &8373386244484689344
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219873695292612681}
+  m_Enabled: 1
+  m_SortingLayerID: 1932504195
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &1757395489230505476
 GameObject:
   m_ObjectHideFlags: 0
@@ -397,7 +411,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: f6a45af8e4a97e24a8e8c3527c8c2589, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -443,10 +457,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
-  sprites:
-  - {fileID: 8598767667715950634}
+  colors: []
+  spritesColor: []
+  sortingGroup: {fileID: 8373386244484689344}
+  sortingMode: 1
+  sprites: []
   orders: 
   offsetZ: 0.2
+  isWall: 0
 --- !u!1001 &8558507005609380945
 PrefabInstance:
   m_ObjectHideFlags: 0

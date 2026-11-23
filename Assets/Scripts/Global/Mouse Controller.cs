@@ -19,6 +19,7 @@ public class MouseController : MonoBehaviour
             position.z += position.y;
             position += add;
         }
+        else Debug.Log("Mouse Controller: WARNING! No mouse raycast!!!");
         transform.position = position;
     }
 }
