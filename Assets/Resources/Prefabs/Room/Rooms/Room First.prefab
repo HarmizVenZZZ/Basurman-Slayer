@@ -479,6 +479,7 @@ MonoBehaviour:
   playerStartPosition: {fileID: 5146084144087949556}
   exits: []
   navMesh: {fileID: 4044689675008640484}
+  markers: []
 --- !u!1 &2560526810812829305
 GameObject:
   m_ObjectHideFlags: 0
@@ -19753,7 +19754,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4249624453695098390, guid: 0489eed453f90624695b6dd486f5d5f2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.5
+      value: 9.5
       objectReference: {fileID: 0}
     - target: {fileID: 4249624453695098390, guid: 0489eed453f90624695b6dd486f5d5f2, type: 3}
       propertyPath: m_LocalPosition.y
@@ -19761,7 +19762,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4249624453695098390, guid: 0489eed453f90624695b6dd486f5d5f2, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 4.5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4249624453695098390, guid: 0489eed453f90624695b6dd486f5d5f2, type: 3}
       propertyPath: m_LocalRotation.w

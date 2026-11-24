@@ -186,7 +186,7 @@ SpriteRenderer:
   m_SortingOrder: 56
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: adf22581ca893434197d1cb020f04335, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.21176471}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -205,9 +205,9 @@ Transform:
   m_GameObject: {fileID: 975851820}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.93, y: 1.05, z: 0}
-  m_LocalScale: {x: 2.18, y: 1.62, z: 2.02}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0.043, y: 1.888, z: 0}
+  m_LocalScale: {x: 0.65, y: 0.4830275, z: 0.60229355}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -452,6 +452,10 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: -0.00000042442477
       objectReference: {fileID: 0}
+    - target: {fileID: 2686702426811386269, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.0029371567
+      objectReference: {fileID: 0}
     - target: {fileID: 3577632207961237705, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.99927807
@@ -462,7 +466,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4672561948084383209, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -1.11
       objectReference: {fileID: 0}
     - target: {fileID: 4672561948084383209, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalPosition.y
@@ -510,15 +514,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5408614719642559703, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.005500361
+      value: 0.0054997797
       objectReference: {fileID: 0}
     - target: {fileID: 5632000669296038516, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9767986
+      value: 0.9767988
       objectReference: {fileID: 0}
     - target: {fileID: 5632000669296038516, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.21416022
+      value: -0.21415932
       objectReference: {fileID: 0}
     - target: {fileID: 5769216131224630666, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_Name
@@ -534,11 +538,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8288803189369552731, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.1960322
+      value: 0.19603188
       objectReference: {fileID: 0}
     - target: {fileID: 8288803189369552731, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.9805975
+      value: -0.98059756
       objectReference: {fileID: 0}
     - target: {fileID: 8300278795777399554, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -657,6 +661,10 @@ PrefabInstance:
     - target: {fileID: 3033342706485377179, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_Name
       value: Eye (Skelet)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3033342706485377179, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3267575223381418094, guid: eb9f50a4e045ef744aef33d87571f567, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1812,6 +1820,10 @@ PrefabInstance:
     - target: {fileID: 2206525043587976206, guid: a5776296fa0d4c54b8587a05f96d57af, type: 3}
       propertyPath: m_Name
       value: Goat Caster (Skelet)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2206525043587976206, guid: a5776296fa0d4c54b8587a05f96d57af, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6354735940192723771, guid: a5776296fa0d4c54b8587a05f96d57af, type: 3}
       propertyPath: m_LocalRotation.w

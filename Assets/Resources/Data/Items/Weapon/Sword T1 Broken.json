@@ -3,7 +3,7 @@
   "description": "It's all cracked. As if it's about to fall apart.",
   "icon": "Sprites/Item/Weapon/Broken Sword",
   "tier": "T1",
-  "damageMin": 1,
+  "damageMin": 2,
   "damageMax": 3,
   "rateOfFire": 0.3,
   "range": 3,

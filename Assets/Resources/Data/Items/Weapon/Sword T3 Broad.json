@@ -4,7 +4,7 @@
   "icon": "Sprites/Item/Weapon/Broad Sword",
   "tier": "T3",
   "damageMin": 4,
-  "damageMax": 8,
+  "damageMax": 6,
   "rateOfFire": 0.3,
   "range": 3,
   "equipType": 1,
