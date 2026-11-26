@@ -111,7 +111,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Radius: 0.1
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &4549737355965571071
 MonoBehaviour:
@@ -154,13 +154,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7388341040263177686}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.2588191, y: 0, z: 0, w: 0.9659258}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1203902650704410077}
-  m_LocalEulerAnglesHint: {x: 30, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!212 &5061277161267995847
 SpriteRenderer:
   serializedVersion: 3
@@ -207,8 +207,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1932504195
-  m_SortingLayer: 3
-  m_SortingOrder: 32767
+  m_SortingLayer: 4
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 209207537, guid: 05e50828bcfe1e8468129e32b809ba6e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -253,6 +253,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1203902650704410077}
   - component: {fileID: 2621298198953412730}
+  - component: {fileID: 5339707230389171482}
+  - component: {fileID: 225095340095364962}
   m_Layer: 0
   m_Name: Prj Sword Swing
   m_TagString: Untagged
@@ -293,6 +295,39 @@ MonoBehaviour:
   physMask: {fileID: 4549737355965571071}
   speed: 0
   lifeTime: 0
-  direction: {x: 0, y: 0, z: 0}
   damage: 1
-  contact: 0
+  direction: {x: 0, y: 0, z: 0}
+  hasHit: 0
+--- !u!114 &5339707230389171482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208344217594244023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
+  colors: []
+  spritesColor: []
+  sortingGroup: {fileID: 225095340095364962}
+  sortingMode: 1
+  sprites: []
+  orders: 
+  offsetZ: -0.1
+  isWall: 0
+--- !u!210 &225095340095364962
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208344217594244023}
+  m_Enabled: 1
+  m_SortingLayerID: 1932504195
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0

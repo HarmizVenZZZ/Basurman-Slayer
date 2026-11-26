@@ -133,7 +133,7 @@ AudioSource:
   m_GameObject: {fileID: 5466766018854550075}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -6794042310309904603, guid: 95cb343d8854837498fb2ebaca612206, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 3c234b231e66a474f8f81be18c9dc3c5, type: 3}
   m_PlayOnAwake: 0
@@ -378,6 +378,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
+  colors: []
+  spritesColor: []
   sortingGroup: {fileID: 0}
   sortingMode: 0
   sprites:
@@ -385,6 +387,7 @@ MonoBehaviour:
   - {fileID: 1042923373396692907}
   orders: 
   offsetZ: 1
+  isWall: 0
 --- !u!1 &7499938235919046341
 GameObject:
   m_ObjectHideFlags: 0

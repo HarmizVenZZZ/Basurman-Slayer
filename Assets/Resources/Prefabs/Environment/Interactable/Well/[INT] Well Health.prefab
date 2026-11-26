@@ -185,7 +185,7 @@ AudioSource:
   m_GameObject: {fileID: 5765261485408321079}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -6794042310309904603, guid: 95cb343d8854837498fb2ebaca612206, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: c0e6bc0651e41874bac538a25c9c2fcb, type: 3}
   m_PlayOnAwake: 0
@@ -352,7 +352,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1932504195
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -883725526, guid: 6a1a19738240ba24a888cc588edbb343, type: 3}
@@ -378,12 +378,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
+  colors: []
+  spritesColor: []
   sortingGroup: {fileID: 0}
   sortingMode: 0
   sprites:
   - {fileID: 5837913273340730852}
   orders: 
   offsetZ: 0.25
+  isWall: 0
 --- !u!1001 &3941087793517840760
 PrefabInstance:
   m_ObjectHideFlags: 0

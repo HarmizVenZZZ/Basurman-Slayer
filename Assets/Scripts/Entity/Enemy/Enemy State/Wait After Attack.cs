@@ -18,10 +18,8 @@ namespace EnemyStates
                 if (PlayerController.IsExists()
                     && host.GetDistanceToPlayer() < host.aggression.distanceCancel)
                 {
-                    // 🔥 ИСПРАВЛЕНИЕ: Если игрок всё ещё в радиусе атаки —
-                    // бьём сразу, не идём через FollowPlayer
                     float attackDistance = host.combatAI.stats.attackDistanceStart;
-                    if (host.GetDistanceToPlayer() <= attackDistance + 0.3f)
+                    if (host.GetDistanceToPlayer() <= attackDistance)
                     {
                         host.ChangeState(new EnemyStates.Attack(host));
                     }

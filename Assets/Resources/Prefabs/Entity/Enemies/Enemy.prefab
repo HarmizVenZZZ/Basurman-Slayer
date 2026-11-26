@@ -1343,6 +1343,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Phys Mask Capsule
       objectReference: {fileID: 0}
+    - target: {fileID: 2121912423525632285, guid: 6e34b101b261ba441a1ecfa88b1c3960, type: 3}
+      propertyPath: m_Radius
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 2308112298387968910, guid: 6e34b101b261ba441a1ecfa88b1c3960, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

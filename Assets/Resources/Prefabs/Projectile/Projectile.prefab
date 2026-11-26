@@ -111,7 +111,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Radius: 0.25
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &4549737355965571071
 MonoBehaviour:
@@ -206,7 +206,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1932504195
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 32767
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1080175581, guid: c7f4f4529b5abd348b957109618af810, type: 3}
@@ -270,6 +270,6 @@ MonoBehaviour:
   physMask: {fileID: 4549737355965571071}
   speed: 0
   lifeTime: 0
-  direction: {x: 0, y: 0, z: 0}
   damage: 1
-  contact: 0
+  direction: {x: 0, y: 0, z: 0}
+  hasHit: 0

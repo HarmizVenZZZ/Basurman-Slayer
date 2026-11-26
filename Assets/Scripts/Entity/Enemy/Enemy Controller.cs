@@ -47,19 +47,20 @@ public class EnemyController : MonoBehaviour, IPhysUnit
     public EnemyState state;
     public void ChangeState(EnemyState state)
     {
-        if (state != this.state)
+        if (this.state == state) return;
+        //
+        debugStateName = state.ToString();
+        if (this.state != null)
         {
-            debugStateName = state.ToString();
-            if (this.state != null)
-            {
-                this.state.OnRemove();
-            }
-            this.state = state;
-            state.OnApply();
+            Debug.Log("Remove state: "+this.state);
+            this.state.OnRemove();
         }
+        this.state = state;
+        state.OnApply();
     }
     public void Kill()
     {
+        aggression.StopAgression();
         ChangeState(new EnemyStates.Death(this));
     }
     // Utils

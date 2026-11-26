@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class EnemyAttackManager : MonoBehaviour
 {
+    public const float DIST_RING = 1f;
     public static EnemyAttackManager inst;
 
     [Header("Slots Config")]
@@ -12,10 +13,7 @@ public class EnemyAttackManager : MonoBehaviour
     private Dictionary<EnemyController, int> assignedSlots = new Dictionary<EnemyController, int>();
 
     void Awake() => inst = this;
-
-    // =========================================================
-    //  РЕГИСТРАЦИЯ / УДАЛЕНИЕ
-    // =========================================================
+    // Chaser
     public void RegisterChaser(EnemyController enemy)
     {
         if (enemy == null) return;
@@ -23,8 +21,6 @@ public class EnemyAttackManager : MonoBehaviour
 
         chasers.Add(enemy);
 
-        // 🔥 ГЛАВНОЕ ИЗМЕНЕНИЕ: Назначаем СЛОТ ПО ПОРЯДКУ ПРИХОДА
-        // и БОЛЬШЕ ЕГО НЕ МЕНЯЕМ!
         if (!assignedSlots.ContainsKey(enemy))
         {
             int slot = FindFreeSlot();
@@ -42,16 +38,12 @@ public class EnemyAttackManager : MonoBehaviour
     }
 
     public int GetChaserIndex(EnemyController enemy) => chasers.IndexOf(enemy);
-
-    // =========================================================
-    //  ЗАПРОС СЛОТА
-    // =========================================================
+    // Slot
     public int RequestSlot(EnemyController enemy)
     {
         if (!PlayerController.IsExists()) return -1;
         if (enemy == null || !enemy.stats.IsAlive()) return -1;
 
-        // 🔥 НИКАКОГО ПЕРЕРАСПРЕДЕЛЕНИЯ! Просто возвращаем закреплённый слот.
         return assignedSlots.TryGetValue(enemy, out int slot) ? slot : -1;
     }
 
@@ -60,9 +52,6 @@ public class EnemyAttackManager : MonoBehaviour
         assignedSlots.Remove(enemy);
     }
 
-    // =========================================================
-    //  ПОИСК СВОБОДНОГО СЛОТА
-    // =========================================================
     private int FindFreeSlot()
     {
         HashSet<int> taken = new HashSet<int>(assignedSlots.Values);
@@ -70,12 +59,9 @@ public class EnemyAttackManager : MonoBehaviour
         {
             if (!taken.Contains(i)) return i;
         }
-        return -1; // Все слоты заняты — враг пойдёт во второй круг
+        return -1;
     }
-
-    // =========================================================
-    //  ПОЛУЧЕНИЕ МИРОВОЙ ПОЗИЦИИ СЛОТА
-    // =========================================================
+    //
     public Vector3 GetSlotWorldPosition(Vector3 playerPos, int slotIndex, float radius)
     {
         float angle = (360f / maxSlotsInRing) * slotIndex * Mathf.Deg2Rad;

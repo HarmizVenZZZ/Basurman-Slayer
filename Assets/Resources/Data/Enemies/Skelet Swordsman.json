@@ -10,7 +10,7 @@
     "damageMin": 1,
     "damageMax": 3,
     "timeAffterAttackMin": 0.5,
-    "timeAfterAttackMax": 3,
+    "timeAfterAttackMax": 2,
     "attacksPerSecond": 0.5,
     "attackDistanceStart": 0.7,
     "attackDistanceStop": 1.5,

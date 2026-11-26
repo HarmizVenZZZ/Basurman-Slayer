@@ -14,12 +14,9 @@ namespace EnemyStates
         public override void OnRemove()
         {
             host.animator.events.onAttackRelax.RemoveListener(OnAttackRelax);
-
-            // Если враг умирает во время атаки — очищаем слот
             if (!host.stats.IsAlive())
             {
-                EnemyAttackManager.inst.ReleaseSlot(host);
-                EnemyAttackManager.inst.UnregisterChaser(host);
+                host.aggression.StopAgression();
             }
         }
         void OnAttackRelax()
@@ -35,7 +32,7 @@ namespace EnemyStates
         }
         public override void Process()
         {
-            host.animator.animator.SetFloat("Attack Speed", host.stats.attacksPerSecond.Result / host.combatAI.attackClipLength);// host.combatAI.stats.attackTime);
+            host.animator.animator.SetFloat("Attack Speed", host.stats.attacksPerSecond.Result / host.combatAI.attackClipLength);
             if (PlayerController.IsExists())
             {
                 host.moveAI.FlipToPosition(PlayerController.GetPosition());
