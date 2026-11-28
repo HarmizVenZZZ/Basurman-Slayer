@@ -4,5 +4,7 @@ public enum ProjectileID : int
 {
     Default,
     Fireball,
-    SwordSwing
+    SwordSwing,
+    Shield,
+    Sword
 }

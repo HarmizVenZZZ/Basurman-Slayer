@@ -19,7 +19,7 @@ public class ItemDataSkill : ItemDataEquip
                 Utils.Vector3WithoutY(PlayerController.Instance.transform.position)
             ).normalized,
             PhysMaskType.Enemy,
-            ProjectileID.Default
+            ProjectileID.Shield
             );
         prj.damage = damage;
         //Debug.Log("Damage: "+ prj.damage);    // debug attack value

@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Projectile Sword0 Animator
+  m_Controller: {fileID: 9100000, guid: 4585460dc0abe8342a2dbe1efd4b6d2a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: ae29d1d6f9f38f442a1b55ba6b689847, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e02c20197f31fc245b7cf7d053c1248f, type: 2}

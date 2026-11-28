@@ -20,7 +20,7 @@ public class Projectile : MonoBehaviour
 
     private const float SPAWN_HEIGHT_OFFSET = 0.5f;
     private const float FLOAT_TEXT_HEIGHT_OFFSET = 0.4f;
-    private const float SPRITE_ROTATION_TILT_X = 60f;
+    private const float SPRITE_ROTATION_TILT_X = 45f;
 
     private void Update()
     {

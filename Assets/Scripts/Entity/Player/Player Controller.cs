@@ -145,7 +145,7 @@ public class PlayerController : MonoBehaviour, IPhysUnit
                 Utils.Vector3WithoutY(transform.position)
             ).normalized,
             PhysMaskType.Enemy,
-            ProjectileID.SwordSwing
+            ProjectileID.Sword
             );
         prj.damage = PlayerStats.Instance.GetDamageValueMultiplied();
     }

@@ -262,7 +262,7 @@ MonoBehaviour:
   agent: {fileID: 4533374480108768243}
   stats: {fileID: 214046538229540598}
   prjSpeed: 5
-  prjDist: 2
+  prjDist: 5
   prjPrefab: {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
 --- !u!195 &4533374480108768243
 NavMeshAgent:
