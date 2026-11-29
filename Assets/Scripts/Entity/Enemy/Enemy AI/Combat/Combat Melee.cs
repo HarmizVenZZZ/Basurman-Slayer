@@ -17,7 +17,7 @@ namespace EnemyAI.Combat
             if (delta.magnitude <= stats.attackDistanceStop)
             {
                 int damage = Mathf.Max( Random.Range(stats.damageMin, stats.damageMax + 1), 1);
-                FloatText.CreateDamageText(PlayerController.GetPosition() + new Vector3(0, 1, 0), damage);
+                FloatText.CreateDamageText(PlayerController.GetPosition(), damage);
                 PlayerStats.Instance.DealDamage(damage);
                 PlayerController.Instance.sounds.PlayImpact();
                 PlayerController.Instance.animator.Play("Hited");

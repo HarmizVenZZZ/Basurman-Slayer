@@ -230,6 +230,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1203902650704410077}
   - component: {fileID: 2621298198953412730}
+  - component: {fileID: 6266604015935528340}
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Untagged
@@ -266,10 +267,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6238b4f01983474448442871cac0fe76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
-  sprite: {fileID: 5061277161267995847}
+  animator: {fileID: 6266604015935528340}
   physMask: {fileID: 4549737355965571071}
   speed: 0
   lifeTime: 0
   damage: 1
   direction: {x: 0, y: 0, z: 0}
   hasHit: 0
+--- !u!114 &6266604015935528340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208344217594244023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f332a81d1197c7b479f316fea3341a10, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAnimator
+  sprite: {fileID: 5061277161267995847}
+  degreeX: 30
+  frames: []
+  frameTime: 0.2

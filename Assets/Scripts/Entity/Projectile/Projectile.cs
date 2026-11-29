@@ -1,10 +1,11 @@
+using TMPro;
 using UnityEngine;
 
 public class Projectile : MonoBehaviour
 {
 
     [Header("Components")]
-    public SpriteRenderer sprite;
+    public ProjectileAnimator animator;
     public PhysMaskProjectile physMask;
 
 
@@ -19,7 +20,6 @@ public class Projectile : MonoBehaviour
     public bool hasHit = false;
 
     private const float SPAWN_HEIGHT_OFFSET = 0.5f;
-    private const float FLOAT_TEXT_HEIGHT_OFFSET = 0.4f;
     private const float SPRITE_ROTATION_TILT_X = 45f;
 
     private void Update()
@@ -36,17 +36,12 @@ public class Projectile : MonoBehaviour
     public void OnHitTarget(PhysMaskUnit targetPhys)
     {
         if (hasHit || targetPhys?.host == null) return;
-
-        bool targetIsAlive = true;
-
+        hasHit = true;
+        //
         switch (targetPhys.host)
         {
             case EnemyController enemy:
-                if (enemy.state is EnemyStates.Death)
-                {
-                    targetIsAlive = false;
-                }
-                else
+                if (enemy.state is not EnemyStates.Death)
                 {
                     enemy.animator.animator.Play("Hited");
                     enemy.sounds.PlayImpact();
@@ -55,8 +50,15 @@ public class Projectile : MonoBehaviour
                     {
                         enemy.aggression.BecomeAggressive();
                     }
-
                     enemy.stats.DealDamage(damage);
+                    if (enemy.stats.IsAlive())
+                    {
+                        FloatText.CreateDamageText(enemy.transform.position, damage);
+                    }
+                    else
+                    {
+                        FloatText.CreateXpText(enemy.transform.position, enemy.stats.rewardXp);
+                    }
                 }
                 break;
 
@@ -64,6 +66,7 @@ public class Projectile : MonoBehaviour
                 player.sounds.PlayImpact();
                 player.animator.Play("Hited");
                 PlayerStats.Instance.DealDamage(damage);
+                FloatText.CreateDamageText(player.transform.position, damage);
                 break;
 
             default:
@@ -71,21 +74,7 @@ public class Projectile : MonoBehaviour
                 break;
         }
 
-        if (targetIsAlive)
-        {
-            hasHit = true;
-            ShowDamageText(targetPhys.transform.position);
-            Destroy(gameObject);
-        }
-    }
-    public void UpdateSpriteRotation()
-    {
-        Vector2 dir2D = Utils.Vector2FromVector3(direction);
-        Quaternion targetRotation = Quaternion.FromToRotation(Vector3.right, dir2D);
-        Vector3 euler = targetRotation.eulerAngles;
-
-        sprite.transform.rotation = Quaternion.Euler(SPRITE_ROTATION_TILT_X, euler.y, euler.z);
-
+        Destroy(gameObject);
     }
     public static Projectile Create(Vector3 position, float speed, float dist, Vector3 direction, PhysMaskType physTarget, ProjectileID id)
     {
@@ -94,14 +83,8 @@ public class Projectile : MonoBehaviour
         prj.speed = speed;
         prj.lifeTime = dist / speed;
         prj.direction = direction.normalized;
-        prj.UpdateSpriteRotation();
+        prj.animator.Rotate(prj.direction);
         prj.physMask.physTarget = physTarget;
         return prj;
-    }
-    private void ShowDamageText(Vector3 targetPosition)
-    {
-        var ep = EnemyParameteres.inst;
-        Vector3 textPos = targetPosition + new Vector3(0f, FLOAT_TEXT_HEIGHT_OFFSET, 0f);
-        FloatText.CreateDamageText(textPos, damage);
     }
 }

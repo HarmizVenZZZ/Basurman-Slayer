@@ -280,10 +280,10 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 2915c1d0663c81345bc24cfca3c9a190, type: 3}
   projectiles:
   - {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
-  - {fileID: 2621298198953412730, guid: 1d186bf9b7ce70b4ea268acee29358b2, type: 3}
-  - {fileID: 2621298198953412730, guid: 933bc9243ad1ba648817cd7bbe4a6b38, type: 3}
-  - {fileID: 268600094109815673, guid: 1d51cfcceca53dc4b88f52080116af4c, type: 3}
-  - {fileID: 1804936827115562688, guid: d057df02b1d118f40a060a0901b9619c, type: 3}
+  - {fileID: 2380024303943156070, guid: e32c7003814d98d4d966d7993056bf85, type: 3}
+  - {fileID: 5418857233388183969, guid: 8407b435c1f73674c8ade8273f2dfdb8, type: 3}
+  - {fileID: 665842831842303962, guid: 849187303dfdb9b47bfd1671085f1839, type: 3}
+  - {fileID: 408947430298897435, guid: e24f3fd419078ec4f9265207c5ac259f, type: 3}
   enemies:
   - {fileID: 478223646052048042, guid: bee2d78c30182ea499be98fd91404e03, type: 3}
   - {fileID: 8428450578106570937, guid: f51e24dadaa0a644a9f018b011625b7f, type: 3}

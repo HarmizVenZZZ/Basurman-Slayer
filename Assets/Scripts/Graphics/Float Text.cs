@@ -10,6 +10,8 @@ public class FloatText : MonoBehaviour
     public float time;
     public float timeMax;
     public float angle;
+    public Color colorDamage = Color.red;
+    public Color colorXp = Color.purple;
     private void Update()
     {
         float p = time / timeMax;
@@ -35,11 +37,23 @@ public class FloatText : MonoBehaviour
     public static FloatText CreateDamageText(Vector3 position, float damage)
     { 
         FloatText inst = Create(
-            PlayerController.GetPosition() + new Vector3(0, 1, 0),
+            position + new Vector3(0, 1, 0),
             EnemyParameteres.inst.fTextSpeed,
             EnemyParameteres.inst.fTextTime,
             EnemyParameteres.inst.fTextSizeAdd,
             "- " + damage);
+        inst.text.color = inst.colorDamage;
+        return inst;
+    }
+    public static FloatText CreateXpText(Vector3 position, float xp)
+    {
+        FloatText inst = Create(
+            position + new Vector3(0, 1, 0),
+            EnemyParameteres.inst.fTextSpeed,
+            EnemyParameteres.inst.fTextTime,
+            EnemyParameteres.inst.fTextSizeAdd,
+            $"+{xp}xp");
+        inst.text.color = inst.colorXp;
         return inst;
     }
 }
