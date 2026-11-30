@@ -41,7 +41,7 @@ public class FloatText : MonoBehaviour
             EnemyParameteres.inst.fTextSpeed,
             EnemyParameteres.inst.fTextTime,
             EnemyParameteres.inst.fTextSizeAdd,
-            "- " + damage);
+            "-" + damage);
         inst.text.color = inst.colorDamage;
         return inst;
     }

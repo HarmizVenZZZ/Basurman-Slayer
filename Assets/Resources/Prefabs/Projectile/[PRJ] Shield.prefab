@@ -51,10 +51,34 @@ PrefabInstance:
     - target: {fileID: 5061277161267995847, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -1432245610554992256, guid: ef2ca05d36a6feb49805208389f730a3, type: 3}
+      objectReference: {fileID: -4176238198504476713, guid: 9a3a7bff52a28b145b3c07cb08c80caf, type: 3}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: frames.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: 'frames.Array.data[0]'
+      value: 
+      objectReference: {fileID: -4176238198504476713, guid: 9a3a7bff52a28b145b3c07cb08c80caf, type: 3}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: 'frames.Array.data[1]'
+      value: 
+      objectReference: {fileID: -4176238198504476713, guid: 9a3a7bff52a28b145b3c07cb08c80caf, type: 3}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: 'frames.Array.data[2]'
+      value: 
+      objectReference: {fileID: -5230974965787159660, guid: 88b6412ab5d48b94dab54ddbb3fd474f, type: 3}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: 'frames.Array.data[3]'
+      value: 
+      objectReference: {fileID: -7499686973162112977, guid: 482e70de21074424ea1723a43f31bad7, type: 3}
+    - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: 'frames.Array.data[4]'
+      value: 
+      objectReference: {fileID: 7574578682490626870, guid: 52d6bd186c86d974ab9974d29d4f2684, type: 3}
     - target: {fileID: 9208344217594244023, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: m_Name
-      value: Projectile Shield Variant
+      value: '[PRJ] Shield'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

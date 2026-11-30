@@ -289,4 +289,4 @@ MonoBehaviour:
   sprite: {fileID: 5061277161267995847}
   degreeX: 30
   frames: []
-  frameTime: 0.2
+  frameTime: 0.05

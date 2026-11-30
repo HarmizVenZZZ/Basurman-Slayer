@@ -10,6 +10,7 @@ namespace EnemyStates
             host.healthbar.Hide();
             host.sounds.soundsDeath.Play();
             host.physMask.gameObject.SetActive(false);
+            host.agent.enabled = false;
             PlayerStats.Instance.xp.AddXp(host.stats.rewardXp);
             LootBag bag = LootBag.TryToCreateDrop(host);
             if (bag)

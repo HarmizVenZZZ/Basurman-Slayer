@@ -78,7 +78,7 @@ PrefabInstance:
       objectReference: {fileID: -6317467235923640714, guid: 7b87d63dae3052c4690f59b0459af63b, type: 3}
     - target: {fileID: 9208344217594244023, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: m_Name
-      value: '[PRJ] Sword Variant'
+      value: '[PRJ] Sword'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
