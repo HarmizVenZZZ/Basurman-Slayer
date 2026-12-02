@@ -54,7 +54,6 @@ public class EnemyController : MonoBehaviour, IPhysUnit
         debugStateName = state.ToString();
         if (this.state != null)
         {
-            Debug.Log("Remove state: "+this.state);
             this.state.OnRemove();
         }
         this.state = state;

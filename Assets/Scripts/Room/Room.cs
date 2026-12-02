@@ -43,7 +43,14 @@ public class Room : MonoBehaviour
         }
         UpdateNavMesh();
         exitCondition.Stop();
-        Debug.Log("Open Exits");
+    }
+    public void CloseExits()
+    {
+        foreach (GameObject obj in exitsObjects)
+        {
+            obj.SetActive(true);
+        }
+        UpdateNavMesh();
     }
     //
     public List<EnemyController> enemies = new List<EnemyController>();

@@ -13,4 +13,9 @@ public class RoomExitCondition : MonoBehaviour
         isOpen = true;
         onOpen.Invoke();
     }
+    public void Close()
+    {
+        isOpen = false;
+
+    }
 }

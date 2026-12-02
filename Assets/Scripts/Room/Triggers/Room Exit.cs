@@ -19,15 +19,35 @@ public class RoomExit : MonoBehaviour,IAreaTriggered
     {
         ProcessTime();
     }
+    bool isEnter = false;
     void ProcessTime()
     {
-        if (RoomController.Instance.roomActive.exitCondition.isOpen
-            && !playerIsInside && time > 0)
+        if (!RoomController.Instance.roomActive.exitCondition.isOpen
+            || !playerIsInside)
         {
-            time = 0;
+            if (isEnter)
+            {
+                isEnter = false;
+                UI.TransitionController.SetMode(
+                    UI.TransitionController.Mode.TransitionEnd,
+                    UI.TransitionController.Instance.time,
+                    timeMax);
+            }
+            if (time > 0)
+            {
+                time = 0;
+            }
             return;
         }
         time = Mathf.Min(time + Time.deltaTime, timeMax);
+        if (!isEnter)
+        {
+            isEnter = true;
+            UI.TransitionController.SetMode(
+                UI.TransitionController.Mode.TransitionStart,
+                UI.TransitionController.Instance.time,
+                timeMax);
+        }
         if (time >= timeMax)
         {
             exit = true;
@@ -41,18 +61,10 @@ public class RoomExit : MonoBehaviour,IAreaTriggered
         if (unit is PlayerController)
         {
             playerIsInside = true;
-            UI.TransitionController.SetMode(
-                UI.TransitionController.Mode.TransitionStart,
-                UI.TransitionController.Instance.time, 
-                timeMax);
         }
     }
     public void OnAreaTriggerExit(IPhysUnit unit)
     {
         if (unit is PlayerController) playerIsInside = false;
-        UI.TransitionController.SetMode(
-            UI.TransitionController.Mode.TransitionEnd, 
-            UI.TransitionController.Instance.time, 
-            timeMax);
     }
 }

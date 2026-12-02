@@ -18,6 +18,17 @@ namespace RoomExitConditions
             {
                 Open();
             }
+            else
+            {
+                Close();
+            }
+        }
+        void Start()
+        {
+            if (room.enemies.Count == 0)
+            {
+                Open();
+            }
         }
     }
 }
