@@ -1,11 +1,10 @@
 using System.Collections.Generic;
 using UI;
 using UnityEngine;
-using UnityEngine.AI;
 
 public class RoomController : MonoBehaviour
 {
-    public RoomController Instance { get; private set; }
+    public static RoomController Instance { get; private set; }
     public Room[] roomPrefabs = new Room[0];
     public List<Room> roomsCreated = new List<Room>();
     public Room roomActive = null;
@@ -34,7 +33,7 @@ public class RoomController : MonoBehaviour
     public Room CreateRoom(int index)
     {
         Room room = Instantiate(roomPrefabs[index]);
-        room.navMesh.BuildNavMesh();
+        room.UpdateNavMesh();
         room.DeployMarkers();
         room.Deactivate();
         return room;
@@ -88,5 +87,9 @@ public class RoomController : MonoBehaviour
     {
         DeactivateCurrentRoom();
         CreateNextRoom();
+    }
+    public static void AttachToActiveRoom(Transform transform)
+    {
+        transform.SetParent(Instance.roomActive.transform);
     }
 }

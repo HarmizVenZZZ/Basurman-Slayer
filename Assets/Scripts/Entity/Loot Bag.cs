@@ -38,6 +38,7 @@ public class LootBag : MonoBehaviour
     {
         if (!prefab) prefab = Resources.Load<LootBag>("Prefabs/Loot Bag");
         LootBag bag = Instantiate<LootBag>(prefab);
+        RoomController.AttachToActiveRoom(bag.transform);
         bag.transform.position = position;
         return bag;
     }

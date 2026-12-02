@@ -21,7 +21,8 @@ public class RoomExit : MonoBehaviour,IAreaTriggered
     }
     void ProcessTime()
     {
-        if (!playerIsInside && time > 0)
+        if (RoomController.Instance.roomActive.exitCondition.isOpen
+            && !playerIsInside && time > 0)
         {
             time = 0;
             return;

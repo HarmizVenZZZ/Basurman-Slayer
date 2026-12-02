@@ -1,8 +1,10 @@
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.Events;
 
 public class EnemyController : MonoBehaviour, IPhysUnit
 {
+    public EnemyEvent onDeath = new EnemyEvent();
     public static Vector3 scaleFlipLeft = new Vector3(-1, 1, 1);
     public static Vector3 scaleFlipRight = new Vector3(1, 1, 1);
     public string debugStateName;
@@ -62,6 +64,7 @@ public class EnemyController : MonoBehaviour, IPhysUnit
     {
         aggression.StopAgression();
         ChangeState(new EnemyStates.Death(this));
+        onDeath.Invoke(this);
     }
     // Utils
     public bool IsCloseEnoughTo(Transform transform, float dist)

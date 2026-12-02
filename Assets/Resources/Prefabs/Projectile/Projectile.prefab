@@ -231,6 +231,8 @@ GameObject:
   - component: {fileID: 1203902650704410077}
   - component: {fileID: 2621298198953412730}
   - component: {fileID: 6266604015935528340}
+  - component: {fileID: 1673660239826015870}
+  - component: {fileID: 3608668237319020659}
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Untagged
@@ -290,3 +292,36 @@ MonoBehaviour:
   degreeX: 30
   frames: []
   frameTime: 0.05
+--- !u!210 &1673660239826015870
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208344217594244023}
+  m_Enabled: 1
+  m_SortingLayerID: 1932504195
+  m_SortingLayer: 4
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
+--- !u!114 &3608668237319020659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208344217594244023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 806f6fe37703de04a958eb3b45da6af0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteSortContainer
+  colors: []
+  spritesColor: []
+  sortingGroup: {fileID: 1673660239826015870}
+  sortingMode: 1
+  sprites: []
+  orders: 
+  offsetZ: 0
+  isWall: 0
