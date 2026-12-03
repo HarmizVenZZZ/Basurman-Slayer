@@ -2,13 +2,13 @@
   "name": "Skelet Mage",
   "description": "",
   "level": "2",
-  "health": 7,
+  "health": 5,
   "healthRegen": 0,
   "defense": 0,
   "rewardXp": 2,
   "combatStats": {
-    "damageMin": 2,
-    "damageMax": 4,
+    "damageMin": 3,
+    "damageMax": 6,
     "timeAffterAttackMin": 0.5,
     "timeAfterAttackMax": 2,
     "attacksPerSecond": 0.5,
@@ -23,14 +23,27 @@
     "prjId": 1
   },
   "moveStats": {
-    "moveSpeed": 1.5,
+    "moveSpeed": 1.25,
     "moveType": 1
   },
   "itemDropTable": {
     "items": [
       {
+        "itemId": 20,
+        "dropChance": 5
+      },
+      {
+        "itemId": 24,
+        "dropChance": 15
+      },
+      {
         "itemId": 27,
-        "dropChance": 10
+        "dropChance": 15
+      },
+
+      {
+        "itemId": 42,
+        "dropChance": 1
       }
     ]
   }

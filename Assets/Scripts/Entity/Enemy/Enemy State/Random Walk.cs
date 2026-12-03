@@ -1,10 +1,13 @@
 using UnityEngine;
+using UnityEngine.AI;
 
 namespace EnemyStates
 {
     public class RandomWalk : EnemyState
     {
         Vector3 targetPosition;
+        float time = 0;
+        public const float TIME_PATH = 0.5f;
         public override void Process()
         {
             if (host.aggression.TestAggro())
@@ -18,6 +21,17 @@ namespace EnemyStates
             }
             else
             {
+                time += Time.deltaTime;
+                if (time >= TIME_PATH){
+                    NavMeshPath path = new NavMeshPath();
+                    host.agent.CalculatePath(targetPosition, path);
+                    if (path.status == NavMeshPathStatus.PathInvalid)
+                    {
+                        host.ChangeState(new RandomWalk(host));
+                        return;
+                    }
+                    time = 0;
+                }
                 host.moveAI.MoveTo(targetPosition);
             }
         }

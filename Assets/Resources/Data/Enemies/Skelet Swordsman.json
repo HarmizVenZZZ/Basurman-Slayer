@@ -1,6 +1,6 @@
 {
   "name": "Skelet Swordsman",
-  "description": "Test melee unit with base behaivor",
+  "description": "",
   "level": "1",
   "health": 5,
   "healthRegen": 0,
@@ -33,11 +33,6 @@
       },
 
       {
-        "itemId": 8,
-        "dropChance": 5
-      },
-
-      {
         "itemId": 13,
         "dropChance": 5
       },
@@ -49,7 +44,7 @@
 
       {
         "itemId": 42,
-        "dropChance": 10
+        "dropChance": 1
       }
     ]
   }

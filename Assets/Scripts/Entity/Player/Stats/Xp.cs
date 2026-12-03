@@ -79,6 +79,24 @@ public class PlayerXp
     }
     public void UpdateMax()
     {
+        // add stats
+        for (int i = 0; i < 6; i++)
+        {
+            PlayerStat stat = i switch
+            {
+                0 => PlayerStats.Instance.statAttack,
+                1 => PlayerStats.Instance.statDefense,
+                2 => PlayerStats.Instance.statDexterity,
+                3 => PlayerStats.Instance.statSpeed,
+                4 => PlayerStats.Instance.statWisdom,
+                5 => PlayerStats.Instance.statVitality,
+                _ => null
+            };
+            stat.current += 1;
+        }
+        // Health + Mana
+        PlayerStats.Instance.healthMax += 1;
+        PlayerStats.Instance.manaMax += 1;
         max = DataLoader.inst.xpMax[level - 1];
     }
 }

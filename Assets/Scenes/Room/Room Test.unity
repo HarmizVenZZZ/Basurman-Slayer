@@ -172,7 +172,7 @@ MonoBehaviour:
   - {fileID: 4419117910077786732, guid: 0ede06f5f989fa647b47ff353776c99d, type: 3}
   roomsCreated: []
   roomActive: {fileID: 8862997375622751885, guid: 4ff2073ccd56e344392cd49bcaeb41a2, type: 3}
-  roomSeq: 0300000000000000040000000400000005000000i
+  roomSeq: 0300000004000000040000000400000005000000i
   roomCurrent: -1
   bake: 0
   prefabsToInit:

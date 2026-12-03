@@ -45,9 +45,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f63fda4fcd8ec94fa3dd051fce02ad1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomExit
-  onExit:
-    m_PersistentCalls:
-      m_Calls: []
+  exitInfo: 
   areaTrigger: {fileID: 8139895187668743596}
   timeMax: 0.5
   time: 0
@@ -61,6 +59,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3105408460342217811}
     m_Modifications:
+    - target: {fileID: 1195436583905939417, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 5141233146264549176, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -104,6 +106,26 @@ PrefabInstance:
     - target: {fileID: 6550301627113652016, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
       propertyPath: m_Name
       value: Area Trigger
+      objectReference: {fileID: 0}
+    - target: {fileID: 7278467313993618146, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_Height
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7278467313993618146, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_Radius
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959721361835704462, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959721361835704462, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.375
+      objectReference: {fileID: 0}
+    - target: {fileID: 7959721361835704462, guid: e3acb26cf97cdcb49a2abb08e521f15c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
