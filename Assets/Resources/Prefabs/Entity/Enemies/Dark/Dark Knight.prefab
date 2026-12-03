@@ -226,7 +226,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4467037337912704229, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
       propertyPath: enemyDataId
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4467037337912704229, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
       propertyPath: flipTargetTransform

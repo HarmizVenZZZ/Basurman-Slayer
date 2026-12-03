@@ -1,0 +1,51 @@
+{
+  "name": "Skelet Shield",
+  "description": "",
+  "level": "3",
+  "health": 10,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 3,
+  "combatStats": {
+    "damageMin": 4,
+    "damageMax": 6,
+    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attacksPerSecond": 0.5,
+    "attackDistanceStart": 0.7,
+    "attackDistanceStop": 1.5,
+    "prjDistance": 2.5,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 1,
+    "soundAttack": "Sounds/Attack/Roar",
+    "soundAttackVolume": 0.3
+  },
+  "moveStats": {
+    "moveSpeed": 1,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": 2,
+        "dropChance": 5
+      },
+
+      {
+        "itemId": 13,
+        "dropChance": 5
+      },
+
+      {
+        "itemId": 24,
+        "dropChance": 15
+      },
+
+      {
+        "itemId": 42,
+        "dropChance": 1
+      }
+    ]
+  }
+}

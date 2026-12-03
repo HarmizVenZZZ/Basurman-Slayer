@@ -271,7 +271,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1631514299705318970, guid: dc7e823b9a1384c469d142e42f3e0d9b, type: 3}
       propertyPath: enemyDataId
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1631514299705318970, guid: dc7e823b9a1384c469d142e42f3e0d9b, type: 3}
       propertyPath: flipTargetTransform

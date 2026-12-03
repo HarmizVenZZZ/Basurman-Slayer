@@ -134,7 +134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6916184139198366261, guid: 4e754ebd80af7ec45a50a126c92d3adc, type: 3}
       propertyPath: enemyDataId
-      value: 10
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 6916184139198366261, guid: 4e754ebd80af7ec45a50a126c92d3adc, type: 3}
       propertyPath: flipTargetTransform
