@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace UI
 {
@@ -7,11 +8,21 @@ namespace UI
     {
         public TextMeshProUGUI text;
         public static InteractText inst;
+        public Image[] imgBack = new Image[0];
+        public float alphaBack = 0.8f;
         private void Awake()
         {
             inst = this;
             text.gameObject.SetActive(true);
-            text.color = Utils.ChangeAlpha(text.color, 0);
+            SetAlpha(0);
+        }
+        public void SetAlpha(float a)
+        {
+            text.color = Utils.ChangeAlpha(text.color, a);
+            foreach (Image img in imgBack)
+            {
+                img.color = Utils.ChangeAlpha(img.color, a * alphaBack);
+            }
         }
         public float timeMaxShow = 1;
         public float timeMaxHide = 1;
@@ -33,11 +44,11 @@ namespace UI
                     if (inst.time >= timeMaxHide)
                     {
                         mode = Mode.Hide;
-                        text.color = Utils.ChangeAlpha(text.color, 0);
+                        SetAlpha(0);
                     }
                     else
                     {
-                        text.color = Utils.ChangeAlpha(text.color, 1 - time / timeMaxHide);
+                        SetAlpha(1 - time / timeMaxHide);
                     }
                     break;
                 case Mode.ShowAnimation:
@@ -45,11 +56,12 @@ namespace UI
                     if (inst.time >= timeMaxShow)
                     {
                         mode = Mode.Show;
+                        SetAlpha(1);
                         text.color = Utils.ChangeAlpha(text.color, 1);
                     }
                     else
                     {
-                        text.color = Utils.ChangeAlpha(text.color, time / timeMaxShow);
+                        SetAlpha(time / timeMaxShow);
                     }
                     break;
             }
