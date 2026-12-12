@@ -18,6 +18,6 @@
   "costGoldSell": 9,
   "skillActionJson": {
     "name": "Shield",
-    "argsFloat": [5, 5]
+    "argsFloat": [17]
   }
 }

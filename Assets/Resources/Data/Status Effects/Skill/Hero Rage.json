@@ -1,0 +1,34 @@
+{
+  "name": "Skill: Rage",
+  "description": "Gives +5 DEX and +5 SPD.",
+  "icon": "Sprites/Status Effect/Positive/Dex Plus",
+  "effectType": 1,
+  "duration": 5,
+  "prefix": "rage",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+    {
+      "name": "Add Stat Dexterity",
+      "arguments": [ 5 ]
+    },
+    {
+      "name": "Add Stat Speed",
+      "arguments": [ 5 ]
+    },
+    {
+      "name": "Do Color",
+      "arguments": [ 1, 0.75, 0.5 ],
+      "texts": []
+    }
+  ],
+  "actionsTimedJson": [
+  ],
+  "actionsInteractJson": [
+    {
+      "name": "Remove Prefix Buff",
+      "arguments": [],
+      "texts": [ "rage" ]
+    }
+  ]
+}

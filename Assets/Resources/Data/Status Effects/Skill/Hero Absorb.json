@@ -1,0 +1,18 @@
+{
+  "name": "Skill: Shield",
+  "description": "Gives 10 absorb points.",
+  "icon": "Sprites/Status Effect/Positive/Dex Plus",
+  "effectType": 1,
+  "duration": 10,
+  "prefix": "rage",
+  "soundAdd": "Sounds/Item/Metal 0",
+  "soundRemove": 0.2,
+  "actionsApplyJson": [
+    {
+      "name": "Add Absorb Points",
+      "arguments": [ 10 ]
+    }
+  ],
+  "actionsTimedJson": [
+  ]
+}

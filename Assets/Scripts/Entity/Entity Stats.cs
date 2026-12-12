@@ -105,6 +105,43 @@ public class EntityStats : MonoBehaviour
     public readonly UnityEvent onManaMaxChanged = new UnityEvent();
     public readonly UnityEvent onManaRegenChanged = new UnityEvent();
     #endregion
+    #region Absorb
+    public readonly UnityEvent onAbsorbChange = new UnityEvent();
+    float _absorb = 0;
+    public float absorb
+    {
+        get => _absorb;
+        set
+        {
+            if (value == absorb) return;
+            _absorb = Mathf.Max(value, 0);
+            absorbMax = Mathf.Max(absorbMax, absorb);
+            onAbsorbChange.Invoke();
+        }
+    }
+    float _absorbMax = 0;
+    public float absorbMax
+    {
+        get => _absorbMax;
+        set
+        {
+            if (value == absorbMax) return;
+            _absorbMax = value;
+            onAbsorbChange.Invoke();
+        }
+    }
+    public void AbsorbClearValue(float value)
+    {
+        float diff = absorbMax - absorb;
+        if (diff > 0)
+        {
+            value -= diff;
+            absorbMax -= diff;
+        }
+        absorb -= value;
+        absorbMax -= value;
+    }
+    #endregion
     public void HandleRegeneration()
     {
         health += healthRegen * Time.deltaTime;

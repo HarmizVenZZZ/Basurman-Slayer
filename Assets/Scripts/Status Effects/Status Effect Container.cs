@@ -22,6 +22,10 @@ public class StatusEffectContainer
     {
         return Add(StatusEffect.Create(effect));
     }
+    public StatusEffect Add(int effectId)
+    {
+        return Add((StatusEffectID)effectId);
+    }
     public void Remove(StatusEffect effect)
     {
         if (effects.Remove(effect))

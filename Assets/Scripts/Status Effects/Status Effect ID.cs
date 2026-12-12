@@ -22,5 +22,6 @@ public enum StatusEffectID
     Poison,
     Bleeding,
     Slow,
-    TestTimed
+    TestTimed,
+    Rage
 }
