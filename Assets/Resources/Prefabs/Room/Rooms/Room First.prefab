@@ -19263,8 +19263,24 @@ PrefabInstance:
       value: '[INT] Chest Shield'
       objectReference: {fileID: 0}
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: items.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'items.Array.data[0]'
       value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'items.Array.data[1]'
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'items.Array.data[2]'
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'items.Array.data[3]'
+      value: 26
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

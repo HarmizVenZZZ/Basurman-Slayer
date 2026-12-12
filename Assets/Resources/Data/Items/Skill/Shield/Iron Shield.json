@@ -1,0 +1,30 @@
+{
+  "name": "Iron Shield",
+  "description": "Test Ability",
+  "icon": "Sprites/Item/Shield/Iron Shield",
+  "tier": "T2",
+  "slotDescription": "Skill",
+  "equipType": 2,
+  "soundPlace": "Sounds/Item/Sword 0",
+  "soundPlaceVolume": 0.3,
+  "soundInteract": "Sounds/Impact/sword",
+  "soundInteractVolume": 0.4,
+  "actionsJson": [
+    {
+      "name": "Add Stat Defense",
+      "arguments": [ 6 ]
+    },
+    {
+      "name": "Add Stat Vitality",
+      "arguments": [ 5 ]
+    }
+  ],
+  "cooldown": 5.0,
+  "manaCost": 5,
+  "costGoldBuy": 10,
+  "costGoldSell": 9,
+  "skillActionJson": {
+    "name": "Wave",
+    "argsFloat": [ 7, 5, 5 ]
+  }
+}

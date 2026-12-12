@@ -27,6 +27,7 @@ public class DataLoader : MonoBehaviour
     public TextAsset[] itemsConsume;
     public TextAsset[] itemsUse;
     public TextAsset[] itemsNoone;
+    public TextAsset[] skills;
     [Header("Enemy & Effect Data")]
     public TextAsset[] enemiesData;
     public TextAsset[] statusEffectDatas;

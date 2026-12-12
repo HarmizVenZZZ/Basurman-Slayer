@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.AI;
 
-public class PlayerController : MonoBehaviour, IPhysUnit
+public class PlayerController : Entity, IPhysUnit
 {
     #region Singleton & Static
     public static PlayerController Instance { get; private set; }

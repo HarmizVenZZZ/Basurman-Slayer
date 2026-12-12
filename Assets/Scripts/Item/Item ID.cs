@@ -31,6 +31,9 @@ public enum ItemID : int
     ShieldDamaged,
     ShieldWooden,
     ShieldIron,
+    TestDash,
+    TestRage,
+    TestShield,
     // 5. Consume
     HealthPotionT1,
     HealthPotionT2,

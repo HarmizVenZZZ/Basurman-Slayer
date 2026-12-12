@@ -2,32 +2,21 @@ using UnityEngine;
 
 public class ItemDataSkill : ItemDataEquip
 {
-    public int damage;
     public float cooldown;  // in seconds;
     public int manaCost;
     public string soundInteract;
     public float soundInteractVolume = 0;
+    public SkillAction skillActionJson;
+    public SkillAction skillAction;
     public void Use()
     {
-        //sounds.PlayAttack(atkSpeed);
-        Projectile prj = Projectile.Create(
-            PlayerController.Instance.transform.position,
-            5,
-            5,
-            (
-                Utils.Vector3WithoutY(MouseController.position) -
-                Utils.Vector3WithoutY(PlayerController.Instance.transform.position)
-            ).normalized,
-            PhysMaskType.Enemy,
-            ProjectileID.Shield
-            );
-        prj.damage = damage;
-        //Debug.Log("Damage: "+ prj.damage);    // debug attack value
+        skillAction.Action();
     }
     public static new ItemDataSkill LoadFromJson(string text)
     {
         ItemDataSkill data = JsonUtility.FromJson<ItemDataSkill>(text);
         data.actionsEquip = StatusActionApply.GetActionsFromContainer(data.actionsJson);
+        data.skillAction = SkillAction.GetFromConstructor(data.skillActionJson);
         return data;
     }
 }

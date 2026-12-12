@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Events;
 
-public class EnemyController : MonoBehaviour, IPhysUnit
+public class EnemyController : Entity, IPhysUnit
 {
     public EnemyEvent onDeath = new EnemyEvent();
     public static Vector3 scaleFlipLeft = new Vector3(-1, 1, 1);

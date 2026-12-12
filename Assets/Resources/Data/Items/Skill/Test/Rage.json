@@ -1,5 +1,5 @@
 {
-  "name": "Damaged Shield",
+  "name": "Rage",
   "description": "Test Ability",
   "icon": "Sprites/Item/Shield/Damaged Shield",
   "tier": "T0",
@@ -15,5 +15,9 @@
   "cooldown": 5.0,
   "manaCost": 5,
   "costGoldBuy": 10,
-  "costGoldSell": 9
+  "costGoldSell": 9,
+  "skillActionJson": {
+    "name": "Rage",
+    "argsFloat": [5, 5]
+  }
 }

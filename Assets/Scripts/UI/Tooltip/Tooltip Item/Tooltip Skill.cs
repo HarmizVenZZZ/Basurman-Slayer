@@ -14,10 +14,11 @@ namespace UI
         {
             base.SetItemData(data);
             ItemDataSkill itemDataSkill = data as ItemDataSkill;
-            textDamage.text = "Damage: "
-                + Utils.GetColoredString(
-                    itemDataSkill.damage.ToString(),
-                    Color.white);
+            Debug.Log("TODO: Action description");
+            //textDamage.text = "Damage: "
+            //    + Utils.GetColoredString(
+            //        itemDataSkill.damage.ToString(),
+            //        Color.white);
             textManaCost.text = "Mana Cost: "
                 + Utils.GetColoredString(
                     itemDataSkill.manaCost.ToString(),

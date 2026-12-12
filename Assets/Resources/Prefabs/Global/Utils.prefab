@@ -227,6 +227,9 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 519aa0856e5459a4fad23d9e8869bfab, type: 3}
   - {fileID: 4900000, guid: f53331e77c329aa4ebbaa8f0cb9a3cda, type: 3}
   - {fileID: 4900000, guid: 06542dda5ddee7f43956f791fbca6894, type: 3}
+  - {fileID: 4900000, guid: fc4d66dc3bac3414eb726e4fcb7dc1ea, type: 3}
+  - {fileID: 4900000, guid: c85566fe7fd652c4187c536cb6f10922, type: 3}
+  - {fileID: 4900000, guid: 6d7bfe9e4bd3ea64c8a3eb54b5680224, type: 3}
   itemsConsume:
   - {fileID: 4900000, guid: 1c7db3e7ff36eed43a7bccfd38ae309c, type: 3}
   - {fileID: 4900000, guid: 867e3127fc4ca6042aa3ccb81b9b4ca8, type: 3}
@@ -251,6 +254,8 @@ MonoBehaviour:
   - {fileID: 4900000, guid: b51e86667bf2c4746941c0cf7f78776c, type: 3}
   - {fileID: 4900000, guid: b4b1aac566f192743b2f78ea184ac0de, type: 3}
   - {fileID: 4900000, guid: 1071eddb328b0a84abd61299c1fbef85, type: 3}
+  skills:
+  - {fileID: 4900000, guid: 454f271afb26e4f4bb6378f1cc516eb0, type: 3}
   enemiesData:
   - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
