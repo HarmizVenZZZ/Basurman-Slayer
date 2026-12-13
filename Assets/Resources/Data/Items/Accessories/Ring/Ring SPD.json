@@ -1,5 +1,6 @@
 {
   "name": "Ring of Speed",
+  "id": "item.ring.t1.spd",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Speed",
   "tier": "T1",

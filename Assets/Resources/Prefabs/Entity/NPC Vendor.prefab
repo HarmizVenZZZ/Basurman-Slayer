@@ -219,7 +219,15 @@ MonoBehaviour:
     - equip: 0
     - equip: 0
     - equip: 0
-  itemsBuyInit: 1800000018000000190000001a0000001b0000001b0000001b00000014000000i
+  itemsBuyInit:
+  - item.potion.hp.t1
+  - item.potion.mp.t1
+  - item.wpn.sword.t2
+  - item.skill.shield.t2
+  - item.ring.t1.dex
+  - item.ring.t1.def
+  - item.ring.t1.spd
+  - item.ring.t1.att
 --- !u!1 &4986843725624583034
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,5 +1,6 @@
 {
   "name": "Great Sword",
+  "id": "item.wpn.sword.t5",
   "description": "Forged from dense, high-grade alloy and meant only for the strongest warriors.",
   "icon": "Sprites/Item/Weapon/Great Sword",
   "tier": "T5",

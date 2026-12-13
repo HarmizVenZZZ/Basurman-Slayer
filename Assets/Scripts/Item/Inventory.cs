@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using static UnityEditor.Progress;
 
 [Serializable]
 public class Inventory
@@ -116,17 +117,20 @@ public class Inventory
         }
     }
     // ===========================================
-
-    public Item FindItem(ItemID item)
+    public Item FindItemByData(ItemData data)
     {
         foreach (ItemSlot slot in slots)
         {
-            if (slot.item != null && slot.item.data.itemID == item)
+            if (slot.item != null && slot.item.data == data)
             {
                 return slot.item;
             }
         }
         return null;
+    }
+    public Item FindItemById(string itemId)
+    {
+        return FindItemByData(ItemData.datas[itemId]);
     }
 
     public Inventory()

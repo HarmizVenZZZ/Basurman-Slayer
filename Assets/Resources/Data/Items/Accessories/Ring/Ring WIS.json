@@ -1,5 +1,6 @@
 {
   "name": "Ring of Wisdom",
+  "id": "item.ring.t1.wis",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Wisdom",
   "tier": "T1",

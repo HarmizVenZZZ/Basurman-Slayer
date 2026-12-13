@@ -1,5 +1,6 @@
 {
   "name": "Ring of Dexterity",
+  "id": "item.ring.t1.dex",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Dexterity",
   "tier": "T1",

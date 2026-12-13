@@ -1,5 +1,6 @@
 {
   "name": "Blue Star",
+  "id": "item.buff.mp",
   "description": "",
   "icon": "Sprites/Item/Buff/Blue Star",
   "tier": "",

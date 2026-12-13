@@ -1,5 +1,6 @@
 {
   "name": "Iron Shield",
+  "id": "item.skill.shield.t2",
   "description": "Test Ability",
   "icon": "Sprites/Item/Shield/Iron Shield",
   "tier": "T2",

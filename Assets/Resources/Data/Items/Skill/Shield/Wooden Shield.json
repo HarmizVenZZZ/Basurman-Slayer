@@ -1,5 +1,6 @@
 {
   "name": "Wooden Shield",
+  "id": "item.skill.shield.t1",
   "description": "Test Ability",
   "icon": "Sprites/Item/Shield/Wooden Shield",
   "tier": "T1",

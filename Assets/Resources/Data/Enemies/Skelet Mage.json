@@ -29,20 +29,20 @@
   "itemDropTable": {
     "items": [
       {
-        "itemId": 20,
+        "itemId": "item.ring.t1.wis",
         "dropChance": 5
       },
       {
-        "itemId": 24,
+        "itemId": "item.potion.hp.t1",
         "dropChance": 15
       },
       {
-        "itemId": 27,
+        "itemId": "item.potion.mp.t1",
         "dropChance": 15
       },
 
       {
-        "itemId": 42,
+        "itemId": "item.key.t0",
         "dropChance": 1
       }
     ]

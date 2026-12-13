@@ -7,7 +7,7 @@ public class InteractableLootChest : Interactable
     public AudioSource soundOpen;
     public PhysMaskInteractable physMask;
     public LootBag lootbag;
-    public ItemID itemKey = ItemID.Null;
+    public string itemKeyId;
     private void Start()
     {
         lootbag.onDestroy.AddListener(OnLootBagDestroy);
@@ -19,13 +19,15 @@ public class InteractableLootChest : Interactable
     public override void Interact()
     {
         bool canBeOpened = true;
-        if (itemKey != ItemID.Null)
+        ItemData data = ItemData.GetById(itemKeyId);
+
+        if (data != null)
         {
-            Item item = PlayerInventory.inst.inventory.FindItem(itemKey);
+            Item item = PlayerInventory.inst.inventory.FindItemByData(data);
             canBeOpened = false;
             if (item == null)
             {
-                UI.WarningText.ShowMessage("Need a <"+ItemData.GetById(itemKey).name+">!");
+                UI.WarningText.ShowMessage("Need a <"+data.name+">!");
             }
             else
             {

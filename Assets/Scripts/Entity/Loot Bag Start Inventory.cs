@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class LootBagStartInventory : MonoBehaviour
 {
-    public ItemID[] items;
+    public string[] itemsId;
     public LootBag target;
     private void Start()
     {
-        foreach (ItemID id in items)
+        foreach (string id in itemsId)
         {
             target.inventory.AddItem(Item.Create(id));
         }

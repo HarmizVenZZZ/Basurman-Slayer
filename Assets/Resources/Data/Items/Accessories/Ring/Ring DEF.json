@@ -1,5 +1,6 @@
 {
   "name": "Ring of Defense",
+  "id": "item.ring.t1.def",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Defense",
   "tier": "T1",

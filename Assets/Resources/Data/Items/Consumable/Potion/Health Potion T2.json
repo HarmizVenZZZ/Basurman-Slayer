@@ -1,5 +1,6 @@
 {
   "name": "Medium Health Potion",
+  "id": "item.potion.health.t2",
   "description": "restore health on use",
   "icon": "Sprites/Item/Potion/Health Potion T2",
   "tier": "T2",

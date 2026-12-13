@@ -1,5 +1,6 @@
 {
   "name": "Minor Health Potion",
+  "id": "item.potion.hp.t1",
   "description": "restore health on use",
   "icon": "Sprites/Item/Potion/Health Potion T1",
   "tier": "T1",

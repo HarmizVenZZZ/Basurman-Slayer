@@ -18214,6 +18214,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6064181486464158178}
     m_Modifications:
+    - target: {fileID: 1197502221054889310, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemKeyId
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3248346101174132360, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.8990993
@@ -18259,8 +18263,16 @@ PrefabInstance:
       value: '[INT] Chest Armor'
       objectReference: {fileID: 0}
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemsId.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'items.Array.data[0]'
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[0]'
+      value: item.armor.t0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18652,6 +18664,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6064181486464158178}
     m_Modifications:
+    - target: {fileID: 1197502221054889310, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemKeyId
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3248346101174132360, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.3990993
@@ -18695,6 +18711,14 @@ PrefabInstance:
     - target: {fileID: 7446576298049912016, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: m_Name
       value: '[INT] Chest Sword'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemsId.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[0]'
+      value: item.wpn.sword.t0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19218,6 +19242,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6064181486464158178}
     m_Modifications:
+    - target: {fileID: 1197502221054889310, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemKeyId
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3248346101174132360, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.399099
@@ -19267,6 +19295,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: itemsId.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'items.Array.data[0]'
       value: 21
       objectReference: {fileID: 0}
@@ -19281,6 +19313,22 @@ PrefabInstance:
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'items.Array.data[3]'
       value: 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[0]'
+      value: item.skill.shield.t0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[1]'
+      value: item.skill.test.absorb
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[2]'
+      value: item.skill.test.dash
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[3]'
+      value: item.skill.test.rage
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

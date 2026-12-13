@@ -1,5 +1,6 @@
 {
   "name": "Test Shield",
+  "id": "item.skill.test",
   "description": "Test Ability",
   "icon": "Sprites/Item/Weapon/Damaged Shield",
   "tier": "T4",

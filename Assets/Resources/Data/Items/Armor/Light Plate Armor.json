@@ -1,8 +1,9 @@
 {
   "name": "Light Plate Armor",
+  "id": "item.armor.t2",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Light Plate Armor",
-  "tier": "T3",
+  "tier": "T2",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

@@ -1,5 +1,6 @@
 {
   "name": "Ring of Vitality",
+  "id": "item.ring.t1.vit",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Vitality",
   "tier": "T1",

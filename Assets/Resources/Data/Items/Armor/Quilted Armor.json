@@ -1,8 +1,9 @@
 {
   "name": "Quilted Armor",
+  "id": "item.armor.t0",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Quilted Armor",
-  "tier": "T1",
+  "tier": "T0",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

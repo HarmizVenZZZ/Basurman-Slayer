@@ -3,6 +3,6 @@ using UnityEngine;
 [Serializable]
 public class ItemDropChance 
 {
-    public int itemId;
+    public string itemId;
     public float dropChance;
 }

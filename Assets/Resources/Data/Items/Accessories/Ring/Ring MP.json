@@ -1,5 +1,6 @@
 {
   "name": "Ring of Mana",
+  "id": "item.ring.t1.mp",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Mana",
   "tier": "T1",

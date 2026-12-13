@@ -1,8 +1,9 @@
 {
   "name": "Chest Armor",
+  "id": "item.armor.t3",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Chest Armor",
-  "tier": "T4",
+  "tier": "T3",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

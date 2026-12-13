@@ -1,5 +1,6 @@
 {
   "name": "Green Leaf",
+  "id": "item.buff.spd",
   "description": "",
   "icon": "Sprites/Item/Buff/Leaf",
   "tier": "",

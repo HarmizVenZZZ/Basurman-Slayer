@@ -1,5 +1,6 @@
 {
   "name": "Rage",
+  "id": "item.skill.test.rage",
   "description": "Test Ability",
   "icon": "Sprites/Item/Shield/Damaged Shield",
   "tier": "T0",

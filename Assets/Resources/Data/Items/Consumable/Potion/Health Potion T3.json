@@ -1,5 +1,6 @@
 {
   "name": "Greater Health Potion",
+  "id": "item.potion.health.t3",
   "description": "restore health on use",
   "icon": "Sprites/Item/Potion/Health Potion T3",
   "tier": "T3",

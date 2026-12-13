@@ -1,8 +1,9 @@
 {
   "name": "Tooth Necklace",
+  "id": "item.ring.t2.tooth",
   "description": "",
   "icon": "Sprites/Item/Acs T2/Tooth Necklace",
-  "tier": "",
+  "tier": "T2",
   "amountMax": 8,
   "onUsage": [ "" ],
   "soundPlace": "Sounds/Item/Bottle 0",

@@ -1,5 +1,6 @@
 {
   "name": "Fire",
+  "id": "item.buff.dex",
   "description": "",
   "icon": "Sprites/Item/Buff/Fire",
   "tier": "",

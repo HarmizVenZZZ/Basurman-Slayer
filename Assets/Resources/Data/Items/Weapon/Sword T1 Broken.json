@@ -1,5 +1,6 @@
 {
   "name": "Broken Sword",
+  "id": "item.wpn.sword.t1",
   "description": "It's all cracked. As if it's about to fall apart.",
   "icon": "Sprites/Item/Weapon/Broken Sword",
   "tier": "T1",

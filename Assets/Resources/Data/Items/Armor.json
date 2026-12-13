@@ -1,5 +1,6 @@
 {
   "name": "Test Armor",
+  "id": "item.armor.test",
   "description": "give some defense",
   "icon": "Sprites/Item/armor",
   "tier": "T1",
@@ -12,5 +13,6 @@
     {
       "name": "Add Stat Defense",
       "arguments": [ 7 ]
-    }]
+    }
+  ]
 }

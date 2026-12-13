@@ -29,7 +29,7 @@
   "itemDropTable": {
     "items": [
       {
-        "itemId": 27,
+        "itemId": "item.potion.hp.t1",
         "dropChance": 10
       }
     ]

@@ -13,7 +13,6 @@ namespace SkillActions
         }
         public override void Action()
         {
-            Debug.Log("status effect id: "+statusEffectId);
             PlayerController.Instance.stats.effects.Add(statusEffectId);
         }
         public Rage()

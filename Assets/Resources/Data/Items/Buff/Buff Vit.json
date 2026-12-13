@@ -1,5 +1,6 @@
 {
   "name": "Red Mushroom",
+  "id": "item.buff.vit",
   "description": "",
   "icon": "Sprites/Item/Buff/Mushroom",
   "tier": "",

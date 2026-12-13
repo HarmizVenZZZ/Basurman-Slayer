@@ -1,5 +1,6 @@
 {
   "name": "Ring of Health",
+  "id": "item.ring.t1.hp",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Health",
   "tier": "T1",

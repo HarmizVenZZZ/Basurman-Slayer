@@ -1,8 +1,9 @@
 {
   "name": "Chainmail",
+  "id": "item.armor.t1",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Chainmail",
-  "tier": "T2",
+  "tier": "T1",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

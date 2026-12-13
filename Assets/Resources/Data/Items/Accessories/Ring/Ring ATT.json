@@ -1,5 +1,6 @@
 {
   "name": "Ring of Attack",
+  "id": "item.ring.t1.att",
   "description": "",
   "icon": "Sprites/Item/Ring/Ring Attack",
   "tier": "T1",

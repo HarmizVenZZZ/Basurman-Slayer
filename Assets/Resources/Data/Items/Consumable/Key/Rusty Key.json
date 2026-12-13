@@ -1,5 +1,6 @@
 {
   "name": "Rusty Key",
+  "id": "item.key.t0",
   "description": "Usable for opening poor chests.",
   "icon": "Sprites/Item/Key/Rusty Key",
   "tier": "",

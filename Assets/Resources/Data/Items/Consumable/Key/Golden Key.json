@@ -1,5 +1,6 @@
 {
   "name": "Golden Key",
+  "id": "item.key.t2",
   "description": "Usable for opening rich chests.",
   "icon": "Sprites/Item/Key/Golden Key",
   "tier": "",

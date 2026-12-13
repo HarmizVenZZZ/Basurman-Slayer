@@ -28,22 +28,22 @@
   "itemDropTable": {
     "items": [
       {
-        "itemId": 2,
+        "itemId": "item.wpn.sword.t1",
         "dropChance": 5
       },
 
       {
-        "itemId": 13,
+        "itemId": "item.ring.t1.def",
         "dropChance": 5
       },
 
       {
-        "itemId": 24,
+        "itemId": "item.potion.hp.t1",
         "dropChance": 15
       },
 
       {
-        "itemId": 42,
+        "itemId": "item.key.t0",
         "dropChance": 1
       }
     ]

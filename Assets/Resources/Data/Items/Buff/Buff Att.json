@@ -1,5 +1,6 @@
 {
   "name": "Horn",
+  "id": "item.buff.att",
   "description": "",
   "icon": "Sprites/Item/Buff/Horn",
   "tier": "",

@@ -48,10 +48,8 @@ public class Item
 
         return item;
     }
-    public static Item Create(int id)
+    public static Item Create(string id)
     => Create(ItemData.datas[id]);
-    public static Item Create(ItemID id)
-    => Create((int)id);
     public static void PlaySound(ItemData data)
     { 
         

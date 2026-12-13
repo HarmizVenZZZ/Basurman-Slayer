@@ -1,8 +1,9 @@
 {
   "name": "Cuirass",
+  "id": "item.armor.t4",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Cuirass",
-  "tier": "T5",
+  "tier": "T4",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

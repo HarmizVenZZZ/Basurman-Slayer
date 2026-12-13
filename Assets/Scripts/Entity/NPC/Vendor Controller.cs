@@ -15,7 +15,7 @@ public class VendorController : Interactable
     [Header("Inventory")]
     public Inventory inventoryBuy = new Inventory(14);
     public Inventory inventorySell = new Inventory(14);
-    public ItemID[] itemsBuyInit = new ItemID[0];
+    public string[] itemsBuyInit = new string[0];
     private void Start()
     {
         sounds = new List<AudioSource> { 
@@ -24,7 +24,7 @@ public class VendorController : Interactable
             audioDisable,
             audioBuyExit
         };
-        foreach (ItemID id in itemsBuyInit)
+        foreach (string id in itemsBuyInit)
         {
             inventoryBuy.AddItem(Item.Create(id));
         }

@@ -1,5 +1,6 @@
 {
   "name": "Red Heart",
+  "id": "item.buff.hp",
   "description": "",
   "icon": "Sprites/Item/Buff/Heart",
   "tier": "",

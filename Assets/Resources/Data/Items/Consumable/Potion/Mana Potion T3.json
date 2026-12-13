@@ -1,5 +1,6 @@
 {
   "name": "Mana Potion",
+  "id": "item.potion.mp.t3",
   "description": "restore mana on use",
   "icon": "Sprites/Item/Potion/Mana Potion T3",
   "tier": "T3",

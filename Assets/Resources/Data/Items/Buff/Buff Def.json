@@ -1,5 +1,6 @@
 {
   "name": "White Bone",
+  "id": "item.buff.def",
   "description": "",
   "icon": "Sprites/Item/Buff/Bone",
   "tier": "",

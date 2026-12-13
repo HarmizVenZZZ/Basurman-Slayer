@@ -1,5 +1,6 @@
 {
   "name": "Iron Key",
+  "id": "item.key.t1",
   "description": "Usable for opening iron chests.",
   "icon": "Sprites/Item/Key/Iron Key",
   "tier": "",

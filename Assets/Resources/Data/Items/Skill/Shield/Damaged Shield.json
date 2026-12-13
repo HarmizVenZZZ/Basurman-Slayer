@@ -1,5 +1,6 @@
 {
   "name": "Damaged Shield",
+  "id": "item.skill.shield.t0",
   "description": "Test Ability",
   "icon": "Sprites/Item/Shield/Damaged Shield",
   "tier": "T0",

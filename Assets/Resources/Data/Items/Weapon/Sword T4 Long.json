@@ -1,5 +1,6 @@
 {
   "name": "Long Sword",
+  "id": "item.wpn.sword.t4",
   "description": "Lightweight and meticulously balanced, this blade acts as an extension of the wielder's arm.",
   "icon": "Sprites/Item/Weapon/Long Sword",
   "tier": "T4",

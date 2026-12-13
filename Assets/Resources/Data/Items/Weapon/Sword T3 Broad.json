@@ -1,5 +1,6 @@
 {
   "name": "Broad Sword",
+  "id": "item.wpn.sword.t3",
   "description": "The wide, notched blade carries the undeniable weight of countless battles.",
   "icon": "Sprites/Item/Weapon/Broad Sword",
   "tier": "T3",

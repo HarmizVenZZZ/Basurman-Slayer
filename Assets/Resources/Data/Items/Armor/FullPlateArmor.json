@@ -1,8 +1,9 @@
 {
   "name": "Full Plate Armor",
+  "id": "item.armor.t5",
   "description": "give some defense",
   "icon": "Sprites/Item/Armor/Full Plate Armor",
-  "tier": "T6",
+  "tier": "T5",
   "slotDescription": "Heavy Armor",
   "equipType": 3,
   "soundPlace": "Sounds/Item/Metal 0",

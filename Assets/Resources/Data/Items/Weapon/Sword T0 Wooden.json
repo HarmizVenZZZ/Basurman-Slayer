@@ -1,5 +1,6 @@
 {
   "name": "Wooden Sword",
+  "id": "item.wpn.sword.t0",
   "description": "Used as training weapon.",
   "icon": "Sprites/Item/Weapon/Wooden Sword",
   "tier": "T0",

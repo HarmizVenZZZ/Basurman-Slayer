@@ -1,5 +1,6 @@
 {
   "name": "Short Sword",
+  "id": "item.wpn.sword.t2",
   "description": "It is a modest sword, likely forged by a novice bladesmith.",
   "icon": "Sprites/Item/Weapon/Short Sword",
   "tier": "T2",
