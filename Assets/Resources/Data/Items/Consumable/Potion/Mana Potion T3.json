@@ -13,7 +13,7 @@
   "actionsJson": [
     {
       "name": "Restore Mana",
-      "arguments": [ 150 ]
+      "arguments": [ 15 ]
     }
   ],
   "costGoldBuy": 10,

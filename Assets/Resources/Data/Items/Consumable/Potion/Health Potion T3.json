@@ -13,7 +13,7 @@
   "actionsJson": [
     {
       "name": "Restore Health",
-      "arguments": [ 150 ]
+      "arguments": [ 15 ]
     }
   ],
   "costGoldBuy": 10,

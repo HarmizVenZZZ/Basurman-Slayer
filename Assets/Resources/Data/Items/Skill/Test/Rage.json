@@ -19,6 +19,6 @@
   "costGoldSell": 9,
   "skillActionJson": {
     "name": "Rage",
-    "argsFloat": [ 16 ]
+    "argsString": [ "hero.rage" ]
   }
 }

@@ -1,5 +1,6 @@
 {
   "name": "Test Slow",
+  "id": "test.slow",
   "description": "Тестовое замедление для дебаффа от врага",
   "icon": "Sprites/Status Effect/Debuff/Slow",
   "effectType": 2,
@@ -15,13 +16,13 @@
     {
       "name": "Change Modified Stat",
       "arguments": [ -20 ],
-      "texts": ["Move Speed"]
+      "texts": [ "Move Speed" ]
     },
 
     {
       "name": "Change Modified Stat",
       "arguments": [ -20 ],
-      "texts": ["Attacks Per Second"]
+      "texts": [ "Attacks Per Second" ]
     }
   ],
   "actionsTimedJson": [],

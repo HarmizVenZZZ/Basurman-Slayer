@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2214557277350538360, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
       propertyPath: m_Name
-      value: Altar of Dexterity Variant
+      value: Altar of Dexterity
       objectReference: {fileID: 0}
     - target: {fileID: 5637101245204293968, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
       propertyPath: m_Sprite
@@ -59,6 +59,10 @@ PrefabInstance:
     - target: {fileID: 8371891554373575204, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
       propertyPath: statusEffect
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8371891554373575204, guid: 5b7cf0b0375b0a7499e075a7a7bf6650, type: 3}
+      propertyPath: statusEffectId
+      value: altar.dex
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

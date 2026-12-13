@@ -1,5 +1,6 @@
 {
   "name": "Health Buff",
+  "id": "altar.hp",
   "description": "You used the altar, which gave you bonus health. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Health Plus",
   "effectType": 1,

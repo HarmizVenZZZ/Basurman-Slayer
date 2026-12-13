@@ -18,13 +18,9 @@ public class StatusEffectContainer
         onUpdate.Invoke();
         return effect;
     }
-    public StatusEffect Add(StatusEffectID effect)
+    public StatusEffect Add(string effect)
     {
         return Add(StatusEffect.Create(effect));
-    }
-    public StatusEffect Add(int effectId)
-    {
-        return Add((StatusEffectID)effectId);
     }
     public void Remove(StatusEffect effect)
     {
@@ -40,11 +36,11 @@ public class StatusEffectContainer
         effects.RemoveAt(n);
         onUpdate.Invoke();
     }
-    public void Remove(StatusEffectID effect)
+    public void Remove(string id)
     {
         for (int i = Count - 1; i >= 0; i--)
         {
-            if (effects[i].data.effectID == effect)
+            if (effects[i].data.id == id)
             {
                 Remove(i);
             }

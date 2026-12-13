@@ -1,5 +1,6 @@
 {
   "name": "Test Status Effect",
+  "id": "test.shield",
   "description": "1st status effect for test of UI, timer and control(adding-removing)",
   "icon": "Sprites/Status Effect/Positive/Wis Plus",
   "effectType": 1,

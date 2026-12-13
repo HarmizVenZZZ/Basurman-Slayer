@@ -1,5 +1,6 @@
 {
   "name": "Vitality Buff",
+  "id": "altar.vit",
   "description": "You used the altar, which gave you bonus vitality. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Vit Plus",
   "effectType": 1,

@@ -1,5 +1,6 @@
 {
   "name": "Skill: Rage",
+  "id": "hero.rage",
   "description": "Gives +5 DEX and +5 SPD.",
   "icon": "Sprites/Status Effect/Positive/Dex Plus",
   "effectType": 1,

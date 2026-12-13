@@ -3,7 +3,7 @@ using UnityEngine;
 public class AreaEffector : MonoBehaviour
 {
     public PhysMaskArea physMask;
-    public StatusEffectID effect;
+    public string effectId;
     private void Start()
     {
         physMask.onUnitEnter.AddListener(OnUnitEnter);
@@ -14,13 +14,13 @@ public class AreaEffector : MonoBehaviour
         if (unit is PlayerController)
         { 
             PlayerController player = (PlayerController)unit;
-            player.stats.effects.Add(effect);
+            player.stats.effects.Add(effectId);
             return;
         }
         if (unit is EnemyController)
         { 
             EnemyController enemy = (EnemyController)unit;
-            enemy.stats.effects.Add(effect);
+            enemy.stats.effects.Add(effectId);
             return;
         }
     }
@@ -29,13 +29,13 @@ public class AreaEffector : MonoBehaviour
         if (unit is PlayerController)
         {
             PlayerController player = (PlayerController)unit;
-            player.stats.effects.Remove(effect);
+            player.stats.effects.Remove(effectId);
             return;
         }
         if (unit is EnemyController)
         {
             EnemyController enemy = (EnemyController)unit;
-            enemy.stats.effects.Remove(effect);
+            enemy.stats.effects.Remove(effectId);
             return;
         }
     }

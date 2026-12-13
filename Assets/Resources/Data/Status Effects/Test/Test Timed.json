@@ -1,5 +1,6 @@
 {
   "name": "Test Timed",
+  "id": "test.timed",
   "description": "",
   "icon": "Sprites/Status Effect/Positive/Wis Plus",
   "effectType": 2,

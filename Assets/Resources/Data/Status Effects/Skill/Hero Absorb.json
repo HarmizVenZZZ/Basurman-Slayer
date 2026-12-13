@@ -1,5 +1,6 @@
 {
   "name": "Skill: Shield",
+  "id": "hero.absorb",
   "description": "Gives 10 absorb points.",
   "icon": "Sprites/Status Effect/Positive/Dex Plus",
   "effectType": 1,

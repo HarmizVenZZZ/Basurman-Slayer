@@ -77,9 +77,7 @@ public class StatusEffect
         }
     }
     // Create
-    public static StatusEffect Create(StatusEffectID id)
-        => Create((int)id);
-    public static StatusEffect Create(int id)
+    public static StatusEffect Create(string id)
     {
         StatusEffect effect = new StatusEffect(id);
         // Timed Actions
@@ -102,7 +100,7 @@ public class StatusEffect
         }
         return effect;
     }
-    StatusEffect(int id)
+    StatusEffect(string id)
     {
         data = StatusEffectData.datas[id];
     }

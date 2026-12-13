@@ -19,6 +19,6 @@
   "costGoldSell": 9,
   "skillActionJson": {
     "name": "Shield",
-    "argsFloat": [ 17 ]
+    "argsString": [ "hero.absorb" ]
   }
 }

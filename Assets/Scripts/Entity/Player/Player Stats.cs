@@ -12,7 +12,7 @@ public class PlayerStats : EntityStats
     public int statIdDebug = 0;
     public bool debugControlStat = false;
     public bool debugControlDebuff = false;
-    public StatusEffectID statusEffectId;
+    public string statusEffectId;
     public PlayerStat GetCurrentStat() => stats[statIdDebug];
     private void DebugCurrentStat()
     {

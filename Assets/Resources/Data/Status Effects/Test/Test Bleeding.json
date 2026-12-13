@@ -1,5 +1,6 @@
 {
   "name": "Test Bleeding",
+  "id": "test.bleeding",
   "description": "Тестовое кровотечение",
   "icon": "Sprites/Status Effect/Debuff/Bleeding",
   "effectType": 2,

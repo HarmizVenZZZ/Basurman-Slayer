@@ -3,8 +3,7 @@ using UnityEngine;
 
 public class StatusEffectData
 {
-    public int id;
-    public StatusEffectID effectID => (StatusEffectID)id;
+    public string id;
     // Information Tooltip
     public string name;
     public string description;
@@ -26,18 +25,14 @@ public class StatusEffectData
     public StatusActionInteract[] actionsInteract;
     // TODO: actions during buff(dots-hots)
     // Data Base
-    public static List<StatusEffectData> datas;
+    public static Dictionary<string, StatusEffectData> datas;
     public static void Init(TextAsset[] texts)
     {
-        datas = new List<StatusEffectData>();
-        datas.Add(null);
-        int id = 1;
+        datas = new Dictionary<string, StatusEffectData>();
         foreach (TextAsset text in texts)
         {
             StatusEffectData data = LoadFromJson(text.text);
-            data.id = id;
-            id++;
-            datas.Add(data);
+            datas.Add(data.id, data);
         }
     }
     public static StatusEffectData LoadFromJson(string text)

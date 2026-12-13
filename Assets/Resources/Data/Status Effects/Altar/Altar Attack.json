@@ -1,5 +1,6 @@
 {
   "name": "Attack Buff",
+  "id": "altar.att",
   "description": "You used the altar, which gave you bonus attack. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Att Plus",
   "effectType": 1,

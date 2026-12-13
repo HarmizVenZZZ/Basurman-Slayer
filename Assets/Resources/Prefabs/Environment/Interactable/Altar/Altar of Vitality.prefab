@@ -10,11 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2430792673449531747, guid: b0aada2ab2413864eaba5c2ad7caad45, type: 3}
       propertyPath: m_Name
-      value: Altar of Vitality Variant
+      value: Altar of Vitality
       objectReference: {fileID: 0}
     - target: {fileID: 5417467589128312639, guid: b0aada2ab2413864eaba5c2ad7caad45, type: 3}
       propertyPath: statusEffect
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5417467589128312639, guid: b0aada2ab2413864eaba5c2ad7caad45, type: 3}
+      propertyPath: statusEffectId
+      value: altar.vit
       objectReference: {fileID: 0}
     - target: {fileID: 7601834411627310290, guid: b0aada2ab2413864eaba5c2ad7caad45, type: 3}
       propertyPath: m_LocalPosition.x

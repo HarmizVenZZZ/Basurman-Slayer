@@ -56,9 +56,13 @@ PrefabInstance:
       propertyPath: statusEffect
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 3882722106370748493, guid: 76a147eba8751a943bc0658a9df3bb79, type: 3}
+      propertyPath: statusEffectId
+      value: altar.hp
+      objectReference: {fileID: 0}
     - target: {fileID: 6879085910729915921, guid: 76a147eba8751a943bc0658a9df3bb79, type: 3}
       propertyPath: m_Name
-      value: Altar of Health Variant
+      value: Altar of Health
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

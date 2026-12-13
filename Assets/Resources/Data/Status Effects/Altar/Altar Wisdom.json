@@ -1,9 +1,10 @@
 {
   "name": "Wisdom Buff",
+  "id": "altar.wis",
   "description": "You used the altar, which gave you bonus wisdom. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Wis Plus",
   "effectType": 1,
-  "prefix":  "altar",
+  "prefix": "altar",
   "soundAdd": "Sounds/Item/Metal 0",
   "soundRemove": 0.2,
   "actionsApplyJson": [
@@ -18,7 +19,7 @@
     {
       "name": "Remove Prefix Buff",
       "arguments": [],
-      "texts": ["altar"]
+      "texts": [ "altar" ]
     }
   ]
 }

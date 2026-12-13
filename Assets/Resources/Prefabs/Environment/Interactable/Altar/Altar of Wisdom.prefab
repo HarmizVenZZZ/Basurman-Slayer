@@ -10,11 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4202665999269713163, guid: 862a3c43d671270479aef26a8497be52, type: 3}
       propertyPath: m_Name
-      value: Altar of Wisdom Variant
+      value: Altar of Wisdom
       objectReference: {fileID: 0}
     - target: {fileID: 5820763339217623895, guid: 862a3c43d671270479aef26a8497be52, type: 3}
       propertyPath: statusEffect
       value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5820763339217623895, guid: 862a3c43d671270479aef26a8497be52, type: 3}
+      propertyPath: statusEffectId
+      value: altar.wis
       objectReference: {fileID: 0}
     - target: {fileID: 7697337715162419235, guid: 862a3c43d671270479aef26a8497be52, type: 3}
       propertyPath: m_Sprite

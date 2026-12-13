@@ -56,9 +56,13 @@ PrefabInstance:
       propertyPath: statusEffect
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 2550645487256449982, guid: 91e1338acc5c0ec47a770666d9f139fe, type: 3}
+      propertyPath: statusEffectId
+      value: altar.def
+      objectReference: {fileID: 0}
     - target: {fileID: 5328015172326145506, guid: 91e1338acc5c0ec47a770666d9f139fe, type: 3}
       propertyPath: m_Name
-      value: Altar of Defense Variant
+      value: Altar of Defense
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

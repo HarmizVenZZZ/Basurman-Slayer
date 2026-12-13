@@ -164,6 +164,10 @@ PrefabInstance:
       propertyPath: statusEffect
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3777636063784518879, guid: 04af22c72019abf428568182e596c046, type: 3}
+      propertyPath: statusEffectId
+      value: altar.att
+      objectReference: {fileID: 0}
     - target: {fileID: 3936549579345038257, guid: 04af22c72019abf428568182e596c046, type: 3}
       propertyPath: m_Volume
       value: 0.098

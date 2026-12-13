@@ -1,5 +1,6 @@
 {
   "name": "Dexterity Buff",
+  "id": "altar.dex",
   "description": "You used the altar, which gave you bonus dexterity. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Dex Plus",
   "effectType": 1,

@@ -6,10 +6,10 @@ namespace SkillActions
     {
         public override SkillAction Construct()
         => new Shield();
-        int statusEffectId;
+        string statusEffectId;
         public override void Configure()
         {
-            statusEffectId = (int)argsFloat[0];
+            statusEffectId = argsString[0];
         }
         public override void Action()
         {

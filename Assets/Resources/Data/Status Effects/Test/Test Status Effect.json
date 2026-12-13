@@ -1,5 +1,6 @@
 {
   "name": "Test Status Effect",
+  "id": "test",
   "description": "1st status effect for test of UI, timer and control(adding-removing)",
   "icon": "Sprites/Item/armor",
   "effectType": 1,

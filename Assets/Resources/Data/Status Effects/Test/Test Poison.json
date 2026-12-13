@@ -1,5 +1,6 @@
 {
   "name": "Test Poison",
+  "id": "test.poison",
   "description": "Тестовый яд для проверки АОЕ",
   "icon": "Sprites/Status Effect/Debuff/Poison",
   "effectType": 2,

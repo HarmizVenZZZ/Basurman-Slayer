@@ -1,5 +1,6 @@
 {
   "name": "Mana Buff",
+  "id": "altar.mp",
   "description": "You used the altar, which gave you bonus mana. Its temporarily.",
   "icon": "Sprites/Status Effect/Positive/Mana Plus",
   "effectType": 1,

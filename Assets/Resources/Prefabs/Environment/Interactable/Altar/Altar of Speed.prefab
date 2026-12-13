@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 291232912146579738, guid: 634c7ec7db2bb06429f07a97a35ec61a, type: 3}
       propertyPath: m_Name
-      value: Altar of Speed Variant
+      value: Altar of Speed
       objectReference: {fileID: 0}
     - target: {fileID: 5534475186114426027, guid: 634c7ec7db2bb06429f07a97a35ec61a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -59,6 +59,10 @@ PrefabInstance:
     - target: {fileID: 7971360161130204998, guid: 634c7ec7db2bb06429f07a97a35ec61a, type: 3}
       propertyPath: statusEffect
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7971360161130204998, guid: 634c7ec7db2bb06429f07a97a35ec61a, type: 3}
+      propertyPath: statusEffectId
+      value: altar.spd
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

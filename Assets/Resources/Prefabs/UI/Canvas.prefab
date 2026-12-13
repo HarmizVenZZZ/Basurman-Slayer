@@ -2102,8 +2102,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.XpBar
   imgColor: {fileID: 6515520970091837793}
   clickerTooltip: {fileID: 5403917355008017998}
-  colorXp: {r: 1, g: 1, b: 1, a: 1}
-  colorMax: {r: 1, g: 1, b: 1, a: 1}
+  colorXp: {r: 1, g: 0.44313726, b: 0, a: 1}
+  colorMax: {r: 1, g: 0.44313726, b: 0, a: 1}
 --- !u!1 &1300870013820094411
 GameObject:
   m_ObjectHideFlags: 0
