@@ -1,5 +1,6 @@
 {
-  "name": "Skelet Mage",
+  "name": "Goat Caster",
+  "id": "dark.goat.caster",
   "description": "",
   "level": "5",
   "health": 15,

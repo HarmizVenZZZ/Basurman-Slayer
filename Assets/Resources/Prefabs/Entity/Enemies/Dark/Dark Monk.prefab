@@ -342,7 +342,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4483351067470700115, guid: c0c7b9a8de84c58438f95367df478210, type: 3}
       propertyPath: enemyDataId
-      value: 6
+      value: dark.monk
       objectReference: {fileID: 0}
     - target: {fileID: 4483351067470700115, guid: c0c7b9a8de84c58438f95367df478210, type: 3}
       propertyPath: flipTargetTransform

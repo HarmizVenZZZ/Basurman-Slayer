@@ -1,5 +1,6 @@
 {
   "name": "Eye",
+  "id": "dark.eye",
   "description": "",
   "level": "5",
   "health": 12,

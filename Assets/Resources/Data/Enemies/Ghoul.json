@@ -1,5 +1,6 @@
 {
   "name": "Ghoul",
+  "id": "skel.ghoul",
   "description": "",
   "level": "1",
   "health": 5,

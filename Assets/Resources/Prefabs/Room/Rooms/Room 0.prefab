@@ -17855,6 +17855,7 @@ Transform:
   - {fileID: 4860259186845927240}
   - {fileID: 6231265007376732052}
   - {fileID: 5477315520594273430}
+  - {fileID: 1999682618635364434}
   - {fileID: 4294668657307140731}
   - {fileID: 4884592430550564340}
   - {fileID: 9109494857143968372}
@@ -17862,7 +17863,6 @@ Transform:
   - {fileID: 7157644333387663497}
   - {fileID: 464926805252050181}
   - {fileID: 8637222109924977866}
-  - {fileID: 1999682618635364434}
   - {fileID: 1693821930659969441}
   m_Father: {fileID: 5249786321603551671}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -18328,7 +18328,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: enemyDataId
-      value: 1
+      value: skel.mage
       objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
@@ -18699,6 +18699,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -18774,7 +18778,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: enemyDataId
-      value: 1
+      value: skel.mage
       objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
@@ -19531,6 +19535,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -19684,7 +19692,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: enemyDataId
-      value: 1
+      value: skel.mage
       objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
@@ -20089,6 +20097,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -20566,6 +20578,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -20763,6 +20779,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -21530,6 +21550,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -21667,11 +21691,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: enemyDataId
-      value: 3
+      value: skel.shield
       objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
-      value: Enemy Sword
+      value: Enemy Shield
       objectReference: {fileID: 0}
     - target: {fileID: 5302003766491153082, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21932,6 +21956,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword
@@ -22901,6 +22929,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8906273115775617660}
     m_Modifications:
+    - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
+      propertyPath: enemyDataId
+      value: skel.sword
+      objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
       value: Enemy Sword

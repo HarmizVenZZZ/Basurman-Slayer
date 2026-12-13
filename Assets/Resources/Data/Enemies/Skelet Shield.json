@@ -1,5 +1,6 @@
 {
   "name": "Skelet Shield",
+  "id": "skel.shield",
   "description": "",
   "level": "3",
   "health": 10,

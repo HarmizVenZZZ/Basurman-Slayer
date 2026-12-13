@@ -1,5 +1,6 @@
 {
   "name": "Dark Knight",
+  "id": "dark.knight",
   "description": "",
   "level": "5",
   "health": 15,

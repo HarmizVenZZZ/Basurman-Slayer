@@ -1,5 +1,6 @@
 {
   "name": "Goat",
+  "id": "goat.little",
   "description": "Test melee unit with base behaivor",
   "level": "5",
   "health": 12,

@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using System.Collections.Generic;
 public class DataLoader : MonoBehaviour
 {
     public static DataLoader inst;
@@ -34,7 +34,8 @@ public class DataLoader : MonoBehaviour
     //
     [Header("Prefabs")]
     public Projectile[] projectiles;
-    public EnemyController[] enemies;
+    [SerializeField]
+    public Dictionary<string, EnemyController> enemies;
     public string[] sprites;
     public string[] sounds;
     public int[] xpMax;

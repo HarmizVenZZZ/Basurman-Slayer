@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class Overlord : MonoBehaviour
 {
-    public EnemyDataId enemyId;
+    public string enemyId = "skelet.sword";
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.R))
@@ -12,7 +12,8 @@ public class Overlord : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.F))
         {
-            if (enemyId != EnemyDataId.Noone)
+            EnemyData data = EnemyData.GetById(enemyId);
+            if (data != null)
             {
                 EnemyController.Spawn(PlayerController.Instance.transform.position, enemyId);
             }

@@ -707,7 +707,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
   debugStateName: 
   startPosition: {x: 0, y: 0, z: 0}
-  spriteSortContainer: {fileID: 0}
+  spriteSortContainer: {fileID: 160874823831511747}
   physMask: {fileID: 6093722297647458862}
   sounds: {fileID: 1050797434134644967}
   flipTargetTransform: {fileID: 1447753504585408733}

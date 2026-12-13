@@ -23,7 +23,7 @@ public class EnemyController : Entity, IPhysUnit
     [System.NonSerialized] public EnemyAI.EnemyMoveAI moveAI;
     [System.NonSerialized] public EnemyData data;
     //
-    public EnemyDataId enemyDataId;
+    public string enemyDataId;
     public EnemyStats stats;
     public void Start()
     {
@@ -74,13 +74,18 @@ public class EnemyController : Entity, IPhysUnit
         => transform.position;
     public float GetDistanceToPlayer()
         => Vector3.Distance(PlayerController.GetPosition(), GetPosition());
-    public static EnemyController Spawn(Vector3 position, EnemyDataId enemyId)
+    public static EnemyController Spawn(Vector3 position, string enemyId)
     {
-        EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[(int)enemyId - 1]);
+        EnemyData data = EnemyData.GetById(enemyId);
+        if (data == null)
+        {
+            Debug.Log($"Spawn error! Enemy ID: [{enemyId}]");
+        }
+        EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[enemyId]);
         enemy.transform.position = position;
         return enemy;
     }
-    public static EnemyController Spawn(Vector2 position, EnemyDataId enemyId)
+    public static EnemyController Spawn(Vector2 position, string enemyId)
         => Spawn(
             Utils.Vector3FromVector2(position),
             enemyId

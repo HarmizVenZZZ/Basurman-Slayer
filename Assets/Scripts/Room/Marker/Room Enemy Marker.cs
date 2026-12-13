@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class RoomEnemyMarker : RoomMarker
 {
-    public EnemyDataId enemyDataId;
+    public string enemyDataId;
     public override void Deploy(Room room)
     {
         EnemyController enemy = EnemyController.Spawn(transform.position, enemyDataId);

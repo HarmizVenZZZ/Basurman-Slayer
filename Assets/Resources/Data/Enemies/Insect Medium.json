@@ -1,5 +1,6 @@
 {
   "name": "Insect Medium",
+  "id": "insect.medium",
   "description": "Test melee unit with base behaivor",
   "level": "5",
   "health": 15,

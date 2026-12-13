@@ -1,5 +1,6 @@
 {
   "name": "Dark Monk",
+  "id": "dark.monk",
   "description": "Test melee unit with base behaivor",
   "level": "3",
   "health": 10,
