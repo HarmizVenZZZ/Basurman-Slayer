@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: -4189028851962075870, guid: 3ed6fc9c7e83a39498150d0194690693, type: 3}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: frames.Array.size
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: 'frames.Array.data[0]'
@@ -63,15 +63,15 @@ PrefabInstance:
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: 'frames.Array.data[1]'
       value: 
-      objectReference: {fileID: -4189028851962075870, guid: 3ed6fc9c7e83a39498150d0194690693, type: 3}
+      objectReference: {fileID: -664049785725723928, guid: 60f25b3aad3a1c74892bd7b5acb55999, type: 3}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: 'frames.Array.data[2]'
       value: 
-      objectReference: {fileID: -664049785725723928, guid: 60f25b3aad3a1c74892bd7b5acb55999, type: 3}
+      objectReference: {fileID: -1971368901841775618, guid: 72bbe9708f3705e4db0035ebe98c1101, type: 3}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: 'frames.Array.data[3]'
       value: 
-      objectReference: {fileID: -1971368901841775618, guid: 72bbe9708f3705e4db0035ebe98c1101, type: 3}
+      objectReference: {fileID: -6317467235923640714, guid: 7b87d63dae3052c4690f59b0459af63b, type: 3}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: 'frames.Array.data[4]'
       value: 

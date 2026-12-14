@@ -323,5 +323,5 @@ MonoBehaviour:
   sortingMode: 1
   sprites: []
   orders: 
-  offsetZ: 0
+  offsetZ: -0.25
   isWall: 0

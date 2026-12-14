@@ -52,6 +52,22 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 806259226, guid: 2cc1a2f0a1add9b4a8836e16a4ad5be1, type: 3}
+    - target: {fileID: 5896396253307996670, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5896396253307996670, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5896396253307996670, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5896396253307996670, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: frames.Array.size
       value: 6
@@ -80,9 +96,13 @@ PrefabInstance:
       propertyPath: 'frames.Array.data[5]'
       value: 
       objectReference: {fileID: -1846302657, guid: 2cc1a2f0a1add9b4a8836e16a4ad5be1, type: 3}
+    - target: {fileID: 6346146022985570597, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
+      propertyPath: m_Radius
+      value: 0.1
+      objectReference: {fileID: 0}
     - target: {fileID: 9208344217594244023, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: m_Name
-      value: Projectile FireBall Variant
+      value: '[PRJ] FireBall'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

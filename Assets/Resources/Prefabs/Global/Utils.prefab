@@ -292,6 +292,7 @@ MonoBehaviour:
   - {fileID: 5418857233388183969, guid: 8407b435c1f73674c8ade8273f2dfdb8, type: 3}
   - {fileID: 665842831842303962, guid: 849187303dfdb9b47bfd1671085f1839, type: 3}
   - {fileID: 408947430298897435, guid: e24f3fd419078ec4f9265207c5ac259f, type: 3}
+  - {fileID: 8071381771638367886, guid: f461e4b258b72824bb2aeff9743640d6, type: 3}
   enemies:
   - key: dark.knight
     value: {fileID: 4483351067470700115, guid: c0c7b9a8de84c58438f95367df478210, type: 3}
