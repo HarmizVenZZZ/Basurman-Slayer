@@ -12,6 +12,9 @@ using UnityEngine;
 public class StatusAction
 {
     public StatusEffect host;
+    public StatusEffectContainer effContainer => host.host;
+    public EntityStats stats => host.host.host;
+    public IPhysUnit physUnit => stats.host;
     public StatusAction TryToConstruct(StatusActionContainer container)
     {
         if (container.name == GetNameForContainer())

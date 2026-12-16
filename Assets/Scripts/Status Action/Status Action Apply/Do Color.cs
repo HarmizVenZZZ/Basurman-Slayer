@@ -13,12 +13,12 @@ namespace StatusActions
         => "";
         public override void Apply()
         {
-            SpriteSortContainer sorter = host.host.host.host.GetSpriteSortContainer();
+            SpriteSortContainer sorter = physUnit.GetSpriteSortContainer();
             sorter.AddColor(color);
         }
         public override void Cancel()
         {
-            SpriteSortContainer sorter = host.host.host.host.GetSpriteSortContainer();
+            SpriteSortContainer sorter = physUnit.GetSpriteSortContainer();
             sorter.RemoveColor(color);
         }
         public override void ConfigureByContainer(StatusActionContainer container)

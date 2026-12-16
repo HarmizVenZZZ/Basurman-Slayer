@@ -28,7 +28,7 @@ public class Item
         switch (data.itemType)
         {
             case ItemType.Consumable:
-                item = new ItemConsumable() { amount = 1 };
+                item = new ItemConsumable();
                 break;
             case ItemType.Usable:
                 item = new Item();
@@ -45,7 +45,7 @@ public class Item
                 break;
         }
         item.data = data;
-
+        item.amount = 1;
         return item;
     }
     public static Item Create(string id)

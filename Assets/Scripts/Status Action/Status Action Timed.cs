@@ -22,7 +22,6 @@ public class StatusActionTimed : StatusAction
         if (time >= timeTick)
         {
             time -= timeTick;
-            DoTickAction();
             return true;
         }
         return false;

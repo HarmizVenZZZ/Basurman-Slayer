@@ -48,10 +48,8 @@ public class LootBag : MonoBehaviour
         foreach (ItemDropChance chance in enemy.data.itemDropTable.items)
         {
             float random = Random.Range(0, 100);
-            if (random <= chance.dropChance)
-            {
-                items.Add(Item.Create(chance.itemId));
-            }
+            if (Random.value * 100f >= chance.dropChance) continue;
+            items.Add(Item.Create(chance.itemId));
         }
         if (items.Count > 0)
         {

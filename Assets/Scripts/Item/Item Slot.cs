@@ -99,6 +99,6 @@ public class ItemSlot
     }
     public void OnAmountUpdate()
     {
-        if (item.amount <= 0) item = null;
+        if (item is ItemConsumable && item.amount <= 0) item = null;
     }
 }

@@ -13,11 +13,11 @@ namespace StatusActions
         float absorb = 0;
         public override void Apply()
         {
-            host.host.host.absorb += absorb;
+            stats.absorb += absorb;
         }
         public override void Cancel()
         {
-            host.host.host.absorbMax -= absorb;
+            stats.absorbMax -= absorb;
         }
         public override void ConfigureByContainer(StatusActionContainer container)
         {

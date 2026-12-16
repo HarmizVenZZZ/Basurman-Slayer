@@ -61,6 +61,7 @@ public class EnemyController : Entity, IPhysUnit
     }
     public void Kill()
     {
+        if (state is EnemyStates.Death) return;
         aggression.StopAgression();
         ChangeState(new EnemyStates.Death(this));
         onDeath.Invoke(this);
@@ -80,6 +81,7 @@ public class EnemyController : Entity, IPhysUnit
         if (data == null)
         {
             Debug.Log($"Spawn error! Enemy ID: [{enemyId}]");
+            return null;
         }
         EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[enemyId]);
         enemy.transform.position = position;

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -62,7 +63,14 @@ public class PlayerStats : EntityStats
     public PlayerWeaponContainer weapon = new PlayerWeaponContainer();
     public PlayerSkillContainer skill = new PlayerSkillContainer();
     //
-    public PlayerXp xp = new PlayerXp();
+    public PlayerXp xp = new PlayerXp(); 
+    [Header("Bonuses from affixes")]
+    public int damageFlatMin;
+    public int damageFlatMax;
+    public float damageIncreased;     // сумма %, аддитивно
+    public float cooldownReduction;   // сумма %
+    public float manaCostReduction;   // сумма %
+    public float lifeSteal;           // % от нанесённого урона
     #endregion
     void Awake()
     {

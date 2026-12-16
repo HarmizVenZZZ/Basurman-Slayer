@@ -6,5 +6,6 @@ public enum ProjectileID : int
     Fireball,
     SwordSwing,
     Shield,
-    Sword
+    Sword,
+    FireballLitlle
 }

@@ -1,6 +1,5 @@
 using System;
 using UnityEngine;
-using static UnityEditor.Progress;
 
 [Serializable]
 public class Inventory
@@ -129,9 +128,7 @@ public class Inventory
         return null;
     }
     public Item FindItemById(string itemId)
-    {
-        return FindItemByData(ItemData.datas[itemId]);
-    }
+        => FindItemByData(ItemData.datas[itemId]);
 
     public Inventory()
     {

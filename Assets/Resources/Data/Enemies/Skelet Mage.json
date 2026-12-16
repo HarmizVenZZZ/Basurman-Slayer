@@ -21,7 +21,7 @@
     "combatType": 4,
     "soundAttack": "Sounds/Attack/Fireball 0",
     "soundAttackVolume": 0.3,
-    "prjId": 1
+    "prjId": 5
   },
   "moveStats": {
     "moveSpeed": 1.25,

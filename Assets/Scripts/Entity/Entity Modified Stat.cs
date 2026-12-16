@@ -26,7 +26,7 @@ public class EntityModifiedStat
             onChange.Invoke();
         }
     }
-    public float Result => amount * modifier;
+    public float Result => amount * Mathf.Max(modifier, 0);
     public EntityModifiedStat(float startValue)
     {
         amount = startValue;

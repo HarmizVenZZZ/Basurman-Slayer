@@ -34,11 +34,11 @@ namespace StatusActions
                 switch (key)
                 {
                     case STAT_DEFENSE:
-                        return host.host.host.defense;
+                        return stats.defense;
                     case STAT_ATTACKS_PER_SECOND:
-                        return host.host.host.attacksPerSecond;
+                        return stats.attacksPerSecond;
                     case STAT_MOVE_SPEED:
-                        return host.host.host.moveSpeed;
+                        return stats.moveSpeed;
                 }
             }
             return null;

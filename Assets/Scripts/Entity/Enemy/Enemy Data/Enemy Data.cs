@@ -7,6 +7,7 @@ public class EnemyData
     public string description;
     public string id;
     public string level;         // only for display
+    public int levelValue;
     public int health;
     public float healthRegen;
     public int defense;
@@ -55,8 +56,10 @@ public class EnemyData
         // Stats
         enemy.stats.healthMax = data.health;
         enemy.stats.health = enemy.stats.healthMax;
+        enemy.stats.healthRegen = data.healthRegen;
         enemy.stats.rewardXp = data.rewardXp;
         enemy.stats.moveSpeed.amount = enemy.data.moveStats.moveSpeed;
         enemy.stats.attacksPerSecond.amount = enemy.combatAI.stats.attacksPerSecond;
+        enemy.stats.defense.amount = enemy.data.defense;
     }
 }
