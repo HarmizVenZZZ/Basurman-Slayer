@@ -41,7 +41,11 @@ public class EnemyData
     // Apply
     public static void ApplyToEnemy(EnemyController enemy, string enemyDataId)
     {
-        if (!datas.ContainsKey(enemyDataId)) { Debug.Log($"Error by [EnemyData.ApplyToEnemy]! ID: [{enemyDataId}]"); }
+        if (!datas.ContainsKey(enemyDataId)) 
+        { 
+            Debug.Log($"Error by [EnemyData.ApplyToEnemy]! ID: [{enemyDataId}]");
+            return;
+        }
         ApplyToEnemy(enemy, GetById(enemyDataId));
     }
     public static void ApplyToEnemy(EnemyController enemy, EnemyData data)

@@ -5,6 +5,7 @@ using UnityEngine.Events;
 [Serializable]
 public class ItemSlot
 {
+    public EntityStats owner;
     public bool equip = false;
     public readonly UnityEvent onChange = new UnityEvent();
     Item _item;
@@ -35,7 +36,7 @@ public class ItemSlot
                     && item != null
                     && item is ItemEquip)
                 {
-                    (item as ItemEquip).PutOn();
+                    (item as ItemEquip).PutOn(owner);
                 }
                 onChange.Invoke();
             }

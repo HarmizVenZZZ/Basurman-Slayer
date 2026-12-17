@@ -19296,7 +19296,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: itemsId.Array.size
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'items.Array.data[0]'
@@ -19329,6 +19329,10 @@ PrefabInstance:
     - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
       propertyPath: 'itemsId.Array.data[3]'
       value: item.skill.test.rage
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156663409497500238, guid: b94bfef07267c7d43bdf1f5a10dbc7ee, type: 3}
+      propertyPath: 'itemsId.Array.data[4]'
+      value: item.ring.t1.test
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

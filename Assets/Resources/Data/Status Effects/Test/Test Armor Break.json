@@ -1,0 +1,19 @@
+{
+  "id": "eff.armorbreak.t1",
+  "name": "Armor Break",
+  "description": "Броня снижена на 5.",
+  "icon": "Sprites/Status Effect/Debuff/Slow",
+  "effectType": 2,
+  "prefix": "debuff",
+  "duration": 5,
+  "soundAdd": "Sounds/Item/Metal 0",
+  "actionsApplyJson": [
+    {
+      "name": "Change Modified Stat",
+      "arguments": [ -5 ],
+      "texts": [ "Defense", "flat" ]
+    }
+  ],
+  "actionsTimedJson": [],
+  "actionsInteractJson": []
+}

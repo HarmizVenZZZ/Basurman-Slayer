@@ -1,0 +1,21 @@
+{
+  "name": "Ring of Attack",
+  "id": "item.ring.t1.test",
+  "description": "",
+  "icon": "Sprites/Item/Ring/Ring Attack",
+  "tier": "T1",
+  "slotDescription": "Ring",
+  "onEquip": [],
+  "equipType": 4,
+  "soundPlace": "Sounds/Item/Ring",
+  "soundPlaceVolume": 0.2,
+  "actionsJson": [
+    {
+      "name": "Change Modified Stat",
+      "arguments": [ 20 ],
+      "texts": [ "Move Speed" ]
+    }
+  ],
+  "costGoldBuy": 10,
+  "costGoldSell": 9
+}

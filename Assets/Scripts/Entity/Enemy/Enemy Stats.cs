@@ -16,5 +16,6 @@ public class EnemyStats : EntityStats
     public void Process()
     {
         effects.ProcessEffects();
+        HandleRegeneration();
     }
 }

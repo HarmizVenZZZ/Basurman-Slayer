@@ -15,7 +15,7 @@ public class PlayerStatDexterity : PlayerStat
         }
     }
     public float GetAttacksPerSecond()
-    => ASPD_START + (ASPD_ADD / STAT_MAX) * current;
+    => Mathf.Min(ASPD_START + (ASPD_ADD / STAT_MAX) * current, ASPD_MAX);
     public override Color GetColor()
     => Color.orange;
     public override string GetName()

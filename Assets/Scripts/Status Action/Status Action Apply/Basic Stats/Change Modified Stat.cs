@@ -8,45 +8,53 @@ namespace StatusActions
     {
         public const string STAT_DEFENSE = "Defense";
         public const string STAT_ATTACKS_PER_SECOND = "Attacks Per Second";
-        public const string STAT_MOVE_SPEED = "Move Speed";
-        public float modifier;
-        public string key;
+        public const string STAT_MOVE_SPEED = "Move Speed"; 
+        public const string MODE_FLAT = "flat";
+        public float value;
+        public string key; 
+        public bool isFlat;
         public override string GetNameForContainer()
             => "Change Modified Stat";
         public override StatusAction Construct()
             => new ChangeModifiedStat();
-        public override string GetDescription()
-        => "";
-        public override void Apply()
-        {
-            GetStat(key).modifier += modifier;
-        }
-        public override void Cancel()
-        {
-            GetStat(key).modifier -= modifier;
-        }
-        public EntityModifiedStat GetStat(string key)
-        {
-            if (host != null
-                && host.host != null
-                && host.host.host != null)
-            {
-                switch (key)
-                {
-                    case STAT_DEFENSE:
-                        return stats.defense;
-                    case STAT_ATTACKS_PER_SECOND:
-                        return stats.attacksPerSecond;
-                    case STAT_MOVE_SPEED:
-                        return stats.moveSpeed;
-                }
-            }
-            return null;
-        }
         public override void ConfigureByContainer(StatusActionContainer container)
         {
             key = container.texts[0];
-            modifier = container.arguments[0] / 100f;
+            isFlat = container.texts.Length > 1 && container.texts[1] == MODE_FLAT;
+            value = isFlat ? container.texts.Length > 0 ? container.arguments[0] : 0f
+                           : container.arguments[0] / 100f;
+        }
+        public override string GetDescription()
+        => (value >= 0 ? "+" : "") + Mathf.RoundToInt(value * 100f) + "% " + key;
+        public override void Apply()
+        {
+            EntityModifiedStat stat = GetStat(key);
+            if (stat == null) return;
+            if (isFlat) stat.flat += value;
+            else stat.modifier += value;
+        }
+        public override void Cancel()
+        {
+            EntityModifiedStat stat = GetStat(key);
+            if (stat == null) return;
+            if (isFlat) stat.flat -= value;
+            else stat.modifier -= value;
+        }
+        public EntityModifiedStat GetStat(string key)
+        {
+            EntityStats s = stats;
+            if (s == null) return null;
+            switch (key)
+            {
+                case STAT_DEFENSE:
+                    return stats.defense;
+                case STAT_ATTACKS_PER_SECOND:
+                    return stats.attacksPerSecond;
+                case STAT_MOVE_SPEED:
+                    return stats.moveSpeed;
+            }
+            Debug.Log($"< Change Modified Stat >: неизвестный ключ [{key}]");
+            return null;
         }
     }
 }

@@ -23,7 +23,12 @@ public class StatusActionApply : StatusAction
             //
             new StatusActions.DoColor(),
             new StatusActions.ChangeModifiedStat(),
-            new StatusActions.AddAbsorbPoints()
+            new StatusActions.AddAbsorbPoints(),
+            new StatusActions.AddDamagePercent(),
+            new StatusActions.AddDamageFlat(),
+            new StatusActions.AddLifeSteal(),
+            new StatusActions.AddManaCostReduction(),
+            new StatusActions.AddCooldownReduction()
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)

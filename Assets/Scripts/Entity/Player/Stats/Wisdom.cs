@@ -21,7 +21,7 @@ public class PlayerStatWisdom : PlayerStat
     public override string GetName()
     => Utils.GetColoredString("Wisdom", GetColor());
     public override string GetDescription()
-    => "Formula: " + START + " + " + Utils.GetColoredString("VIT", GetColor())+" * " + (ADD / STAT_MAX);
+    => "Formula: " + START + " + " + Utils.GetColoredString("WIS", GetColor())+" * " + (ADD / STAT_MAX);
     public override string GetEffectName()
     => "Mana regen: ";
     public override string GetResult()

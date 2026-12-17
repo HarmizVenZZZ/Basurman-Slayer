@@ -16,6 +16,17 @@ public class EntityModifiedStat
             onChange.Invoke();
         }
     }
+    float _flat = 0;
+    public float flat
+    {
+        get => _flat;
+        set
+        {
+            if (value == _flat) return;
+            _flat = value;
+            onChange.Invoke();
+        }
+    }
     public float modifier
     {
         get => _modifier;
@@ -26,7 +37,7 @@ public class EntityModifiedStat
             onChange.Invoke();
         }
     }
-    public float Result => amount * Mathf.Max(modifier, 0);
+    public float Result => Mathf.Max(0f, (amount + flat) * Mathf.Max(modifier, 0f));
     public EntityModifiedStat(float startValue)
     {
         amount = startValue;

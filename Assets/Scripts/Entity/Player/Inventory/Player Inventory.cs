@@ -18,6 +18,11 @@ public class PlayerInventory : MonoBehaviour
     {
         if (PlayerStats.Instance)
         {
+            inventory.SetOwner(PlayerStats.Instance);
+            slotWeapon.owner = PlayerStats.Instance;
+            slotRing.owner = PlayerStats.Instance;
+            slotSkill.owner = PlayerStats.Instance;
+            slotArmor.owner = PlayerStats.Instance;
             PlayerStats.Instance.weapon.AttachItemSlot(slotWeapon);
             PlayerStats.Instance.skill.AttachItemSlot(slotSkill);
         }

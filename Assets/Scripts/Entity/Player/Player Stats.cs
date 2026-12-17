@@ -136,7 +136,11 @@ public class PlayerStats : EntityStats
 
     #region Combat & Skills
     public int GetDamageValueMultiplied()
-        => Mathf.Max(1, (int)(statAttack.attackMultiplier * weapon.GetDamageValue()));
+    {
+        float roll = weapon.GetDamageValue() + Random.Range(damageFlatMin, damageFlatMax + 1);
+        float mult = statAttack.attackMultiplier * (1f + damageIncreased / 100);
+        return Mathf.Max(1, (int)(roll * mult));
+    }    
     public const float ANIMATION_SECOND = 60f;
     public const float ANIMATION_TIME = 40f;
     public static float GetAnimationProp() => (ANIMATION_TIME / ANIMATION_SECOND);

@@ -6,7 +6,18 @@ public class Inventory
 {
     public const int DEFAULT_SLOTS_COUNT = 8;
     public ItemSlot[] slots;
+    EntityStats _owner;
+    public EntityStats owner => _owner;
+    public void SetOwner(EntityStats owner)
+    {
+        if (owner == this.owner) return;
+        _owner = owner;
+        foreach (ItemSlot slot in slots)
+        {
+            slot.owner = owner;
+        }
 
+    }
     public ItemSlot this[int index]
     {
         get => slots[index];
@@ -53,7 +64,7 @@ public class Inventory
             if (slot != null)
             {
                 slot.StackConsumable(consumable);
-                return;
+                if (consumable.amount == 0) return;
             }
         }
 

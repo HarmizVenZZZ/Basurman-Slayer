@@ -12,9 +12,10 @@ using UnityEngine;
 public class StatusAction
 {
     public StatusEffect host;
-    public StatusEffectContainer effContainer => host.host;
-    public EntityStats stats => host.host.host;
-    public IPhysUnit physUnit => stats.host;
+    public StatusEffectContainer effContainer => host != null ? host.host : null;
+    public EntityStats target;
+    public EntityStats stats => host != null ? host.host.host : target;
+    public IPhysUnit physUnit => stats != null ? stats.host : null;
     public StatusAction TryToConstruct(StatusActionContainer container)
     {
         if (container.name == GetNameForContainer())

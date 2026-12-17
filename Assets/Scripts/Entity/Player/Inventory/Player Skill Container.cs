@@ -62,8 +62,11 @@ public class PlayerSkillContainer
     public float cooldownMax => _cooldownMax;
     public bool IsReady() 
         => cooldown == 0;
-    public int GetManaCost() 
-        => GetSkillData().manaCost;
+    public int GetManaCost()
+    {
+        float red = Mathf.Clamp(PlayerStats.Instance.manaCostReduction / 100f, 0f, 0.75f);
+        return Mathf.Max(1, Mathf.RoundToInt(GetSkillData().manaCost * (1f - red)));
+    }
     public bool IsEnoughMana() 
         => PlayerStats.Instance.mana >= GetManaCost();
     public void TakeManaCost()
@@ -71,14 +74,13 @@ public class PlayerSkillContainer
     public void CountCooldown() => _cooldown = Mathf.Max(cooldown - Time.deltaTime, 0);
     public void Use()
     {
-        if (!IsEmpty)
-        {
-            ItemDataSkill data = GetSkillData();
-            data.Use();
-            _cooldown = data.cooldown;
-            _cooldownMax = data.cooldown;
-            TakeManaCost();
-        }
+        if (IsEmpty) return;
+        ItemDataSkill data = GetSkillData();
+        data.Use();
+        float red = Mathf.Clamp(PlayerStats.Instance.cooldownReduction / 100f, 0f, 0.75f);
+        _cooldown = data.cooldown * (1f - red);
+        _cooldownMax = _cooldown;
+        TakeManaCost();
     }
 }
 /* TODO:

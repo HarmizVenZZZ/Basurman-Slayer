@@ -223,6 +223,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 5743f5ac6ed61cc4bb7917722f0df731, type: 3}
   - {fileID: 4900000, guid: d2325920589167e4b8618a6deda5f2fc, type: 3}
   - {fileID: 4900000, guid: f0a6e7b1c2d7a3649a411a68e1f556ff, type: 3}
+  - {fileID: 4900000, guid: 878ba5910ee226b48aff1ff0690344da, type: 3}
   itemsSkill:
   - {fileID: 4900000, guid: 519aa0856e5459a4fad23d9e8869bfab, type: 3}
   - {fileID: 4900000, guid: f53331e77c329aa4ebbaa8f0cb9a3cda, type: 3}
@@ -286,6 +287,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 2915c1d0663c81345bc24cfca3c9a190, type: 3}
   - {fileID: 4900000, guid: 923e4d7e04ddbad4a8254912685eaf25, type: 3}
   - {fileID: 4900000, guid: 82efa64d6b601f743af41cd33f38eac0, type: 3}
+  - {fileID: 4900000, guid: e7216400f34952d45b0254bc8b4cdc1d, type: 3}
   projectiles:
   - {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
   - {fileID: 2380024303943156070, guid: e32c7003814d98d4d966d7993056bf85, type: 3}
