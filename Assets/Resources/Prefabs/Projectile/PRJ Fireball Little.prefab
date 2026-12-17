@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: -459967239100454159, guid: 2794679c17ca9e44590de3a95600e337, type: 3}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: frameTime
-      value: 0.075
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 6266604015935528340, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
       propertyPath: frames.Array.size
