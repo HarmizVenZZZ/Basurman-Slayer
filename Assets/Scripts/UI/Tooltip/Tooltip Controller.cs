@@ -86,11 +86,12 @@ namespace UI
                         target = inst.tooltipBaseItem;
                         break;
                 }
+                target = inst.tooltipBaseItem;
                 if (target != null)
                 {
                     inst.tooltipActive = true;
                     target.Show();
-                    target.SetItemData(item.data);
+                    target.SetItem(item);
                 }
             }
         }

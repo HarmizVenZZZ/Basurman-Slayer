@@ -1,0 +1,178 @@
+using System.Collections.Generic;
+using System.Text;
+using UnityEngine;
+using static Item;
+
+public static class ItemTooltip
+{
+    public static readonly Color ColorNormal = new Color(0.86f, 0.86f, 0.82f);
+    public static readonly Color ColorMagic = new Color(0.38f, 0.58f, 1f);
+    public static readonly Color ColorRare = new Color(1f, 0.84f, 0.28f);
+    public static readonly Color ColorUnique = new Color(0.86f, 0.56f, 0.22f);
+    public static readonly Color ColorModLine = new Color(0.62f, 0.74f, 1f);
+
+    static readonly string[] rareA = { "Doom", "Grim", "Viper", "Blood", "Storm", "Iron", "Ash" };
+    static readonly string[] rareB = { "Bane", "Song", "Mark", "Bite", "Ward", "Edge", "Veil" };
+
+    public static Color GetRarityColor(Rarity rarity)
+    {
+        switch (rarity)
+        {
+            case Rarity.Magic: return ColorMagic;
+            case Rarity.Rare: return ColorRare;
+            case Rarity.Unique: return ColorUnique;
+            default: return ColorNormal;
+        }
+    }
+
+    public static bool HasModifiers(Item item)
+        => item != null && item.modifiers != null && item.modifiers.Count > 0;
+
+    static ModifierData SafeData(ItemModifier m)
+    {
+        if (m == null || string.IsNullOrEmpty(m.id)) return null;
+        if (ModifierData.datas == null) return null;
+        ModifierData d;
+        return ModifierData.datas.TryGetValue(m.id, out d) ? d : null;
+    }
+
+    public static string GetDisplayName(Item item)
+    {
+        if (item == null || item.data == null) return "";
+        return BuildName(item.data, item);
+    }
+
+    static string BuildName(ItemData data, Item item)
+    {
+        string baseName = data.name;
+        if (!HasModifiers(item)) return baseName;
+
+        if (item.rarity == Rarity.Rare || item.rarity == Rarity.Unique)
+        {
+            int seed = Mathf.Abs(item.nameSeed);
+            return rareA[seed % rareA.Length] + rareB[(seed / rareA.Length) % rareB.Length] + " " + baseName;
+        }
+
+        string prefix = null, suffix = null;
+        foreach (ItemModifier m in item.modifiers)
+        {
+            ModifierData d = SafeData(m);
+            if (d == null) continue;
+            if (d.kind == ModifierKind.Prefix && prefix == null) prefix = d.name;
+            else if (d.kind == ModifierKind.Suffix && suffix == null) suffix = d.name;
+        }
+        string result = baseName;
+        if (!string.IsNullOrEmpty(prefix)) result = prefix + " " + result;
+        if (!string.IsNullOrEmpty(suffix)) result = result + " " + suffix;
+        return result;
+    }
+
+    public static string GetModifiersText(Item item)
+    {
+        if (!HasModifiers(item)) return "";
+        StringBuilder sb = new StringBuilder();
+        foreach (ItemModifier m in item.modifiers)
+        {
+            if (m == null || m.actions == null) continue;
+            StatusActionApply[] built = StatusActionApply.GetActionsFromContainer(m.actions);
+            foreach (StatusActionApply a in built)
+            {
+                if (a == null) continue;
+                string line = a.GetDescription();
+                if (string.IsNullOrEmpty(line) || line.Trim().Length == 0) continue;
+                sb.AppendLine(Utils.GetColoredString(line.Trim(), ColorModLine));
+            }
+        }
+        return sb.ToString().TrimEnd('\n', '\r');
+    }
+
+    static string JoinDescriptions(StatusActionApply[] actions)
+    {
+        if (actions == null) return "";
+        StringBuilder sb = new StringBuilder();
+        foreach (StatusActionApply a in actions)
+        {
+            if (a == null) continue;
+            string line = a.GetDescription();
+            if (string.IsNullOrEmpty(line) || line.Trim().Length == 0) continue;
+            sb.AppendLine(line.Trim());
+        }
+        return sb.ToString().TrimEnd('\n', '\r');
+    }
+
+    static string JoinInteract(StatusActionInteract[] actions)
+    {
+        if (actions == null) return "";
+        StringBuilder sb = new StringBuilder();
+        foreach (StatusActionInteract a in actions)
+        {
+            if (a == null) continue;
+            string line = a.GetDescription();
+            if (string.IsNullOrEmpty(line) || line.Trim().Length == 0) continue;
+            sb.AppendLine(line.Trim());
+        }
+        return sb.ToString().TrimEnd('\n', '\r');
+    }
+
+    public static Dictionary<string, TooltipContent> BuildContent(ItemData data)
+        => Build(data, null);
+
+    public static Dictionary<string, TooltipContent> BuildContent(Item item)
+        => Build(item != null ? item.data : null, item);
+
+    static void Put(Dictionary<string, TooltipContent> d, string key, string body, string header = null)
+    {
+        if (string.IsNullOrEmpty(body)) return;
+        d[key] = new TooltipContent { header = header, body = body };
+    }
+
+    static Dictionary<string, TooltipContent> Build(ItemData data, Item item)
+    {
+        var d = new Dictionary<string, TooltipContent>();
+        if (data == null) return d;
+
+        Put(d, "description", data.description);
+
+        ItemDataEquip equip = data as ItemDataEquip;
+        if (equip != null)
+        {
+            Put(d, "slot", equip.slotDescription);
+            Put(d, "equip", JoinDescriptions(equip.actionsEquip), "On Equip");
+        }
+
+        ItemDataWeapon weapon = data as ItemDataWeapon;
+        if (weapon != null)
+        {
+            Put(d, "damage", "Damage: " + Utils.GetColoredString(
+                weapon.damageMin + " - " + weapon.damageMax, Color.white));
+            Put(d, "rof", "Rate of fire: " + Utils.GetColoredString(
+                weapon.rateOfFire.ToString(), Color.white));
+            Put(d, "range", "Range: " + Utils.GetColoredString(
+                weapon.range.ToString(), Color.white));
+        }
+
+        ItemDataSkill skill = data as ItemDataSkill;
+        if (skill != null)
+        {
+            Put(d, "cooldown", "Cooldown: " + Utils.GetColoredString(
+                skill.cooldown + " s", Color.white));
+            Put(d, "mana", "Mana cost: " + Utils.GetColoredString(
+                skill.manaCost.ToString(), Color.lightBlue));
+        }
+
+        ItemDataUsable usable = data as ItemDataUsable;
+        if (usable != null)
+            Put(d, "use", JoinInteract(usable.actionsInteract), "On Use");
+
+        Put(d, "modifiers", GetModifiersText(item), "Properties");
+
+        if (item != null && data.amountMax > 1)
+            Put(d, "amount", item.amount + " / " + data.amountMax);
+
+        Put(d, "cost",
+            Utils.GetColoredString(data.costGoldBuy.ToString(), Color.yellow) + " buy  /  " +
+            Utils.GetColoredString(data.costGoldSell.ToString(), Color.yellow) + " sell");
+
+        return d;
+    }
+}
