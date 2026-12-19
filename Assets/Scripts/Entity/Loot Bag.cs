@@ -48,7 +48,15 @@ public class LootBag : MonoBehaviour
         foreach (ItemDropChance chance in enemy.data.itemDropTable.items)
         {
             if (Random.value * 100f >= chance.dropChance) continue;
-            items.Add(Item.Create(chance.itemId));
+            ItemData data = ItemData.datas[chance.itemId];
+            Item item = Item.Create(chance.itemId);
+            if (data.IsEquipable())
+            {
+                AffixRoller.Roll(item, AffixRoller.RollRarity(), enemy.data.levelValue);
+
+                Debug.Log($"Item: {item.data.name}; Rarity: {item.rarity}; Mod Count: {item.modifiers.Count};");
+            }
+            items.Add(item);
         }
         if (items.Count > 0)
         {

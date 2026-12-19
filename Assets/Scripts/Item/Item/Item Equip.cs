@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class ItemEquip : Item
@@ -7,7 +8,10 @@ public class ItemEquip : Item
     EntityStats appliedTo;
     public void PutOn(EntityStats owner)
     {
-        if (actions == null) actions = StatusActionApply.GetActionsFromContainer(dataEquip.actionsJson);
+        if (actions == null)
+        {
+            BuildActions();
+        }
         appliedTo = owner;
         foreach (StatusActionApply action in actions)
         {
@@ -25,5 +29,16 @@ public class ItemEquip : Item
             action.target = appliedTo;
             action.Cancel();
         }
+    }
+    void BuildActions()
+    {
+        List<StatusActionContainer> containers = new List<StatusActionContainer>();
+        if (dataEquip.actionsJson != null)
+            containers.AddRange(dataEquip.actionsJson);
+        foreach (ItemModifier m in modifiers)
+            if (m.actions != null)
+                containers.AddRange(m.actions);
+
+        actions = StatusActionApply.GetActionsFromContainer(containers.ToArray());
     }
 }

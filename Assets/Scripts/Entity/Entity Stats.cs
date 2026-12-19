@@ -50,13 +50,21 @@ public class EntityStats : MonoBehaviour
         }
     }
     public bool IsAlive() => health > 0;
-    public void DealDamage(float damage)
+    public float DealDamage(float damage)
     {
-        health -= damage;
-        if (health == 0)
+        if (!IsAlive()) return 0;
+
+        float before = health;
+        float final = damage;
+        float taken = Mathf.Min(absorb, final);
+        if (taken > 0) absorb -= taken;
+        health -= final - taken;
+
+        if (health <= 0)
         {
             onHealthZero.Invoke();
         }
+        return before - health;
     }
     #endregion
 
@@ -129,16 +137,19 @@ public class EntityStats : MonoBehaviour
             onAbsorbChange.Invoke();
         }
     }
-    public void AbsorbClearValue(float value)
+    float _absorbGranted = 0;
+    public void AbsorbGrant(float amount)
     {
-        float diff = absorbMax - absorb;
-        if (diff > 0)
-        {
-            value -= diff;
-            absorbMax -= diff;
-        }
-        absorb -= value;
-        absorbMax -= value;
+        if (amount <= 0) return;
+        _absorbGranted += amount;
+        absorb += amount;
+    }
+    public void AbsorbRevoke(float amount)
+    {
+        if (amount <= 0) return;
+        _absorbGranted = Mathf.Max(0f, _absorbGranted - amount);
+        absorb = Mathf.Min(absorb, _absorbGranted);
+        absorbMax = Mathf.Min(absorbMax, _absorbGranted);
     }
     #endregion
     public void HandleRegeneration()

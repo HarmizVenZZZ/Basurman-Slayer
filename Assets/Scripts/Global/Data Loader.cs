@@ -18,6 +18,7 @@ public class DataLoader : MonoBehaviour
             );
         RM.Init(sprites, sounds);
         EnemyData.Init(enemiesData);
+        ModifierData.Init(modifiersData);
     }
 
     [Header("Item Data (JSON)")]
@@ -27,7 +28,8 @@ public class DataLoader : MonoBehaviour
     public TextAsset[] itemsConsume;
     public TextAsset[] itemsUse;
     public TextAsset[] itemsNoone;
-    public TextAsset[] skills;
+    public TextAsset[] skills; 
+    public TextAsset[] modifiersData;
     [Header("Enemy & Effect Data")]
     public TextAsset[] enemiesData;
     public TextAsset[] statusEffectDatas;

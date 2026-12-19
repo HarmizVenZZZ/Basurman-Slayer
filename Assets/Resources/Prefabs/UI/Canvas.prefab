@@ -2313,8 +2313,8 @@ MonoBehaviour:
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
+  m_FillMethod: 0
+  m_FillAmount: 0.783
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
@@ -4129,6 +4129,7 @@ MonoBehaviour:
   tooltipBaseItem: {fileID: 3306707100572290026}
   tooltipWidth: 420
   slotTracked:
+    owner: {fileID: 0}
     equip: 0
 --- !u!1 &2048734119789394883
 GameObject:
@@ -4689,24 +4690,40 @@ MonoBehaviour:
   - {fileID: 1305733108048356532}
   inventoryBuy:
     slots:
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
   inventorySell:
     slots:
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
-    - equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
+    - owner: {fileID: 0}
+      equip: 0
 --- !u!1 &2318990135234501564
 GameObject:
   m_ObjectHideFlags: 0

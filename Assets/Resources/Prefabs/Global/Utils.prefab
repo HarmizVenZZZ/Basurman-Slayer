@@ -257,6 +257,8 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 1071eddb328b0a84abd61299c1fbef85, type: 3}
   skills:
   - {fileID: 4900000, guid: 454f271afb26e4f4bb6378f1cc516eb0, type: 3}
+  modifiersData:
+  - {fileID: 4900000, guid: c0269dbf1248a2542b822f49aecb702d, type: 3}
   enemiesData:
   - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}

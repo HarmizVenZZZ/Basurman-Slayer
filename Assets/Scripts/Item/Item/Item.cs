@@ -1,9 +1,17 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
 public class Item
 {
     public ItemData data;
+    // Modifiers
+    public enum Rarity { Normal, Magic, Rare, Unique }
+
+    public Rarity rarity = Rarity.Normal;
+    public int itemLevel = 1;
+    public int nameSeed;
+    public readonly List<ItemModifier> modifiers = new List<ItemModifier>();
     // Amount
     public readonly UnityEvent onAmountUpdate = new UnityEvent();
     int _amount;

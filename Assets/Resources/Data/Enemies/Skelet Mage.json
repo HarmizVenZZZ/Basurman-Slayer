@@ -10,7 +10,7 @@
   "combatStats": {
     "damageMin": 3,
     "damageMax": 6,
-    "timeAffterAttackMin": 0.5,
+    "timeAfterAttackMin": 0.5,
     "timeAfterAttackMax": 2,
     "attacksPerSecond": 0.5,
     "attackDistanceStart": 4,

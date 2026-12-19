@@ -1,0 +1,18 @@
+{
+  "id": "mod.prefix.att.1",
+  "name": "Sharp",
+  "kind": 0,
+  "group": "attack_flat",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 100,
+  "allowedSlots": [ 1, 4 ],
+  "actions": [
+    {
+      "name": "Add Stat Attack",
+      "min": [ 1.0 ],
+      "max": [ 3.0 ],
+      "texts": []
+    }
+  ]
+}
