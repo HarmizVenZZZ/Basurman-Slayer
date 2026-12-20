@@ -1,0 +1,18 @@
+{
+  "id": "mod.suffix.flame.1",
+  "name": "of Flame",
+  "kind": 1,
+  "group": "weapon_proc",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 50,
+  "allowedSlots": [ 1 ],
+  "actions": [
+    {
+      "name": "Add Weapon Proc",
+      "min": [ 15.0 ],
+      "max": [ 30.0 ],
+      "texts": [ "eff.ignite.t1", "Горение" ]
+    }
+  ]
+}

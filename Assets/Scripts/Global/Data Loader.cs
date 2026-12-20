@@ -19,6 +19,17 @@ public class DataLoader : MonoBehaviour
         RM.Init(sprites, sounds);
         EnemyData.Init(enemiesData);
         ModifierData.Init(modifiersData);
+        foreach (ModifierData mod in ModifierData.datas.Values)
+        {
+            if (mod.actions == null) continue;
+            foreach (ModifierActionRange a in mod.actions)
+            {
+                if (a.name != "Add Weapon Proc") continue;
+                string id = (a.texts != null && a.texts.Length > 0) ? a.texts[0] : null;
+                if (id == null || !StatusEffectData.datas.ContainsKey(id))
+                    Debug.LogError($"Аффикс [{mod.id}]: нет эффекта [{id}]");
+            }
+        }
     }
 
     [Header("Item Data (JSON)")]

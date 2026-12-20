@@ -148,7 +148,9 @@ public class PlayerController : Entity, IPhysUnit
             ProjectileID.Sword
             );
         prj.damage = PlayerStats.Instance.GetDamageValueMultiplied();
+        prj.source = PlayerStats.Instance;
     }
+
     void OnAttackRelax()
     {
         isAttacking = false;

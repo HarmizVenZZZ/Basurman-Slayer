@@ -1,0 +1,18 @@
+{
+  "id": "mod.suffix.leech.1",
+  "name": "of Leech",
+  "kind": 1,
+  "group": "life_steal",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 40,
+  "allowedSlots": [ 1 ],
+  "actions": [
+    {
+      "name": "Add Life Steal",
+      "min": [ 2.0 ],
+      "max": [ 5.0 ],
+      "texts": []
+    }
+  ]
+}

@@ -9,10 +9,7 @@ namespace StatusActions
         public override void DoTickAction()
         {
             EntityStats stats = host.host.host;
-            if (stats)
-            {
-                stats.DealDamage(damage);
-            }
+            if (stats) stats.DealDamage(damage, true);
         }
         //
         public override string GetNameForContainer()

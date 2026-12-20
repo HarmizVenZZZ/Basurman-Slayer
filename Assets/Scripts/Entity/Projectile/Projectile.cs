@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class Projectile : MonoBehaviour
 {
+    public EntityStats source;
 
     [Header("Components")]
     public ProjectileAnimator animator;
@@ -37,7 +38,7 @@ public class Projectile : MonoBehaviour
     {
         if (hasHit || targetPhys?.host == null) return;
         hasHit = true;
-        //
+
         switch (targetPhys.host)
         {
             case EnemyController enemy:
@@ -45,37 +46,27 @@ public class Projectile : MonoBehaviour
                 {
                     enemy.animator.animator.Play("Hited");
                     enemy.sounds.PlayImpact();
+                    if (!enemy.aggression.IsAgressive()) enemy.aggression.BecomeAggressive();
 
-                    if (!enemy.aggression.IsAgressive())
-                    {
-                        enemy.aggression.BecomeAggressive();
-                    }
-                    enemy.stats.DealDamage(damage);
+                    float dealt = CombatResolver.Hit(source, enemy.stats, damage);
                     if (enemy.stats.IsAlive())
-                    {
-                        FloatText.CreateDamageText(enemy.transform.position, damage);
-                    }
+                        FloatText.CreateDamageText(enemy.transform.position, dealt);
                     else
-                    {
                         FloatText.CreateXpText(enemy.transform.position, enemy.stats.rewardXp);
-                    }
                 }
                 break;
 
             case PlayerController player:
                 player.sounds.PlayImpact();
                 player.animator.Play("Hited");
-                PlayerStats.Instance.DealDamage(damage);
-                FloatText.CreateDamageText(player.transform.position, damage);
-                break;
-
-            default:
-                // Если попали в нечто другое (например, декорацию), можно добавить логику здесь
+                float dealtPlayer = CombatResolver.Hit(source, PlayerStats.Instance, damage);
+                FloatText.CreateDamageText(player.transform.position, dealtPlayer);
                 break;
         }
 
         Destroy(gameObject);
     }
+
     public static Projectile Create(Vector3 position, float speed, float dist, Vector3 direction, PhysMaskType physTarget, ProjectileID id)
     {
         Projectile prj = Instantiate(DataLoader.inst.projectiles[(int)id]);

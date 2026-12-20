@@ -7,10 +7,6 @@ namespace UI
     {
         public static TooltipController inst;
         public List<TooltipBase> tooltips;
-        public TooltipUsable tooltipUsable;
-        public TooltipWeapon tooltipWeapon;
-        public TooltipSkill tooltipSkill;
-        public TooltipEquip tooltipEquip;
         public TooltipXp tooltipXp;
         public TooltipStat tooltipStat;
         public TooltipStatusEffect tooltipStatusEffect;
@@ -21,10 +17,6 @@ namespace UI
             inst = this;
             tooltips = new List<TooltipBase>()
             {
-                tooltipUsable,
-                tooltipWeapon,
-                tooltipEquip,
-                tooltipSkill,
                 tooltipXp,
                 tooltipStat,
                 tooltipBaseItem,
@@ -66,33 +58,10 @@ namespace UI
             itemSlot.onChange.AddListener(inst.OnItemSlotTrackedUpdate);
             if (item != null)
             {
-                TooltipItem target = null;
-                switch (item.data.itemType)
-                {
-                    case ItemType.Consumable:
-                    case ItemType.Usable:
-                        target = inst.tooltipUsable;
-                        break;
-                    case ItemType.Equip:
-                        target = inst.tooltipEquip;
-                        break;
-                    case ItemType.Weapon:
-                        target = inst.tooltipWeapon;
-                        break;
-                    case ItemType.Skill:
-                        target = inst.tooltipSkill;
-                        break;
-                    case ItemType.Noone:
-                        target = inst.tooltipBaseItem;
-                        break;
-                }
-                target = inst.tooltipBaseItem;
-                if (target != null)
-                {
-                    inst.tooltipActive = true;
-                    target.Show();
-                    target.SetItem(item);
-                }
+                TooltipItem target = inst.tooltipBaseItem;
+                inst.tooltipActive = true;
+                target.Show();
+                target.SetItem(item);
             }
         }
         // Xp

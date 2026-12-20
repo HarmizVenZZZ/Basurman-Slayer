@@ -22,6 +22,19 @@ public class StatusEffectContainer
     {
         return Add(StatusEffect.Create(effect));
     }
+    public StatusEffect AddOrRefresh(string id)
+    {
+        for (int i = 0; i < Count; i++)
+        {
+            StatusEffect e = Get(i);
+            if (e.data.id == id)
+            {
+                e.AddStack(1);   // обновляет длительность, урон не множится
+                return e;
+            }
+        }
+        return Add(id);
+    }
     public void Remove(StatusEffect effect)
     {
         if (effects.Remove(effect))

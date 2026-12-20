@@ -1,0 +1,18 @@
+{
+  "id": "mod.prefix.hp.1",
+  "name": "Sturdy",
+  "kind": 0,
+  "group": "health_max",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 100,
+  "allowedSlots": [ 3, 4 ],
+  "actions": [
+    {
+      "name": "Add Stat Health Max",
+      "min": [ 3.0 ],
+      "max": [ 8.0 ],
+      "texts": []
+    }
+  ]
+}

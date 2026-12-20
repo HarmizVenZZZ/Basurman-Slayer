@@ -28,7 +28,8 @@ public class StatusActionApply : StatusAction
             new StatusActions.AddDamageFlat(),
             new StatusActions.AddLifeSteal(),
             new StatusActions.AddManaCostReduction(),
-            new StatusActions.AddCooldownReduction()
+            new StatusActions.AddCooldownReduction(),
+            new StatusActions.AddWeaponProc()
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)

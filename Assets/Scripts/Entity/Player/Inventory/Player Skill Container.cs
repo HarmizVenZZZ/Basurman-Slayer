@@ -64,6 +64,7 @@ public class PlayerSkillContainer
         => cooldown == 0;
     public int GetManaCost()
     {
+        if (IsEmpty) return 0;
         float red = Mathf.Clamp(PlayerStats.Instance.manaCostReduction / 100f, 0f, 0.75f);
         return Mathf.Max(1, Mathf.RoundToInt(GetSkillData().manaCost * (1f - red)));
     }
@@ -75,12 +76,13 @@ public class PlayerSkillContainer
     public void Use()
     {
         if (IsEmpty) return;
+        int cost = GetManaCost();
         ItemDataSkill data = GetSkillData();
         data.Use();
         float red = Mathf.Clamp(PlayerStats.Instance.cooldownReduction / 100f, 0f, 0.75f);
         _cooldown = data.cooldown * (1f - red);
-        _cooldownMax = _cooldown;
-        TakeManaCost();
+        _cooldownMax = Mathf.Max(0.01f, _cooldown);
+        PlayerStats.Instance.mana -= cost;
     }
 }
 /* TODO:

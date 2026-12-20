@@ -1,0 +1,18 @@
+{
+  "id": "mod.prefix.dmgflat.1",
+  "name": "Heavy",
+  "kind": 0,
+  "group": "damage_flat",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 80,
+  "allowedSlots": [ 1 ],
+  "actions": [
+    {
+      "name": "Add Damage Flat",
+      "min": [ 1.0 ],
+      "max": [ 3.0 ],
+      "texts": []
+    }
+  ]
+}

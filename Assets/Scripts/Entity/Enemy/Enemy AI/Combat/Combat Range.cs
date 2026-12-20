@@ -23,6 +23,7 @@ namespace EnemyAI.Combat
                 stats.prjId
                 );
             prj.damage = Random.Range(stats.damageMin, stats.damageMax + 1);
+            prj.source = host.stats;
         }
     }
 }

@@ -1,0 +1,18 @@
+{
+  "id": "mod.suffix.mana.1",
+  "name": "of Focus",
+  "kind": 1,
+  "group": "mana_cost",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 70,
+  "allowedSlots": [ 3, 4 ],
+  "actions": [
+    {
+      "name": "Add Mana Cost Reduction",
+      "min": [ 8.0 ],
+      "max": [ 18.0 ],
+      "texts": []
+    }
+  ]
+}

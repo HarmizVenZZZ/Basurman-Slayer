@@ -16,9 +16,9 @@ namespace EnemyAI.Combat
             Sound.Play3D(stats.soundAttack, stats.soundAttackVolume, host.GetPosition());
             if (delta.magnitude <= stats.attackDistanceStop)
             {
-                int damage = Mathf.Max( Random.Range(stats.damageMin, stats.damageMax + 1), 1);
-                FloatText.CreateDamageText(PlayerController.GetPosition(), damage);
-                PlayerStats.Instance.DealDamage(damage);
+                int raw = Mathf.Max(Random.Range(stats.damageMin, stats.damageMax + 1), 1);
+                float dealt = CombatResolver.Hit(host.stats, PlayerStats.Instance, raw);
+                FloatText.CreateDamageText(PlayerController.GetPosition(), dealt);
                 PlayerController.Instance.sounds.PlayImpact();
                 PlayerController.Instance.animator.Play("Hited");
             }

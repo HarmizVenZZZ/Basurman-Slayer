@@ -1,0 +1,18 @@
+{
+  "id": "mod.suffix.def.1",
+  "name": "of Iron",
+  "kind": 1,
+  "group": "defense_flat",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 100,
+  "allowedSlots": [ 3, 4 ],
+  "actions": [
+    {
+      "name": "Add Stat Defense",
+      "min": [ 1.0 ],
+      "max": [ 3.0 ],
+      "texts": []
+    }
+  ]
+}

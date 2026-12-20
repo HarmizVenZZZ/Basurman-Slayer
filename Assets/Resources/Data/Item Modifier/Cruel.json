@@ -1,0 +1,18 @@
+{
+  "id": "mod.prefix.dmgpct.1",
+  "name": "Cruel",
+  "kind": 0,
+  "group": "damage_pct",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 60,
+  "allowedSlots": [ 1, 4 ],
+  "actions": [
+    {
+      "name": "Add Damage Percent",
+      "min": [ 8.0 ],
+      "max": [ 18.0 ],
+      "texts": []
+    }
+  ]
+}

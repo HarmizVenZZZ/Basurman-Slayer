@@ -75,8 +75,8 @@ public static class AffixRoller
     public static Item.Rarity RollRarity()
     {
         float r = Random.value * 100f;
-        if (r < 10f) return Item.Rarity.Normal;
-        if (r < 50f) return Item.Rarity.Magic;
+        if (r < 50f) return Item.Rarity.Normal;
+        if (r < 90f) return Item.Rarity.Magic;
         return Item.Rarity.Rare;
     }
 }

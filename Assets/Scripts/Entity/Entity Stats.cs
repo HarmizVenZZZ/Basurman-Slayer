@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System.Collections.Generic;
 public class EntityStats : MonoBehaviour
 {
     public IPhysUnit host;
@@ -50,20 +51,21 @@ public class EntityStats : MonoBehaviour
         }
     }
     public bool IsAlive() => health > 0;
-    public float DealDamage(float damage)
+    public float DealDamage(float damage, bool ignoreDefense = false)
     {
-        if (!IsAlive()) return 0;
+        if (!IsAlive()) return 0f;
+
+        float final = ignoreDefense
+            ? damage
+            : Mathf.Max(damage * 0.15f, damage - defense.Result);
+
+        float taken = Mathf.Min(absorb, final);
+        if (taken > 0f) absorb -= taken;
 
         float before = health;
-        float final = damage;
-        float taken = Mathf.Min(absorb, final);
-        if (taken > 0) absorb -= taken;
         health -= final - taken;
 
-        if (health <= 0)
-        {
-            onHealthZero.Invoke();
-        }
+        if (health <= 0f) onHealthZero.Invoke();
         return before - health;
     }
     #endregion
@@ -159,6 +161,7 @@ public class EntityStats : MonoBehaviour
     }
     #endregion
     //
+    public readonly List<WeaponProc> weaponProcs = new List<WeaponProc>();
     [System.NonSerialized] public StatusEffectContainer effects = new StatusEffectContainer();
     // Attack, Def, Speed, Dex, Vit, Wisdom
     [System.NonSerialized] public EntityModifiedStat attacksPerSecond = new EntityModifiedStat(1);

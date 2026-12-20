@@ -258,7 +258,17 @@ MonoBehaviour:
   skills:
   - {fileID: 4900000, guid: 454f271afb26e4f4bb6378f1cc516eb0, type: 3}
   modifiersData:
+  - {fileID: 4900000, guid: c2b9a1a2c5cc6f548a17c3afe53c4797, type: 3}
+  - {fileID: 4900000, guid: ed1bcbd519d4f9e4cb2c126027412e9f, type: 3}
+  - {fileID: 4900000, guid: 08f88c58a494bee499e706ca98abac57, type: 3}
+  - {fileID: 4900000, guid: 274cb8b28fd28214db9cd86ec70b8e7e, type: 3}
+  - {fileID: 4900000, guid: 78376e073fde4c84eaa498dc3813fa05, type: 3}
+  - {fileID: 4900000, guid: ef3933b87d9457647ac4052bbb8fc694, type: 3}
+  - {fileID: 4900000, guid: 4c23376046041f641aeb29280b83bde3, type: 3}
+  - {fileID: 4900000, guid: 61ac033148dde214f985a330d879a47a, type: 3}
+  - {fileID: 4900000, guid: b9a1b34ae33c74941853231493b2f0d4, type: 3}
   - {fileID: 4900000, guid: c0269dbf1248a2542b822f49aecb702d, type: 3}
+  - {fileID: 4900000, guid: 54213861a9b77e94eb668be14c73dbed, type: 3}
   enemiesData:
   - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
@@ -282,14 +292,13 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 8fe16147e79062f4d99e816b5b467a4b, type: 3}
   - {fileID: 4900000, guid: 2081c45c81c6f144b9c4a3ed4a575cfe, type: 3}
   - {fileID: 4900000, guid: 9d47b499b6be6234d9111c97c3d9cac5, type: 3}
-  - {fileID: 4900000, guid: aa7a2a4404a8ab141bd914dd24efedc6, type: 3}
   - {fileID: 4900000, guid: 10b234303439b3d44bfcd9bfad140b1b, type: 3}
-  - {fileID: 4900000, guid: 13055486d72a1094d8c8102d2af77ad1, type: 3}
   - {fileID: 4900000, guid: a2e2cc07f48ee7d409dc2ac6be7d8952, type: 3}
-  - {fileID: 4900000, guid: 2915c1d0663c81345bc24cfca3c9a190, type: 3}
   - {fileID: 4900000, guid: 923e4d7e04ddbad4a8254912685eaf25, type: 3}
   - {fileID: 4900000, guid: 82efa64d6b601f743af41cd33f38eac0, type: 3}
-  - {fileID: 4900000, guid: e7216400f34952d45b0254bc8b4cdc1d, type: 3}
+  - {fileID: 4900000, guid: 22d42599a482ce04c96081708d0a5306, type: 3}
+  - {fileID: 4900000, guid: d89ca07b3873a124582013a7b5840d36, type: 3}
+  - {fileID: 4900000, guid: 8232f31b02c279440866a0ebabce769d, type: 3}
   projectiles:
   - {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
   - {fileID: 2380024303943156070, guid: e32c7003814d98d4d966d7993056bf85, type: 3}

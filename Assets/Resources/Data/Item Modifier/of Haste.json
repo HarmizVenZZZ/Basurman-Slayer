@@ -1,0 +1,18 @@
+{
+  "id": "mod.suffix.aspd.1",
+  "name": "of Haste",
+  "kind": 1,
+  "group": "attack_speed",
+  "tier": 1,
+  "levelRequired": 1,
+  "weight": 60,
+  "allowedSlots": [ 1, 4 ],
+  "actions": [
+    {
+      "name": "Change Modified Stat",
+      "min": [ 5.0 ],
+      "max": [ 12.0 ],
+      "texts": [ "Attacks Per Second" ]
+    }
+  ]
+}

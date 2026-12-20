@@ -1,0 +1,19 @@
+{
+  "id": "eff.poison.t1",
+  "name": "Poison",
+  "description": "Периодический урон, игнорирует броню.",
+  "icon": "Sprites/Status Effect/Debuff/Poison",
+  "effectType": 2,
+  "prefix": "debuff",
+  "duration": 4,
+  "soundAdd": "Sounds/Item/Metal 0",
+  "actionsApplyJson": [],
+  "actionsTimedJson": [
+    {
+      "name": "DoT",
+      "arguments": [ 1.0, 0.5 ],
+      "texts": []
+    }
+  ],
+  "actionsInteractJson": []
+}
