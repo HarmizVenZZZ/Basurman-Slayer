@@ -53,11 +53,18 @@ public class EntityStats : MonoBehaviour
     public bool IsAlive() => health > 0;
     public float DealDamage(float damage, bool ignoreDefense = false)
     {
-        if (!IsAlive()) return 0f;
+        if (!IsAlive() || damage <= 0f) return 0f;
 
-        float final = ignoreDefense
-            ? damage
-            : Mathf.Max(damage * 0.15f, damage - defense.Result);
+        float final;
+        if (ignoreDefense)
+        {
+            final = damage;                                  // DoT: дробный, броню игнорирует
+        }
+        else
+        {
+            final = Mathf.Max(damage * 0.15f, damage - defense.Result);
+            final = Mathf.Max(1, Mathf.CeilToInt(final));     // физика: целое, минимум 1
+        }
 
         float taken = Mathf.Min(absorb, final);
         if (taken > 0f) absorb -= taken;

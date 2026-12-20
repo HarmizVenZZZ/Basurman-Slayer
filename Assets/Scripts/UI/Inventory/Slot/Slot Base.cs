@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using static UnityEditor.Progress;
 
 namespace UI
 {
@@ -269,6 +270,7 @@ namespace UI
 
                 SetUIElementsActive(textTier, true);
                 textTier.text = slot.item.data.tier;
+                textTier.color = ItemTooltip.GetRarityColor( ItemTooltip.GetEffectiveRarity(slot.item));
 
                 OnAmountUpdate(); // Обновляем текст количества сразу
             }

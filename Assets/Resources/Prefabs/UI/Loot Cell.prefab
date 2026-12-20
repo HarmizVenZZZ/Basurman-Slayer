@@ -59,7 +59,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
+  m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -67,8 +67,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: T3
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: f43334d12145b37438f57a3b8bce836f, type: 2}
-  m_sharedMaterial: {fileID: 7168736119126070941, guid: f43334d12145b37438f57a3b8bce836f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: cbd235c18165e214a99de73c3fad4e69, type: 2}
+  m_sharedMaterial: {fileID: -8423502656586717656, guid: cbd235c18165e214a99de73c3fad4e69, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -893,5 +893,6 @@ MonoBehaviour:
   black: {fileID: 5103767134354834766}
   slotTypeIcon: {fileID: 0}
   slot:
+    owner: {fileID: 0}
     equip: 0
   clicker: {fileID: 6344633804983697160}

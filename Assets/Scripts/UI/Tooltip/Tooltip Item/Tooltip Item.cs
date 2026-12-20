@@ -23,8 +23,9 @@ public class TooltipItem : TooltipBase
     public void SetItem(Item item)
     {
         currentItem = item;
-        Apply(item != null ? item.data : null, ItemTooltip.BuildContent(item),
-              item != null ? item.rarity : Rarity.Normal);
+        Apply(item != null ? item.data : null,
+              ItemTooltip.BuildContent(item),
+              ItemTooltip.GetEffectiveRarity(item));
     }
 
     public virtual void SetItemData(ItemData data)
@@ -32,30 +33,41 @@ public class TooltipItem : TooltipBase
         currentItem = null;
         Apply(data, ItemTooltip.BuildContent(data), Rarity.Normal);
     }
+
     void Apply(ItemData data, Dictionary<string, TooltipContent> content, Rarity rarity)
     {
         if (data == null)
         {
             foreach (TooltipSection s in sections)
-                if (s.root != null) s.root.SetActive(false);
+                if (s != null && s.root != null) s.root.SetActive(false);
             return;
         }
+
+        Color rarityColor = ItemTooltip.GetRarityColor(rarity);
+        bool emphasised = rarity == Rarity.Rare || rarity == Rarity.Unique;
 
         if (textName != null)
         {
             textName.text = currentItem != null
                 ? ItemTooltip.GetDisplayName(currentItem)
                 : data.name;
-            textName.color = ItemTooltip.GetRarityColor(rarity);
+            textName.color = rarityColor;
         }
-        if (textTier != null) textTier.text = data.tier;
+
+        if (textTier != null)
+        {
+            textTier.text = data.tier;
+            textTier.color = rarityColor;
+            textTier.fontStyle = emphasised ? FontStyles.Bold : FontStyles.Normal;
+        }
+
         if (icon != null) icon.sprite = data.GetIcon();
 
         float y = headerHeight;
 
         foreach (TooltipSection s in sections)
         {
-            if (s.root == null || s.body == null) continue;
+            if (s == null || s.root == null || s.body == null) continue;
 
             TooltipContent c;
             bool has = content.TryGetValue(s.key, out c) && !string.IsNullOrEmpty(c.body);
@@ -82,6 +94,7 @@ public class TooltipItem : TooltipBase
             }
 
             s.body.text = c.body;
+            s.body.ForceMeshUpdate();
             float bodyH = s.body.preferredHeight;
             bodyRect.anchoredPosition = new Vector2(0f, -inner);
             bodyRect.sizeDelta = new Vector2(bodyRect.sizeDelta.x, bodyH);

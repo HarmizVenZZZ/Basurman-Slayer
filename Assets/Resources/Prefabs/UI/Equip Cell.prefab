@@ -359,8 +359,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: T3
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: f43334d12145b37438f57a3b8bce836f, type: 2}
-  m_sharedMaterial: {fileID: 7168736119126070941, guid: f43334d12145b37438f57a3b8bce836f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: cbd235c18165e214a99de73c3fad4e69, type: 2}
+  m_sharedMaterial: {fileID: -8423502656586717656, guid: cbd235c18165e214a99de73c3fad4e69, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -607,6 +607,7 @@ MonoBehaviour:
   black: {fileID: 1216680966851005716}
   slotTypeIcon: {fileID: 2075407247876318563}
   slot:
+    owner: {fileID: 0}
     equip: 0
   clicker: {fileID: 8890727052459604436}
   equipType: 0

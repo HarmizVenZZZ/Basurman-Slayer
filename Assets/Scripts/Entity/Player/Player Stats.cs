@@ -138,9 +138,16 @@ public class PlayerStats : EntityStats
     public int GetDamageValueMultiplied()
     {
         float roll = weapon.GetDamageValue() + Random.Range(damageFlatMin, damageFlatMax + 1);
-        float mult = statAttack.attackMultiplier * (1f + damageIncreased / 100);
-        return Mathf.Max(1, (int)(roll * mult));
-    }    
+        float mult = statAttack.attackMultiplier * (1f + damageIncreased / 100f);
+        return Mathf.Max(1, Mathf.CeilToInt(roll * mult));
+    }
+    public void GetDamageRange(int baseMin, int baseMax, out int min, out int max)
+    {
+        float mult = statAttack.attackMultiplier * (1f + damageIncreased / 100f);
+        min = Mathf.Max(1, Mathf.CeilToInt((baseMin + damageFlatMin) * mult));
+        max = Mathf.Max(1, Mathf.CeilToInt((baseMax + damageFlatMax) * mult));
+        if (max < min) max = min;
+    }
     public const float ANIMATION_SECOND = 60f;
     public const float ANIMATION_TIME = 40f;
     public static float GetAnimationProp() => (ANIMATION_TIME / ANIMATION_SECOND);

@@ -24,6 +24,8 @@ public static class ItemTooltip
             default: return ColorNormal;
         }
     }
+    public static Rarity GetEffectiveRarity(Item item)
+        => HasModifiers(item) ? item.rarity : Rarity.Normal;
 
     public static bool HasModifiers(Item item)
         => item != null && item.modifiers != null && item.modifiers.Count > 0;
@@ -139,12 +141,36 @@ public static class ItemTooltip
             Put(d, "slot", equip.slotDescription);
             Put(d, "equip", JoinDescriptions(equip.actionsEquip), "On Equip");
         }
-
         ItemDataWeapon weapon = data as ItemDataWeapon;
         if (weapon != null)
         {
-            Put(d, "damage", "Damage: " + Utils.GetColoredString(
-                weapon.damageMin + " - " + weapon.damageMax, Color.white));
+            int min, max;
+            PreviewDamage(item, weapon.damageMin, weapon.damageMax, out min, out max);
+
+            string line = "Damage: " + Utils.GetColoredString(min + " - " + max, Color.white);
+
+            PlayerStats ps = PlayerStats.Instance;
+            Item equipped = ps != null && ps.weapon.itemSlot != null ? ps.weapon.itemSlot.item : null;
+            ItemDataWeapon eqData = equipped != null ? equipped.data as ItemDataWeapon : null;
+
+            if (ps != null && equipped != item && eqData != null)
+            {
+                int curMin, curMax;
+                ps.GetDamageRange(eqData.damageMin, eqData.damageMax, out curMin, out curMax);
+                int dMin = min - curMin;
+                int dMax = max - curMax;
+
+                if (dMin != 0 || dMax != 0)
+                {
+                    string delta = dMin == dMax
+                        ? (dMin > 0 ? "+" : "") + dMin
+                        : (dMin > 0 ? "+" : "") + dMin + "/" + (dMax > 0 ? "+" : "") + dMax;
+                    Color dc = (dMin + dMax) >= 0 ? new Color(0.45f, 0.85f, 0.45f) : new Color(0.9f, 0.4f, 0.4f);
+                    line += "  " + Utils.GetColoredString("(" + delta + ")", dc);
+                }
+            }
+
+            Put(d, "damage", line);
             Put(d, "rof", "Rate of fire: " + Utils.GetColoredString(
                 weapon.rateOfFire.ToString(), Color.white));
             Put(d, "range", "Range: " + Utils.GetColoredString(
@@ -174,5 +200,68 @@ public static class ItemTooltip
             Utils.GetColoredString(data.costGoldSell.ToString(), Color.yellow) + " sell");
 
         return d;
+    }
+    static StatusActionApply[] BuildPreviewActions(Item item)
+    {
+        if (item == null) return null;
+        List<StatusActionContainer> list = new List<StatusActionContainer>();
+
+        ItemDataEquip equip = item.data as ItemDataEquip;
+        if (equip != null && equip.actionsJson != null)
+            list.AddRange(equip.actionsJson);
+
+        if (item.modifiers != null)
+            foreach (ItemModifier m in item.modifiers)
+                if (m != null && m.actions != null)
+                    list.AddRange(m.actions);
+
+        if (list.Count == 0) return null;
+        return StatusActionApply.GetActionsFromContainer(list.ToArray());
+    }
+
+    static void ApplyAll(StatusActionApply[] actions)
+    {
+        if (actions == null) return;
+        foreach (StatusActionApply a in actions) if (a != null) a.Apply();
+    }
+
+    static void CancelAll(StatusActionApply[] actions)
+    {
+        if (actions == null) return;
+        foreach (StatusActionApply a in actions) if (a != null) a.Cancel();
+    }
+
+    static void PreviewDamage(Item item, int baseMin, int baseMax, out int min, out int max)
+    {
+        min = baseMin;
+        max = baseMax;
+
+        PlayerStats ps = PlayerStats.Instance;
+        if (ps == null || item == null) return;
+
+        Item equipped = ps.weapon.itemSlot != null ? ps.weapon.itemSlot.item : null;
+
+        // Предмет уже надет — все его бонусы и так в статах
+        if (equipped == item)
+        {
+            ps.GetDamageRange(baseMin, baseMax, out min, out max);
+            return;
+        }
+
+        // Свежие экземпляры экшенов: реальные состояния надетого предмета не трогаем
+        StatusActionApply[] add = BuildPreviewActions(item);
+        StatusActionApply[] remove = BuildPreviewActions(equipped);
+
+        try
+        {
+            ApplyAll(add);        // плюс бонусы рассматриваемого предмета
+            CancelAll(remove);    // минус бонусы текущего оружия
+            ps.GetDamageRange(baseMin, baseMax, out min, out max);
+        }
+        finally
+        {
+            ApplyAll(remove);     // возврат как было
+            CancelAll(add);
+        }
     }
 }
