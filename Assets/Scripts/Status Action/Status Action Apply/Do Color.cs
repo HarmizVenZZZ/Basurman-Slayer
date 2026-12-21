@@ -13,11 +13,13 @@ namespace StatusActions
         => "";
         public override void Apply()
         {
+            Debug.Log("Do Color Apply");
             SpriteSortContainer sorter = physUnit.GetSpriteSortContainer();
             sorter.AddColor(color);
         }
         public override void Cancel()
         {
+            Debug.Log("Do Color Cancel");
             SpriteSortContainer sorter = physUnit.GetSpriteSortContainer();
             sorter.RemoveColor(color);
         }

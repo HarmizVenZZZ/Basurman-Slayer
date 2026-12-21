@@ -7,16 +7,17 @@
   "prefix": "debuff",
   "duration": 4,
   "soundAdd": "Sounds/Item/Metal 0",
-  "actionsApplyJson": [],
+  "actionsApplyJson": [
+    {
+      "name": "Do Color",
+      "arguments": [ 0.5, 1, 0.5 ],
+      "texts": []
+    }
+  ],
   "actionsTimedJson": [
     {
       "name": "DoT",
       "arguments": [ 1.0, 0.5 ],
-      "texts": []
-    },
-    {
-      "name": "Do Color",
-      "arguments": [ 0.5, 1, 0.5 ],
       "texts": []
     }
   ],

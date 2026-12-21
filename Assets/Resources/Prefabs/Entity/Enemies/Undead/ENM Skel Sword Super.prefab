@@ -211,71 +211,71 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4161299218289610507}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: sprites.Array.size
+      propertyPath: spritesColor.Array.size
       value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[0]'
+      propertyPath: 'spritesColor.Array.data[0]'
       value: 
       objectReference: {fileID: 1712455252347563849}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[1]'
+      propertyPath: 'spritesColor.Array.data[1]'
       value: 
       objectReference: {fileID: 424011442239608409}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[2]'
+      propertyPath: 'spritesColor.Array.data[2]'
       value: 
       objectReference: {fileID: 5863646325776318360}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[3]'
+      propertyPath: 'spritesColor.Array.data[3]'
       value: 
       objectReference: {fileID: 19693618903165479}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[4]'
+      propertyPath: 'spritesColor.Array.data[4]'
       value: 
       objectReference: {fileID: 5203927504390458312}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[5]'
+      propertyPath: 'spritesColor.Array.data[5]'
       value: 
       objectReference: {fileID: 4304275861151332732}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[6]'
+      propertyPath: 'spritesColor.Array.data[6]'
       value: 
       objectReference: {fileID: 7978822567983451970}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[7]'
+      propertyPath: 'spritesColor.Array.data[7]'
       value: 
       objectReference: {fileID: 3444127913159655604}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[8]'
+      propertyPath: 'spritesColor.Array.data[8]'
       value: 
       objectReference: {fileID: 3123409284335477034}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[9]'
+      propertyPath: 'spritesColor.Array.data[9]'
       value: 
       objectReference: {fileID: 59340939484603908}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[10]'
+      propertyPath: 'spritesColor.Array.data[10]'
       value: 
       objectReference: {fileID: 5960216033886609551}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[11]'
+      propertyPath: 'spritesColor.Array.data[11]'
       value: 
       objectReference: {fileID: 1694133738795977310}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[12]'
+      propertyPath: 'spritesColor.Array.data[12]'
       value: 
       objectReference: {fileID: 4799773002381168155}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[13]'
+      propertyPath: 'spritesColor.Array.data[13]'
       value: 
       objectReference: {fileID: 8749353360143923464}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[14]'
+      propertyPath: 'spritesColor.Array.data[14]'
       value: 
       objectReference: {fileID: 9071163772457229346}
     - target: {fileID: 160874823831511747, guid: 289168c84c293ac4c86041ff716aba48, type: 3}
-      propertyPath: 'sprites.Array.data[15]'
+      propertyPath: 'spritesColor.Array.data[15]'
       value: 
       objectReference: {fileID: 9071163772457229346}
     - target: {fileID: 1182954383122629503, guid: 289168c84c293ac4c86041ff716aba48, type: 3}

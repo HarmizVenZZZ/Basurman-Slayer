@@ -53,8 +53,6 @@ public class LootBag : MonoBehaviour
             if (data.IsEquipable())
             {
                 AffixRoller.Roll(item, AffixRoller.RollRarity(), enemy.data.levelValue);
-
-                Debug.Log($"Item: {item.data.name}; Rarity: {item.rarity}; Mod Count: {item.modifiers.Count};");
             }
             items.Add(item);
         }
