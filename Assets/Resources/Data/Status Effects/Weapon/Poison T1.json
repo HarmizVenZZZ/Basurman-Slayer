@@ -13,6 +13,11 @@
       "name": "DoT",
       "arguments": [ 1.0, 0.5 ],
       "texts": []
+    },
+    {
+      "name": "Do Color",
+      "arguments": [ 0.5, 1, 0.5 ],
+      "texts": []
     }
   ],
   "actionsInteractJson": []

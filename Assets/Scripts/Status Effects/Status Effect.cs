@@ -84,6 +84,7 @@ public class StatusEffect
         effect.actionsTimed = StatusActionTimed.GetActionsFromContainer(effect.data.actionsTimedJson);
         foreach (StatusActionTimed action in effect.actionsTimed)
         {
+            Debug.Log($"Action: {action}; Effect: {effect}; Action.host: {action.host}");
             action.host = effect;
         }
         // Action Apply
