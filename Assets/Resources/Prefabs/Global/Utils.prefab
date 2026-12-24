@@ -272,6 +272,7 @@ MonoBehaviour:
   enemiesData:
   - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
+  - {fileID: 4900000, guid: 7fde2a5140b0e6a4986027767a06515a, type: 3}
   - {fileID: 4900000, guid: 00cc19cd7084bf045b97d946c2bc27c9, type: 3}
   - {fileID: 4900000, guid: e1858026f8adba74987fb318844f96e4, type: 3}
   - {fileID: 4900000, guid: c1794b16b99aa754bb934b86edba256f, type: 3}
@@ -331,6 +332,8 @@ MonoBehaviour:
     value: {fileID: 4876795733834203600, guid: 1c4fc276e0b9dd24cbf661b01dacb0ba, type: 3}
   - key: skel.ghoul
     value: {fileID: 9026043676783552163, guid: 2118585b3fc7a4f4e8ab292e2b961655, type: 3}
+  - key: skel.spear
+    value: {fileID: 3900899630320053440, guid: 24bf401c9cbf651468f602fa6ed685f1, type: 3}
   sprites:
   - Sprites/Item/armor
   - Sprites/Item/mark

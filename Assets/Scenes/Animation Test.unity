@@ -698,6 +698,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fc85d37ff68529e49971af689fb2aca1, type: 3}
+--- !u!1001 &916340016459417288
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5735276090979367756, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_Name
+      value: Skelet Spear (skelet)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6872443429311669039, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48f8ee30a9bb5a0409a75e8aa84052be, type: 3}
 --- !u!1001 &1037490852982416734
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1309,7 +1366,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 492343116442867677, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.86
       objectReference: {fileID: 0}
     - target: {fileID: 492343116442867677, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1347,9 +1404,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 674434080205713725, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.19295515
+      objectReference: {fileID: 0}
+    - target: {fileID: 674434080205713725, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.9812076
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251268304949319499, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.16961724
+      objectReference: {fileID: 0}
+    - target: {fileID: 1251268304949319499, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.98551005
+      objectReference: {fileID: 0}
     - target: {fileID: 1593498701813567422, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
       propertyPath: m_Name
       value: Skelet Shield (skelet)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4961065777629840496, guid: 1c3c8be16863a584a89b3c2b1850e220, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.11821285
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2483,3 +2560,4 @@ SceneRoots:
   - {fileID: 7362352073006808920}
   - {fileID: 85052047}
   - {fileID: 3235943493673559051}
+  - {fileID: 916340016459417288}
