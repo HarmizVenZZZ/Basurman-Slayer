@@ -10,11 +10,11 @@
   "combatStats": {
     "damageMin": 4,
     "damageMax": 6,
-    "timeAfterAttackMin": 0.5,
-    "timeAfterAttackMax": 2,
+    "timeAfterAttackMin": 0.25,
+    "timeAfterAttackMax": 1.5,
     "attacksPerSecond": 0.5,
-    "attackDistanceStart": 0.7,
-    "attackDistanceStop": 1.5,
+    "attackDistanceStart": 0.8,
+    "attackDistanceStop": 1.55,
     "prjDistance": 2.5,
     "prjSpeed": 5,
     "canMoveDuringAttack": false,
@@ -23,7 +23,7 @@
     "soundAttackVolume": 0.3
   },
   "moveStats": {
-    "moveSpeed": 1,
+    "moveSpeed": 1.1,
     "moveType": 1
   },
   "itemDropTable": {

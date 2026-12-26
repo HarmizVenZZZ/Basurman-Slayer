@@ -216,7 +216,10 @@ public static class ItemTooltip
                     list.AddRange(m.actions);
 
         if (list.Count == 0) return null;
-        return StatusActionApply.GetActionsFromContainer(list.ToArray());
+        StatusActionApply[] actions = StatusActionApply.GetActionsFromContainer(list.ToArray());
+        foreach (StatusActionApply a in actions)
+            if (a != null) a.target = PlayerStats.Instance;
+        return actions;
     }
 
     static void ApplyAll(StatusActionApply[] actions)

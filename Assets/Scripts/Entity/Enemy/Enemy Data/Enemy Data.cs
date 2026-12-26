@@ -36,6 +36,7 @@ public class EnemyData
     public static EnemyData GetById(string id)
     {
         if (datas.ContainsKey(id)) return datas[id];
+        Debug.Log($"EnemyData.GetById: Error! No data by key: [{id}]");
         return null;
     }
     // Apply

@@ -3,18 +3,18 @@
   "id": "skel.spear",
   "description": "",
   "level": "3",
-  "health": 10,
+  "health": 12,
   "healthRegen": 0,
-  "defense": 0,
+  "defense": 1,
   "rewardXp": 3,
   "combatStats": {
     "damageMin": 3,
     "damageMax": 6,
-    "timeAfterAttackMin": 0.5,
-    "timeAfterAttackMax": 2,
+    "timeAfterAttackMin": 0.25,
+    "timeAfterAttackMax": 1.5,
     "attacksPerSecond": 0.5,
-    "attackDistanceStart": 0.7,
-    "attackDistanceStop": 1.5,
+    "attackDistanceStart": 1,
+    "attackDistanceStop": 1.7,
     "prjDistance": 2.5,
     "prjSpeed": 5,
     "canMoveDuringAttack": false,
@@ -23,7 +23,7 @@
     "soundAttackVolume": 0.3
   },
   "moveStats": {
-    "moveSpeed": 1,
+    "moveSpeed": 1.5,
     "moveType": 1
   },
   "itemDropTable": {

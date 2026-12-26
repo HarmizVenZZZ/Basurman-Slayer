@@ -1,0 +1,52 @@
+{
+  "name": "Skelet Hammer",
+  "id": "skel.hammer",
+  "description": "",
+  "level": "4",
+  "health": 15,
+  "healthRegen": 0,
+  "defense": 1,
+  "rewardXp": 5,
+  "combatStats": {
+    "damageMin": 4,
+    "damageMax": 8,
+    "timeAfterAttackMin": 0.25,
+    "timeAfterAttackMax": 1.25,
+    "attacksPerSecond": 0.75,
+    "attackDistanceStart": 1,
+    "attackDistanceStop": 1.6,
+    "prjDistance": 2.5,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 1,
+    "soundAttack": "Sounds/Attack/Roar",
+    "soundAttackVolume": 0.3
+  },
+  "moveStats": {
+    "moveSpeed": 1.5,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": "item.wpn.sword.t1",
+        "dropChance": 100
+      },
+
+      {
+        "itemId": "item.ring.t1.att",
+        "dropChance": 5
+      },
+
+      {
+        "itemId": "item.potion.hp.t1",
+        "dropChance": 15
+      },
+
+      {
+        "itemId": "item.key.t0",
+        "dropChance": 1
+      }
+    ]
+  }
+}

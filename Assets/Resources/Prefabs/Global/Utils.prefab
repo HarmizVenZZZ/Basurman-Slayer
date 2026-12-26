@@ -270,18 +270,19 @@ MonoBehaviour:
   - {fileID: 4900000, guid: c0269dbf1248a2542b822f49aecb702d, type: 3}
   - {fileID: 4900000, guid: 54213861a9b77e94eb668be14c73dbed, type: 3}
   enemiesData:
-  - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
-  - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
-  - {fileID: 4900000, guid: 7fde2a5140b0e6a4986027767a06515a, type: 3}
-  - {fileID: 4900000, guid: 00cc19cd7084bf045b97d946c2bc27c9, type: 3}
-  - {fileID: 4900000, guid: e1858026f8adba74987fb318844f96e4, type: 3}
   - {fileID: 4900000, guid: c1794b16b99aa754bb934b86edba256f, type: 3}
   - {fileID: 4900000, guid: abfa0f226eb9b714b9383c990f09a711, type: 3}
-  - {fileID: 4900000, guid: 16c51ddc31c364a47bee96a06466c63a, type: 3}
-  - {fileID: 4900000, guid: 7679f7bfb60e2484fa7c39c4e503e710, type: 3}
+  - {fileID: 4900000, guid: 08c255bb0ca5c034e9b1ef9cda5f0cf4, type: 3}
+  - {fileID: 4900000, guid: e1858026f8adba74987fb318844f96e4, type: 3}
   - {fileID: 4900000, guid: 117d265aedac62040b704aa42fd1d2e4, type: 3}
   - {fileID: 4900000, guid: 1a0d98f89b050714f88e2e8781235832, type: 3}
-  - {fileID: 4900000, guid: 08c255bb0ca5c034e9b1ef9cda5f0cf4, type: 3}
+  - {fileID: 4900000, guid: 16c51ddc31c364a47bee96a06466c63a, type: 3}
+  - {fileID: 4900000, guid: 7679f7bfb60e2484fa7c39c4e503e710, type: 3}
+  - {fileID: 4900000, guid: 5f427e4d62292a841aed90287be538fd, type: 3}
+  - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
+  - {fileID: 4900000, guid: 00cc19cd7084bf045b97d946c2bc27c9, type: 3}
+  - {fileID: 4900000, guid: 7fde2a5140b0e6a4986027767a06515a, type: 3}
+  - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
   statusEffectDatas:
   - {fileID: 4900000, guid: 9ff72a794113fee45b0ddd35b8873271, type: 3}
   - {fileID: 4900000, guid: 0878cbe15b119e34ab45e02c0995af8d, type: 3}
@@ -334,6 +335,8 @@ MonoBehaviour:
     value: {fileID: 9026043676783552163, guid: 2118585b3fc7a4f4e8ab292e2b961655, type: 3}
   - key: skel.spear
     value: {fileID: 3900899630320053440, guid: 24bf401c9cbf651468f602fa6ed685f1, type: 3}
+  - key: skel.hammer
+    value: {fileID: 4093440367096348944, guid: 703e6832d9eb84d4bb05d13440d44de5, type: 3}
   sprites:
   - Sprites/Item/armor
   - Sprites/Item/mark

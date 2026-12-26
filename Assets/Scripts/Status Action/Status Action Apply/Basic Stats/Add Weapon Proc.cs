@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+using UnityEngine;
+
 namespace StatusActions
 {
     public class AddWeaponProc : StatusActionApply
@@ -21,14 +24,25 @@ namespace StatusActions
 
         public override void Apply()
         {
-            instance = new WeaponProc { effectId = effectId, chance = chance };
-            PlayerStats.Instance.weaponProcs.Add(instance);
+            PlayerStats.Instance.weaponProcs.Add(new WeaponProc
+            {
+                effectId = effectId,
+                chance = chance
+            }); 
+            Debug.Log($"procs after TakeOff: {PlayerStats.Instance.weaponProcs.Count}");
         }
-
         public override void Cancel()
         {
-            if (instance != null) PlayerStats.Instance.weaponProcs.Remove(instance);
-            instance = null;
+            List<WeaponProc> list = PlayerStats.Instance.weaponProcs;
+            for (int i = 0; i < list.Count; i++)
+            {
+                if (list[i].effectId == effectId && Mathf.Approximately(list[i].chance, chance))
+                {
+                    list.RemoveAt(i);
+                    return;
+                }
+            }
+            Debug.Log($"procs after TakeOff: {PlayerStats.Instance.weaponProcs.Count}");
         }
     }
 }

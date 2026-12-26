@@ -22958,11 +22958,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2890730600159464213, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: enemyDataId
-      value: skel.sword
+      value: skel.hammer
       objectReference: {fileID: 0}
     - target: {fileID: 3197624011894891141, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_Name
-      value: Enemy Sword
+      value: Enemy Hammer
       objectReference: {fileID: 0}
     - target: {fileID: 5302003766491153082, guid: 2ce900d6dfac14348af0db4e25b9ba47, type: 3}
       propertyPath: m_LocalPosition.x
