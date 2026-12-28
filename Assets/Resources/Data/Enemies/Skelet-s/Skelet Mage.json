@@ -8,7 +8,7 @@
   "defense": 0,
   "rewardXp": 2,
   "combatStats": {
-    "damageMin": 3,
+    "damageMin": 2,
     "damageMax": 6,
     "timeAfterAttackMin": 0.5,
     "timeAfterAttackMax": 2,

@@ -73,7 +73,7 @@ public class EntityStats : MonoBehaviour
         health -= final - taken;
 
         if (health <= 0f) onHealthZero.Invoke();
-        return before - health;
+        return final - taken;
     }
     #endregion
 

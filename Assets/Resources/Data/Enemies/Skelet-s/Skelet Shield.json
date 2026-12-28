@@ -1,20 +1,20 @@
 {
-  "name": "Skelet Swordsman",
-  "id": "skel.spear",
+  "name": "Skelet Shield",
+  "id": "skel.shield",
   "description": "",
   "level": "3",
-  "health": 12,
+  "health": 10,
   "healthRegen": 0,
-  "defense": 1,
+  "defense": 0,
   "rewardXp": 3,
   "combatStats": {
     "damageMin": 3,
-    "damageMax": 6,
+    "damageMax": 7,
     "timeAfterAttackMin": 0.25,
     "timeAfterAttackMax": 1.5,
     "attacksPerSecond": 0.5,
-    "attackDistanceStart": 1,
-    "attackDistanceStop": 1.7,
+    "attackDistanceStart": 0.8,
+    "attackDistanceStop": 1.6,
     "prjDistance": 2.5,
     "prjSpeed": 5,
     "canMoveDuringAttack": false,
@@ -23,18 +23,18 @@
     "soundAttackVolume": 0.3
   },
   "moveStats": {
-    "moveSpeed": 1.5,
+    "moveSpeed": 1.25,
     "moveType": 1
   },
   "itemDropTable": {
     "items": [
       {
         "itemId": "item.wpn.sword.t1",
-        "dropChance": 100
+        "dropChance": 5
       },
 
       {
-        "itemId": "item.ring.t1.att",
+        "itemId": "item.ring.t1.def",
         "dropChance": 5
       },
 

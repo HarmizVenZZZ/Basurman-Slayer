@@ -37,6 +37,7 @@ public class FloatText : MonoBehaviour
     }
     public static FloatText CreateDamageText(Vector3 position, float damage)
     { 
+        damage = Mathf.CeilToInt(damage);
         FloatText inst = Create(
             position + new Vector3(0, 1, 0),
             EnemyParameteres.inst.fTextSpeed,
