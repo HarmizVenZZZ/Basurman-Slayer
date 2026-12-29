@@ -280,6 +280,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 7679f7bfb60e2484fa7c39c4e503e710, type: 3}
   - {fileID: 4900000, guid: 5f427e4d62292a841aed90287be538fd, type: 3}
   - {fileID: 4900000, guid: e8724cacddaf5f64d8e5f3efc81f8ac7, type: 3}
+  - {fileID: 4900000, guid: efbf09d5e44cf3c4dad32405e728cbd2, type: 3}
   - {fileID: 4900000, guid: 00cc19cd7084bf045b97d946c2bc27c9, type: 3}
   - {fileID: 4900000, guid: 7fde2a5140b0e6a4986027767a06515a, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
@@ -337,6 +338,8 @@ MonoBehaviour:
     value: {fileID: 3900899630320053440, guid: 24bf401c9cbf651468f602fa6ed685f1, type: 3}
   - key: skel.hammer
     value: {fileID: 4093440367096348944, guid: 703e6832d9eb84d4bb05d13440d44de5, type: 3}
+  - key: skel.necro
+    value: {fileID: 478955779546315340, guid: e7341c2e01c66c447933a93d82da91cf, type: 3}
   sprites:
   - Sprites/Item/armor
   - Sprites/Item/mark

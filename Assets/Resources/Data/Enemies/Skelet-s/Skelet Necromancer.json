@@ -1,0 +1,51 @@
+{
+  "name": "Skelet Necromancer",
+  "id": "skel.necro",
+  "description": "",
+  "level": "5",
+  "health": 15,
+  "healthRegen": 0,
+  "defense": 1,
+  "rewardXp": 5,
+  "combatStats": {
+    "damageMin": 4,
+    "damageMax": 8,
+    "timeAfterAttackMin": 0.5,
+    "timeAfterAttackMax": 2,
+    "attacksPerSecond": 0.5,
+    "attackDistanceStart": 6,
+    "attackDistanceStop": 8,
+    "prjDistance": 6,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 4,
+    "soundAttack": "Sounds/Attack/Fireball 0",
+    "soundAttackVolume": 0.3,
+    "prjId": 5
+  },
+  "moveStats": {
+    "moveSpeed": 1.25,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+      {
+        "itemId": "item.ring.t1.wis",
+        "dropChance": 5
+      },
+      {
+        "itemId": "item.potion.hp.t1",
+        "dropChance": 15
+      },
+      {
+        "itemId": "item.potion.mp.t1",
+        "dropChance": 15
+      },
+
+      {
+        "itemId": "item.key.t0",
+        "dropChance": 1
+      }
+    ]
+  }
+}
