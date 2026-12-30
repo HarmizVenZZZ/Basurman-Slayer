@@ -8,11 +8,6 @@ namespace EnemyStates
         public override void OnApply()
         {
             host.animator.SetAnimation(EnemyAnimator.State.Idle);
-
-            // 🔥 ИСПРАВЛЕНИЕ ПРОБЛЕМЫ 1:
-            // Вот СЮДА переносим очистку слота.
-            // Когда враг реально перестаёт преследовать (потерял аггро, игрок умер) —
-            // только тогда отпускаем слот и удаляем из списка.
             EnemyAttackManager.inst.ReleaseSlot(host);
             EnemyAttackManager.inst.UnregisterChaser(host);
         }

@@ -41,4 +41,9 @@ public class EnemyAnimator : MonoBehaviour
         }
         return "";
     }
+    public void PlayCustom(string stateName)
+    {
+        state = State.Noone;          // чтобы следующий SetAnimation точно сработал
+        animator.Play(stateName, 0, 0f);
+    }
 }

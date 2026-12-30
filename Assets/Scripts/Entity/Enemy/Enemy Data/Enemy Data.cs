@@ -15,6 +15,7 @@ public class EnemyData
     public EnemyAI.EnemyCombatContainer combatStats;
     public EnemyAI.EnemyMoveContainer moveStats;
     public ItemDropTable itemDropTable;
+    public AbilityContainer[] abilitiesJson;
     // Data base
     public static Dictionary<string, EnemyData> datas;
     public static void Init(TextAsset[] enemies)
