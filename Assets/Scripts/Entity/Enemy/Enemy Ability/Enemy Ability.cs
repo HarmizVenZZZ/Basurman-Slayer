@@ -4,26 +4,33 @@ using UnityEngine;
 
 public abstract class EnemyAbility
 {
-    public EnemyController host;
+    public const int CAST_SLOTS = 5;
 
-    public string animation = "Attack";
+    public EnemyController host;
+    public int castSlot;
+
+    [Header("Timing")]
     public float windup = 0.5f;
     public float recover = 0.3f;
     public float cooldown = 5f;
+
+    [Header("Selection")]
     public float weight = 100f;
     public float minRange = 0f;
     public float maxRange = 8f;
     public bool stopMoving = true;
 
     public float cooldownLeft;
+    protected float windupResolved;
 
-    // --- фабрика, тот же паттерн, что у StatusAction ---
+    public string WindupState => "CastWindup" + castSlot;
+    public string ExecuteState => "CastExecute" + castSlot;
+    public string RecoverState => "CastRecover" + castSlot;
+
+    // --- фабрика ---
     static readonly List<EnemyAbility> prototypes = new List<EnemyAbility>
     {
         new EnemyAbilities.Dash(),
-        // new EnemyAbilities.Summon(),
-        // new EnemyAbilities.PoolThrow(),
-        // new EnemyAbilities.Nova(),
     };
 
     public abstract string GetNameForContainer();
@@ -32,6 +39,8 @@ public abstract class EnemyAbility
 
     public virtual void Configure(AbilityContainer c)
     {
+        castSlot = Mathf.Clamp(c.castSlot, 0, CAST_SLOTS - 1);
+
         float[] a = c.arguments ?? new float[0];
         if (a.Length > 0) cooldown = a[0];
         if (a.Length > 1) windup = a[1];
@@ -39,7 +48,6 @@ public abstract class EnemyAbility
         if (a.Length > 3) minRange = a[3];
         if (a.Length > 4) maxRange = a[4];
         if (a.Length > 5) weight = a[5];
-        if (c.texts != null && c.texts.Length > 0) animation = c.texts[0];
     }
 
     public EnemyAbility TryConstruct(AbilityContainer c)
@@ -69,7 +77,7 @@ public abstract class EnemyAbility
         return result.ToArray();
     }
 
-    // --- условия и таймлайн ---
+    // --- условия ---
     public virtual bool CanCast()
     {
         if (cooldownLeft > 0f) return false;
@@ -91,20 +99,47 @@ public abstract class EnemyAbility
         }
     }
 
+    protected IEnumerator WaitClip(string stateName)
+        => Wait(host.animator.GetClipLength(stateName));
+
+    protected virtual void OnWindup() { }
+    protected virtual void OnRecover() { }
+
+    // --- таймлайн ---
     public IEnumerator Run()
     {
         cooldownLeft = cooldown;
         if (stopMoving) host.moveAI.StopMoving();
         host.moveAI.FlipToPosition(PlayerController.GetPosition());
-        host.animator.PlayCustom(animation);
 
-        yield return Wait(windup);
+        string w = host.animator.ResolveState(WindupState, "Attack");
+        string e = host.animator.ResolveState(ExecuteState, w);
+        string r = host.animator.ResolveState(RecoverState, "");
+
+        // 1. Подготовка
+        windupResolved = windup > 0f ? windup : host.animator.GetClipLength(w);
+        host.animator.PlayCustom(w);
+        OnWindup();
+        yield return Wait(windupResolved);
         if (!Alive()) yield break;
 
+        // 2. Каст
+        host.animator.PlayCustom(e);
         yield return Execute();
         if (!Alive()) yield break;
 
-        host.animator.SetAnimation(EnemyAnimator.State.Idle);
-        yield return Wait(recover);
+        // 3. Завершение
+        OnRecover();
+        float rec = recover;
+        if (!string.IsNullOrEmpty(r))
+        {
+            host.animator.PlayCustom(r);
+            if (rec <= 0f) rec = host.animator.GetClipLength(r);
+        }
+        else
+        {
+            host.animator.SetAnimation(EnemyAnimator.State.Idle);
+        }
+        yield return Wait(rec);
     }
 }

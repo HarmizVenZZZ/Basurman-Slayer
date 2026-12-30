@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class EnemyAnimator : MonoBehaviour
@@ -41,9 +42,49 @@ public class EnemyAnimator : MonoBehaviour
         }
         return "";
     }
+    Dictionary<string, float> clipLengths;
+
+    public float GetClipLength(string stateName)
+    {
+        if (string.IsNullOrEmpty(stateName)) return 0f;
+
+        if (clipLengths == null) clipLengths = new Dictionary<string, float>();
+        float cached;
+        if (clipLengths.TryGetValue(stateName, out cached)) return cached;
+
+        float len = 0f;
+
+        // Override Controller: индексатор берёт имя БАЗОВОГО клипа
+        AnimatorOverrideController aoc = animator.runtimeAnimatorController as AnimatorOverrideController;
+        if (aoc != null)
+        {
+            AnimationClip c = aoc[stateName];
+            if (c != null) len = c.length;
+        }
+
+        if (len <= 0f)
+        {
+            var ctrl = animator.runtimeAnimatorController;
+            if (ctrl != null)
+                foreach (AnimationClip c in ctrl.animationClips)
+                    if (c.name == stateName) { len = c.length; break; }
+        }
+
+        clipLengths[stateName] = len;
+        return len;
+    }
+
+    public bool HasCastState(string stateName)
+        => !string.IsNullOrEmpty(stateName)
+        && animator.HasState(0, Animator.StringToHash(stateName));
+
+    public string ResolveState(string want, string fallback)
+        => HasCastState(want) ? want : fallback;
+
     public void PlayCustom(string stateName)
     {
-        state = State.Noone;          // чтобы следующий SetAnimation точно сработал
+        if (string.IsNullOrEmpty(stateName)) return;
+        state = State.Noone;
         animator.Play(stateName, 0, 0f);
     }
 }

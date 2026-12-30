@@ -48,5 +48,13 @@
         "dropChance": 1
       }
     ]
-  }
+  },
+  "abilitiesJson": [
+    {
+      "name": "Dash",
+      "castSlot": 0,
+      "arguments": [ 7.0, 0.75, 0.5, 2.5, 7.0, 100.0, 14.0, 6.0, 1.6, 0.7, 0.0, 1.0 ],
+      "texts": [ "" ]
+    }
+  ]
 }
