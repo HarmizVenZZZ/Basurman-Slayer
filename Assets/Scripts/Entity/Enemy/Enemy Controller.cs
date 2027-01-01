@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Events;
@@ -25,6 +26,65 @@ public class EnemyController : Entity, IPhysUnit
     //
     public string enemyDataId;
     public EnemyStats stats;
+    // Abilities
+    EnemyAbility[] abilities = new EnemyAbility[0];
+    Coroutine castRoutine;
+    void TickAbilities()
+    {
+        if (state is EnemyStates.Death) return;
+
+        for (int i = 0; i < abilities.Length; i++)
+            abilities[i].cooldownLeft = Mathf.Max(0f, abilities[i].cooldownLeft - Time.deltaTime);
+
+        if (state is EnemyStates.Cast) return;
+        if (state is EnemyStates.Attack) return;   // не перебиваем обычную атаку
+
+        EnemyAbility pick = PickAbility();
+        if (pick == null) return;
+
+        ChangeState(new EnemyStates.Cast(this));
+        castRoutine = StartCoroutine(CastRoutine(pick));
+    }
+
+    EnemyAbility PickAbility()
+    {
+        float total = 0f;
+        for (int i = 0; i < abilities.Length; i++)
+            if (Usable(abilities[i])) total += Mathf.Max(0f, abilities[i].weight);
+        if (total <= 0f) return null;
+
+        float roll = Random.value * total;
+        for (int i = 0; i < abilities.Length; i++)
+        {
+            EnemyAbility a = abilities[i];
+            if (!Usable(a)) continue;
+            roll -= Mathf.Max(0f, a.weight);
+            if (roll <= 0f) return a;
+        }
+        return null;
+    }
+
+    bool Usable(EnemyAbility a)
+    {
+        if (!a.CanCast()) return false;
+        if (a.requiresAggression && (aggression == null || !aggression.IsAgressive()))
+            return false;
+        return true;
+    }
+
+    IEnumerator CastRoutine(EnemyAbility a)
+    {
+        yield return a.Run();
+        castRoutine = null;
+        if (state is EnemyStates.Cast)
+            ChangeState(new EnemyStates.FollowPlayer(this));
+    }
+
+    public void InterruptCast()
+    {
+        if (castRoutine != null) { StopCoroutine(castRoutine); castRoutine = null; }
+    }
+    //
     public void Start()
     {
         ChangeState(new EnemyStates.Idle(this));
@@ -40,6 +100,7 @@ public class EnemyController : Entity, IPhysUnit
     void Update()
     {
         state.Process();
+        TickAbilities();
         if (state is not EnemyStates.Death)
         {
             stats.Process();
@@ -83,7 +144,9 @@ public class EnemyController : Entity, IPhysUnit
             Debug.Log($"Spawn error! Enemy ID: [{enemyId}]");
             return null;
         }
-        EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[enemyId]);
+        EnemyController enemy = Instantiate<EnemyController>(DataLoader.inst.enemies[enemyId]); 
+        enemy.abilities = EnemyAbility.Build(data != null ? data.abilitiesJson : null, enemy);
+
         enemy.transform.position = position;
         return enemy;
     }

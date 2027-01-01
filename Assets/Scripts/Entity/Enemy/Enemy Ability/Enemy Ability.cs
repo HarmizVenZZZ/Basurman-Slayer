@@ -31,6 +31,7 @@ public abstract class EnemyAbility
     static readonly List<EnemyAbility> prototypes = new List<EnemyAbility>
     {
         new EnemyAbilities.Dash(),
+        new EnemyAbilities.Summon(),
     };
 
     public abstract string GetNameForContainer();
@@ -98,7 +99,7 @@ public abstract class EnemyAbility
             yield return null;
         }
     }
-
+    public virtual bool requiresAggression => true;
     protected IEnumerator WaitClip(string stateName)
         => Wait(host.animator.GetClipLength(stateName));
 
@@ -118,13 +119,13 @@ public abstract class EnemyAbility
 
         // 1. Подготовка
         windupResolved = windup > 0f ? windup : host.animator.GetClipLength(w);
-        host.animator.PlayCustom(w);
+        host.animator.PlayCustom(w, windupResolved);
         OnWindup();
         yield return Wait(windupResolved);
         if (!Alive()) yield break;
 
         // 2. Каст
-        host.animator.PlayCustom(e);
+        host.animator.PlayCustom(e, ExecuteDuration);
         yield return Execute();
         if (!Alive()) yield break;
 
@@ -133,8 +134,8 @@ public abstract class EnemyAbility
         float rec = recover;
         if (!string.IsNullOrEmpty(r))
         {
-            host.animator.PlayCustom(r);
             if (rec <= 0f) rec = host.animator.GetClipLength(r);
+            host.animator.PlayCustom(r, rec);
         }
         else
         {
@@ -142,4 +143,5 @@ public abstract class EnemyAbility
         }
         yield return Wait(rec);
     }
+    protected virtual float ExecuteDuration => 0f;
 }

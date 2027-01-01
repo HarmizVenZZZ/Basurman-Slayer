@@ -47,5 +47,13 @@
         "dropChance": 1
       }
     ]
-  }
+  },
+  "abilitiesJson": [
+    {
+      "name": "Summon",
+      "castSlot": 1,
+      "arguments": [ 3.0, 0.9, 0.4, 0.0, 99.0, 100.0, 2, 1.8, 0.25, 2, 1.0 ],
+      "texts": [ "skel.sword", "", "eff.summon.link" ]
+    }
+  ]
 }

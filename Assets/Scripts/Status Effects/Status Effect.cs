@@ -115,4 +115,10 @@ public class StatusEffect
     {
         data = StatusEffectData.datas[id];
     }
+    public void OnHostDeath()
+    {
+        if (actionsApply == null) return;
+        foreach (StatusActionApply a in actionsApply)
+            if (a != null) a.OnHostDeath();
+    }
 }

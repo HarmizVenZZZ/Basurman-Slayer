@@ -302,6 +302,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 22d42599a482ce04c96081708d0a5306, type: 3}
   - {fileID: 4900000, guid: d89ca07b3873a124582013a7b5840d36, type: 3}
   - {fileID: 4900000, guid: 8232f31b02c279440866a0ebabce769d, type: 3}
+  - {fileID: 4900000, guid: 8d282d50be196d3419b9ff719ba18b5b, type: 3}
   projectiles:
   - {fileID: 2621298198953412730, guid: 35818e6fb6d4ced49b47da61c10a9fce, type: 3}
   - {fileID: 2380024303943156070, guid: e32c7003814d98d4d966d7993056bf85, type: 3}

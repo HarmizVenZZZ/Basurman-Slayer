@@ -21,3 +21,9 @@ AnimatorOverrideController:
     m_OverrideClip: {fileID: 7400000, guid: 3d09369938dd53044b3bed71d6cb07de, type: 2}
   - m_OriginalClip: {fileID: 7400000, guid: c35e03b938877694a95de0af39355b74, type: 2}
     m_OverrideClip: {fileID: 7400000, guid: bc37424268bd40d43a0c5b2fd97123cb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5ff6cde4837200148963a2cdff6b7be5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7f03477f9cb665544a65b0cbfa98bb9c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 999485f7e6313f045b33d423814488fe, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 40c38847f06e28c4fa897f893d7edd83, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 00ca35da02236cd48aff1e09ca7ed8fc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ef8eaa77cdf4da648b9973e7cf50079a, type: 2}

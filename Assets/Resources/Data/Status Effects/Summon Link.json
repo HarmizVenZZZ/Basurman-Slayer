@@ -1,0 +1,18 @@
+{
+  "id": "eff.summon.link",
+  "name": "Summon Link",
+  "description": "",
+  "icon": "",
+  "effectType": 0,
+  "prefix": "summon",
+  "duration": 0,
+  "actionsApplyJson": [
+    {
+      "name": "Summon Link",
+      "arguments": [],
+      "texts": []
+    }
+  ],
+  "actionsTimedJson": [],
+  "actionsInteractJson": []
+}

@@ -80,10 +80,19 @@ public class EnemyAnimator : MonoBehaviour
 
     public string ResolveState(string want, string fallback)
         => HasCastState(want) ? want : fallback;
+    static readonly int CastSpeedId = Animator.StringToHash("CastSpeed");
 
     public void PlayCustom(string stateName)
+        => PlayCustom(stateName, 0f);
+
+    public void PlayCustom(string stateName, float duration)
     {
         if (string.IsNullOrEmpty(stateName)) return;
+
+        float len = GetClipLength(stateName);
+        float speed = (duration > 0.001f && len > 0.001f) ? len / duration : 1f;
+
+        animator.SetFloat(CastSpeedId, speed);
         state = State.Noone;
         animator.Play(stateName, 0, 0f);
     }

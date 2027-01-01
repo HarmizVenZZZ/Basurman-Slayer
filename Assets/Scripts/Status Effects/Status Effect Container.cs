@@ -90,4 +90,12 @@ public class StatusEffectContainer
         }
         return list;
     }
+    public void NotifyHostDeath()
+    {
+        for (int i = Count - 1; i >= 0; i--)
+        {
+            StatusEffect e = Get(i);
+            if (e != null) e.OnHostDeath();
+        }
+    }
 }

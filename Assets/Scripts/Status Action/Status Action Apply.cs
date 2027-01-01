@@ -29,7 +29,8 @@ public class StatusActionApply : StatusAction
             new StatusActions.AddLifeSteal(),
             new StatusActions.AddManaCostReduction(),
             new StatusActions.AddCooldownReduction(),
-            new StatusActions.AddWeaponProc()
+            new StatusActions.AddWeaponProc(),
+            new StatusActions.SummonLink()
         };
     // Construct
     public static StatusActionApply[] GetActionsFromContainer(StatusActionContainer[] containers)
@@ -58,4 +59,5 @@ public class StatusActionApply : StatusAction
         }
         return actions;
     }
+    public virtual void OnHostDeath() { }
 }

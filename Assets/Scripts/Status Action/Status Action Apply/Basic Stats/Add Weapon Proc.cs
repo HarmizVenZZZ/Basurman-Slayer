@@ -29,7 +29,6 @@ namespace StatusActions
                 effectId = effectId,
                 chance = chance
             }); 
-            Debug.Log($"procs after TakeOff: {PlayerStats.Instance.weaponProcs.Count}");
         }
         public override void Cancel()
         {

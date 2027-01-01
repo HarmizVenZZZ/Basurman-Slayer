@@ -72,7 +72,11 @@ public class EntityStats : MonoBehaviour
         float before = health;
         health -= final - taken;
 
-        if (health <= 0f) onHealthZero.Invoke();
+        if (health <= 0f)
+        {
+            effects.NotifyHostDeath();
+            onHealthZero.Invoke();
+        }
         return final - taken;
     }
     #endregion

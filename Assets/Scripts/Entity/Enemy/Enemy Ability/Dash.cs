@@ -12,7 +12,8 @@ namespace EnemyAbilities
         public bool stopOnHit = false;
         public bool showTelegraph = true;
         public string sound;
-
+        protected override float ExecuteDuration
+    => dashDistance / Mathf.Max(0.1f, dashSpeed);
         Vector3 aimDir;
 
         public override string GetNameForContainer() => "Dash";
@@ -39,10 +40,10 @@ namespace EnemyAbilities
             aimDir.y = 0f;
             aimDir = aimDir.sqrMagnitude > 0.001f ? aimDir.normalized : Vector3.forward;
 
-            if (showTelegraph)
-                CastTelegraph.Line(
-                    host.GetPosition(), aimDir, dashDistance, hitRadius * 2f,
-                    windupResolved, new Color(1f, 0.35f, 0.2f, 0.65f));
+            //if (showTelegraph)
+            //    CastTelegraph.Line(
+            //        host.GetPosition(), aimDir, dashDistance, hitRadius * 2f,
+            //        windupResolved, new Color(1f, 0.35f, 0.2f, 0.65f));
         }
 
         public override IEnumerator Execute()
