@@ -1,0 +1,33 @@
+{
+  "name": "Skelet Dog",
+  "id": "skel.dog",
+  "description": "",
+  "level": "3",
+  "health": 10,
+  "healthRegen": 0,
+  "defense": 0,
+  "rewardXp": 0,
+  "combatStats": {
+    "damageMin": 3,
+    "damageMax": 6,
+    "timeAfterAttackMin": 0.5,
+    "timeAfterAttackMax": 1,
+    "attacksPerSecond": 0.5,
+    "attackDistanceStart": 0.8,
+    "attackDistanceStop": 1.5,
+    "prjDistance": 2.5,
+    "prjSpeed": 5,
+    "canMoveDuringAttack": false,
+    "combatType": 1,
+    "soundAttack": "Sounds/Attack/Roar",
+    "soundAttackVolume": 0.3
+  },
+  "moveStats": {
+    "moveSpeed": 2,
+    "moveType": 1
+  },
+  "itemDropTable": {
+    "items": [
+    ]
+  }
+}

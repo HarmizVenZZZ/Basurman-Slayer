@@ -82,7 +82,11 @@ public class EnemyController : Entity, IPhysUnit
 
     public void InterruptCast()
     {
-        if (castRoutine != null) { StopCoroutine(castRoutine); castRoutine = null; }
+        if (castRoutine != null) 
+        { 
+            StopCoroutine(castRoutine); 
+            castRoutine = null; 
+        }
     }
     //
     public void Start()
@@ -148,6 +152,7 @@ public class EnemyController : Entity, IPhysUnit
         enemy.abilities = EnemyAbility.Build(data != null ? data.abilitiesJson : null, enemy);
 
         enemy.transform.position = position;
+        if (RoomController.Instance.roomActive) enemy.transform.SetParent(RoomController.Instance.roomActive.transform);
         return enemy;
     }
     public static EnemyController Spawn(Vector2 position, string enemyId)

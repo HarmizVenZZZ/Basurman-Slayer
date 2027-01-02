@@ -284,6 +284,7 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 00cc19cd7084bf045b97d946c2bc27c9, type: 3}
   - {fileID: 4900000, guid: 7fde2a5140b0e6a4986027767a06515a, type: 3}
   - {fileID: 4900000, guid: 8019af217f4c1f04fa04b504085fc970, type: 3}
+  - {fileID: 4900000, guid: 24f271ca5fded4e47a26c14514a21f9d, type: 3}
   statusEffectDatas:
   - {fileID: 4900000, guid: 9ff72a794113fee45b0ddd35b8873271, type: 3}
   - {fileID: 4900000, guid: 0878cbe15b119e34ab45e02c0995af8d, type: 3}
@@ -341,6 +342,8 @@ MonoBehaviour:
     value: {fileID: 4093440367096348944, guid: 703e6832d9eb84d4bb05d13440d44de5, type: 3}
   - key: skel.necro
     value: {fileID: 478955779546315340, guid: e7341c2e01c66c447933a93d82da91cf, type: 3}
+  - key: skel.dog
+    value: {fileID: 4763695079192540172, guid: d91554a469ea3364f984180d8c0c6b2b, type: 3}
   sprites:
   - Sprites/Item/armor
   - Sprites/Item/mark

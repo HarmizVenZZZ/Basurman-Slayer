@@ -4,7 +4,7 @@ using UnityEngine;
 public class EnemyPhases : MonoBehaviour
 {
     public EnemyController host;
-    public EnemyBrain brain;
+    //public EnemyBrain brain;
     public EnemyPhase[] phases;
 
     int current = -1;
@@ -13,7 +13,7 @@ public class EnemyPhases : MonoBehaviour
     void Awake()
     {
         if (host == null) host = GetComponent<EnemyController>();
-        if (brain == null) brain = GetComponent<EnemyBrain>();
+        //if (brain == null) brain = GetComponent<EnemyBrain>();
     }
 
     void Update()
@@ -35,10 +35,10 @@ public class EnemyPhases : MonoBehaviour
         current = index;
         EnemyPhase p = phases[index];
 
-        if (brain != null)
+        //if (brain != null)
         {
-            brain.Interrupt();
-            brain.SetLoadout(p.abilities);
+            //brain.Interrupt();
+            //brain.SetLoadout(p.abilities);
         }
 
         host.stats.moveSpeed.modifier -= appliedSpeedDelta;
